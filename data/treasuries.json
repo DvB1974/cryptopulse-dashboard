@@ -1,14 +1,14 @@
 {
   "source": "CoinGecko public treasury (beursgenoteerde bedrijven; excl. ETF's en overheden)",
-  "updated": "2026-11-28T12:12:04Z",
+  "updated": "2026-12-01T11:58:20Z",
   "btc": {
-    "holdings": 1287588.2192943657,
-    "value_usd": 76302843347.04436,
+    "holdings": 1282958.2192943657,
+    "value_usd": 78466547056.96341,
     "companies": 181,
     "top": [
       {
         "name": "Strategy",
-        "holdings": 851305.0
+        "holdings": 852500.0
       },
       {
         "name": "Metaplanet",
@@ -21,13 +21,13 @@
     ]
   },
   "eth": {
-    "holdings": 8133314.229976,
-    "value_usd": 13427131398.967478,
+    "holdings": 8140954.229976,
+    "value_usd": 13909149525.583473,
     "companies": 35,
     "top": [
       {
         "name": "BitMine Immersion",
-        "holdings": 6085564.0
+        "holdings": 6093204.0
       },
       {
         "name": "SharpLink",
