@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-06T13:34:22Z",
+ "updated": "2026-12-06T21:54:14Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -15,6 +15,17 @@
   "InsingerGilissen"
  ],
  "items": [
+  {
+   "title": "Rens Bastiaansen maakt overstap van ING naar ASN Bank",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWN3X2lWbHpKVWlWY05qSGNsbUxUS28zOFExZVdLRjktUEU1VGItVjMxY0YzWWZqWXh6MlJRdFdjTEJ3TnRxSUNOdFcwZDYyZW1lUURvUGhxNVZHazdyTUZmeThmcFBjbTFmbUoyUmx5Vk9CemN1ZHdOcFY2Z0ZFekgwZXE5RVRtR3c?oc=5",
+   "source": "VVP online -",
+   "ts": 1796555131000,
+   "banks": [
+    "ING",
+    "de Volksbank"
+   ],
+   "themes": []
+  },
   {
    "title": "Bunq schrapt 7 cryptomunten, klanten moeten op tijd handelen",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2l6Z3hZdkVyYTZ0UXhVb083Y21MVkMxVm1DQnNBVHM3ZURaSlVRZTJUNXc0RVowdmtCdjlNWHhSRHl6RjFLQTJWLXp3SWRudU1HclNEOW5KUTBKYkllYTMwcXU0V3M3WU5rSjhTWk9oQ3NHcFI5OVhLZUdvZHNOVzJibkIzTUhI?oc=5",
@@ -94,12 +105,12 @@
    "themes": []
   },
   {
-   "title": "De Volksbank kiest ASN Bank als merk voor de toekomst",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmZ1ZVdSZ1M4b01yYjhPUC1Mak9DYllCb2JhZkJjczladG1WU2hiMnpkOElRSXNlWWlSaFhncHNBbFBrMGRHRHJRNDV4U01Ua3U1YkVidUxpX292R0gtQmJhSVVEVVJoZWZObktXQWpGSkN4eXcyanhfOHJBMExoakhKQUNWYWx5V0E?oc=5",
-   "source": "VVP online -",
-   "ts": 1796374462000,
+   "title": "Merus Power Oyj sluit overeenkomst met Anchor Energy Partners Fund I en Triodos Energy Transition Europe Fund voor batterij-energieopslagproject",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTm84WWVFTjJMOWw0cWE5WGRYU2dQNXBzbmV1VVg5aHBXTmN4VFBSd1lhTXcyOG1UZkpFU1l3TC03VzdXMHdXZzBEVTEyVEtvNGVyU2NrNnBGVUVucmNIUnY3c1F5XzdfN3RWMFRwbnY0YlZzOHA3WGZrVTVXaUptR290MmFuODVnX0wwVmtHSEp2N1EzQ2VYN3N1NEJDSVFxQ010V0h2ZERPZVJzRVZQWEduQnlBMEtnWkx1UVJUcmxkRTFlMDRuM2NKTk16RjdEbUNwbzJzdTBVT3N2RGg5dHNONl9VNzRUTXBQcVZhN3o?oc=5",
+   "source": "MarketScreener Nederland",
+   "ts": 1796371200000,
    "banks": [
-    "de Volksbank"
+    "Triodos"
    ],
    "themes": []
   },
@@ -210,19 +221,18 @@
    "themes": [
     "Strategie & product"
    ],
-   "more": 4,
+   "more": 3,
    "also": [
     "InFinance",
-    "VVP online -",
     "AMweb",
     "CFO.nl"
    ]
   },
   {
    "title": "ING verkoopt resterende belang in Thaise bank TTB",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS21vVmtJZWVJWFJwWFVBSzNQVUF0dHRxLXFQT3VabFhEcnR0U2lMLWY5eVVMSFY2THo3SFI2Y0NoNFlvMkZOZEhlQWNKcVVlZEdVRlRmV0VxQjd5bk1yN0x6WXoybThpZmFTSkg5SXlkN1g5Y0hqYm9NVTBpa0FWTF9QX29xMG1BcmtFVE9MWGZOOTRkQmJKQVVDWXU?oc=5",
-   "source": "Beursgorilla.nl",
-   "ts": 1796282885000,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUdEY0dsWk0wbWlsd1d5MlRobjFxZHlnWTNRbDBudnY2aUtXMmtQMDloNGxEWFhzTGg0UWhLdGctaU9QWlFTME9zU2dnZk45T3dERV9Cajhta25pZ2FJZmZGZ2xkM3puOTd4cVYzd19CRlNBUnlCUTdZUmNXaGNjUWhWWEI2Y2JtS2lRNUtuSlVhc2JVVHhYM0xCYklwOHBO?oc=5",
+   "source": "De AandeelHouder",
+   "ts": 1796283046000,
    "banks": [
     "ING"
    ],
@@ -249,16 +259,6 @@
    "ts": 1796263200000,
    "banks": [
     "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Merus Power Oyj sluit overeenkomst met Anchor Energy Partners Fund I en Triodos Energy Transition Europe Fund voor batterij-energieopslagproject",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTm84WWVFTjJMOWw0cWE5WGRYU2dQNXBzbmV1VVg5aHBXTmN4VFBSd1lhTXcyOG1UZkpFU1l3TC03VzdXMHdXZzBEVTEyVEtvNGVyU2NrNnBGVUVucmNIUnY3c1F5XzdfN3RWMFRwbnY0YlZzOHA3WGZrVTVXaUptR290MmFuODVnX0wwVmtHSEp2N1EzQ2VYN3N1NEJDSVFxQ010V0h2ZERPZVJzRVZQWEduQnlBMEtnWkx1UVJUcmxkRTFlMDRuM2NKTk16RjdEbUNwbzJzdTBVT3N2RGg5dHNONl9VNzRUTXBQcVZhN3o?oc=5",
-   "source": "MarketScreener Nederland",
-   "ts": 1796225400000,
-   "banks": [
-    "Triodos"
    ],
    "themes": []
   },
@@ -413,6 +413,19 @@
    "themes": []
   },
   {
+   "title": "14 banken verhogen spaarrente voor ECB-besluit: op €50.000 scheelt dat €730 per jaar met ING",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3IyQ3l4UVVBaXcwWGYxdk9xQmsxMGNIbWl0a0NGMW1GdFcwd1VfOTB0ZHM0cXBtSTZ0c0k3dHlkaDVRLW56dUJUYTNFSGhFaFFrSFBpUGl5TmlWTWN1TGpnZTBieXEtYkhma0hhTGtsbEEwekN5ZVFSMEtnSWFXLXJiT0lLa3pvMHNuSlBBT2ROLTEzank1QnoycC10T3JZRTZCczNiZVdhU1NoN29jUXNLRzNQQkpHYUE?oc=5",
+   "source": "De Dagelijkse Standaard",
+   "ts": 1796110440000,
+   "banks": [
+    "ING"
+   ],
+   "themes": [
+    "Toezicht",
+    "Tarieven"
+   ]
+  },
+  {
    "title": "Nieuwe commissaris bij Van Lanschot Kempen benoemd",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPak1laUpienh2ZkM5Y3pXc25PWTdOSHpKR2ZrMkg5ckJEVkw3SkRKaUY2eGwxVlBPbmFXTjJXR0VhbUhFWWJ3YW9zRXFWc1pyN3NvX3pHenlUU3JsZXV2N3FpQnpnUTdObjc0ZkdFMDUtM055X042eGlDYlpTWW92UFRjeE1qNUo5bU9TMHNYSlhxNkEtVUdJSGtXUW1oY0dhX2c?oc=5",
    "source": "De AandeelHouder",
@@ -468,7 +481,11 @@
    "banks": [
     "ABN AMRO"
    ],
-   "themes": []
+   "themes": [],
+   "more": 1,
+   "also": [
+    "FNV"
+   ]
   },
   {
    "title": "Directielid Van Kemenade en ploegbaas Plugge geven uitleg over Rabobank-deal: ’Om dat soort bedragen gaat het’",
@@ -479,20 +496,6 @@
     "Rabobank"
    ],
    "themes": []
-  },
-  {
-   "title": "Miljoenendeal ABN Amro en Ajax zet kwaad bloed bij FNV, ‘voor de bühne’",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzM0WjZGTUdpUk5nRTFjc1duUjh6LXZ0Y29VZzlRYXdrTnlEQmpuN1lHcWRKRmVxb042MXVQTmpsUnp5MHhXNW1tZFE0RUstaGJEbU11dkI4WTM5VWdWcjgxNkRBeEpnUS01WFA5T1pPNjJ3WWJyVVRiWVlpemJPbHZuaU5QT0lLWXNjZ3dLX21SVGlkRjVPdGRvajY4dExjeF9YS1hnM0xMREJ6UUkxNmpn?oc=5",
-   "source": "bnr.nl",
-   "ts": 1795853040000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "FNV"
-   ]
   },
   {
    "title": "Van Lanschot Kempen huurt kantoor aan Vrijthof in Maastricht",
@@ -569,12 +572,12 @@
    ]
   },
   {
-   "title": "Rabobank zet stappen naar zuiniger watergebruik",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHh0YmZJX1Rvb2Q4UTBpUVhaaEpXSkw4RThKaVc1ajh6S0NWa2kzeC1KeWRwTHl2T3BtSlpVWU54UGx0RUplYjhiT0Z5MTZNNXlLam1QZXFCeThXSkE2Sk9wU2NYWFdWWnhyOHA4cUVZXzJFSDN3eU5pOG5icVFXUGZlUnRGVTdMSU1lY2xpRFJYVEJTM0J4eWpVT01qVnpoVVhaemln?oc=5",
-   "source": "Vitens",
+   "title": "''Ziedende' ABN Amro-medewerkers kondigen actie aan in ArenA na deal met Ajax'",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd19SUjdwcTY0ZDVjejA4UkdtTG8wWUVmUm9DeFdTaktwSDQyWjFadnkxZDRkQzQzRkJxMmlNYWltM2ZKblNsWnNUV1FwQUVxY3FCODVjMGRTMHQxSUZyS28yYUN5OV96ZGc2aFVsT2dMajBvcjhkbzJNYzlYR2RnbGJFWWFmZ2F5eVFLRHJxWVk0WEdkUF9hcElLdVY4eXFGN2lFb0RtdGhCUHBXdGpNVGNiaWhpVHhOMDRkUDFB?oc=5",
+   "source": "VoetbalPrimeur",
    "ts": 1795680000000,
    "banks": [
-    "Rabobank"
+    "ABN AMRO"
    ],
    "themes": []
   },
@@ -632,16 +635,6 @@
    "title": "ASN Bank wil bij verkoop niet in handen komen van private equitypartij",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjUyOXVYQ3pPU2ExR1BIQW9iSGxzOFM2TXI1YkhKRDBqcTVIdEE5MFBydFJ2S3BGX0VwZWsyV3dSdW8zTzdiaHZMaW9iYmlaN01rYUFfVG1DNDFaOFNvTmtNS2lsSjdERmNkakpBYkJsUDZ4ZG5JYkY1TlVBd3VhemV2N0syUjhqMk1ubnFYUGJaTmtZRHZsOF90QXMyb0ptZ2tkMnRvWlBZZ19TbHZia2plZEhiRkE?oc=5",
    "source": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-   "ts": 1795593600000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Bestuurder Roland Boekhout over verkoop ASN Bank: ’Beter sneller dan later’",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLU9xY2Zfanlra0RFUzJfRkVBcGk3UzlNdmVXV3FzVHFFbjF4X1o5RzVKNXdqcEJNYlVBSmQ2bURkOW5DZlY2bWZBYk1FRHdyVl9KdmJRcVRyd3JRUGNQVkxkX29COEg3QTU3cVF2Q0wxSVNxUEFVZ19iTnd6em9Ta0JWVVdXTnFzZU1GSURXT3N1aHI5RHNCdkdfZThkV0RLUTVYakVRX01IRXJIeFplT0YyNXcteU4tTGp5ZzQ0OWg?oc=5",
-   "source": "De Telegraaf",
    "ts": 1795593600000,
    "banks": [
     "de Volksbank"
@@ -938,6 +931,16 @@
    "themes": [
     "Strategie & product"
    ]
+  },
+  {
+   "title": "Rabobank zet omstreden plan met lagere hypotheek voor 52-plussers in de ijskast: ’We gaan het heroverwegen’",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQa3l5dVRwYmRQRE9CZ2FEMHlsN3FHWTlZN1lvZW9YNy05Z1lDZ3Nzb3Q3VndGWmlvWFVHVGFqcWJzZEozdl9WWjVsXzk4Uld2RV82WlJwd3o1UmFwZjhOb0ZnZ3ZpWlVHcDg4ZkxBck1KZGRsOUgzYVB0Zm5fczhaT0g3dE5lX1JSdjQ4RHkzZzVrMnNqNVRkRVV1OF9GelFTekdNU2djMXpYcXp6TGxTM3p1OUdaMF81bnhQS011NTl6TzZBMGctWHlPbjJXbHRNdkh0RHpPek9rbkFQVUMzWjFMRURHSHpPeGJN?oc=5",
+   "source": "De Telegraaf",
+   "ts": 1795075200000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": []
   }
  ]
 }
