@@ -1,11 +1,7 @@
 {
   "source": "Farside Investors (farside.co.uk), US$ mln, netto dagflow per handelsdag",
-  "updated": "2026-12-08T14:49:14Z",
+  "updated": "2026-12-09T07:46:49Z",
   "btc": [
-    {
-      "date": "19 Nov 2026",
-      "total": -582.3
-    },
     {
       "date": "20 Nov 2026",
       "total": -669.2
@@ -52,14 +48,10 @@
     },
     {
       "date": "08 Dec 2026",
-      "total": 0.0
+      "total": -15.9
     }
   ],
   "eth": [
-    {
-      "date": "19 Nov 2026",
-      "total": -131.2
-    },
     {
       "date": "20 Nov 2026",
       "total": -97.3
@@ -106,7 +98,7 @@
     },
     {
       "date": "08 Dec 2026",
-      "total": 0.0
+      "total": -22.6
     }
   ]
 }
