@@ -1,18 +1,18 @@
 {
   "source": "CoinGecko public treasury (beursgenoteerde bedrijven; excl. ETF's en overheden)",
-  "updated": "2026-12-12T18:48:51Z",
+  "updated": "2026-12-15T16:53:56Z",
   "btc": {
-    "holdings": 1281050.3592943659,
-    "value_usd": 61134387120.12611,
+    "holdings": 1281816.6702070658,
+    "value_usd": 57660954777.22493,
     "companies": 181,
     "top": [
       {
         "name": "Strategy",
-        "holdings": 853000.0
+        "holdings": 853500.0
       },
       {
         "name": "Strive",
-        "holdings": 44210.0
+        "holdings": 44309.0
       },
       {
         "name": "Twenty One Capital",
@@ -21,13 +21,13 @@
     ]
   },
   "eth": {
-    "holdings": 8149577.229976,
-    "value_usd": 11890026338.702066,
+    "holdings": 8157155.229976,
+    "value_usd": 11294670726.994171,
     "companies": 35,
     "top": [
       {
         "name": "BitMine Immersion",
-        "holdings": 6101827.0
+        "holdings": 6109405.0
       },
       {
         "name": "SharpLink",
