@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-19T10:05:16Z",
+ "updated": "2026-12-19T15:28:53Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -15,6 +15,16 @@
   "InsingerGilissen"
  ],
  "items": [
+  {
+   "title": "ABN AMRO biedt 3,05 procent voor spaargeld één jaar vast",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXdQVjU4WVdCV18zYS1ZbnowUDg4S3M4Y01xVnNadGFDRzJLVXhRSzZWNl80SlpsQWg5Z2VuVG01N3RqS0NhMjl3Qm1McXd3NzBfZXBxdHE4NzVWZC1zYnJzVTV6VXdsRHZYbUtsWTBFTVU0elRMdnpSOFdJcG5ReU5XOTNZYldFVGg3TTJDVkgxd2FJdEZSUmx4cw?oc=5",
+   "source": "Crypto Insiders",
+   "ts": 1797660291000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
   {
    "title": "De vierde en laatste beoordelingsronde van het Coöperatiefonds van Rabobank Heerenveen-Zuidoost Friesland is afgerond! Met 12 nieuwe toezeggingen, samen goed voor € 72.400, sluiten we 2026 feestelijk af.",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmVVUExpTDN1ZVFnTzlMalVrd3JKbGNrQ1lzQnE2OElWcDV3UXlYcFUxQXhvZzc4V2Y0eDQzWUF1TnBZOVZzOXdvNnZHcVRWaHpxbkVnQzBWYUpBQ0V5UGlNUF9LLTZ4WTRXakQ2SzliVmZvNXVCWGVmQ0JaQlA4Z1ZNOFdBWWswcDlsVU9OZVlCcFF0N2wzNVRHX3hHV1J1bnF6M2IxN1lablhJUWdydksyXzUyQQ?oc=5",
@@ -108,6 +118,18 @@
    ]
   },
   {
+   "title": "ABN AMRO en Marsh sluiten strategisch partnerschap op het gebied van vermogensbeheer",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObjhXaGdTODMzMHpUZE5CSU9xUDktQUtFLU1KNld3ZWNlZHYxaGRmVFplT1E0WWN6RktWdDZ2UHpIeFcwRWQtRlJ1cDhrc3NoMXowTHdQX3VQZWZwM1dtMlFCWnBFbDVtQVg4bzdYZjFiR1B4YlJIMHRSNmxsdE0yTlRxWWstVlF2YXR3Q1c3RGZmTGN5cEh6RjRuM1JMUGVSeURldlF6VTEzZUNQZlVKajk2Mjh1WUJCclZUUFItSDNLbE92Qkh1NTVjdTZFWUlLellKcURCR001SVU?oc=5",
+   "source": "MarketScreener Nederland",
+   "ts": 1797496940000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [
+    "Private banking"
+   ]
+  },
+  {
    "title": "ABN AMRO Bank N : Investment Solutions en Marsh kondigen strategische samenwerking aan",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHduU0lqbEFiSmU0YjMtMWRyQ1pUWG9fOC10dUZFdEhRZHZ4bkJieDhGQzlvaGU2SGY1bFZET2ZiWHpPNGRQRmNxM0Z5RW1DSTRjRTFpcElxSGtoMjFNZlhmODh5a0F5N2FlOTRRRGhpU3hWZlRibnU2ckQzWmNxRTBaX2Y4VXpDVjBIQ25MUmJ4cHVzT0hnaE9lUlhaM3I4TlY3b09nZW1laEx1a3hqSlAtemtLb0pZZFJfZXVxbVZsUW15MlZiUDdwbTNUX3ctMzFyNnZlT2VjanM?oc=5",
    "source": "MarketScreener Nederland",
@@ -118,11 +140,10 @@
    "themes": [
     "Strategie & product"
    ],
-   "more": 3,
+   "more": 2,
    "also": [
     "MarketScreener Nederland",
-    "Investment Officer",
-    "MarketScreener Nederland"
+    "Investment Officer"
    ]
   },
   {
@@ -214,10 +235,6 @@
    ],
    "themes": [
     "Tarieven"
-   ],
-   "more": 1,
-   "also": [
-    "Newsbit"
    ]
   },
   {
@@ -271,16 +288,6 @@
    "ts": 1797346796000,
    "banks": [
     "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Van Lanschot: ‘We gaan niet allemaal dood door AI, maar moeten wel in actie komen’",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFRrOFhxQkRkUllyYVhHRXRIc1dBUDhMM0JtbkZmR3k3NlQ4bzRXT3A4WmZ3SDB6QVlOeHRuY0NjTVRMYnh5anVHTXo4blpGRGgyUGdqT3dRanplNzNTdWFVT1BGNUNLX1l0Y25zNWdxWG8yVHRYcDF1LW55bG9tS2xKR1hUS0Vzb09TdUR6d1lqVXBmSUZwWnBhOFFEVm1qd21jbkpRcXE2QQ?oc=5",
-   "source": "Brusselse Nieuwe",
-   "ts": 1797340518000,
-   "banks": [
-    "Van Lanschot Kempen"
    ],
    "themes": []
   },
@@ -372,16 +379,6 @@
    "themes": []
   },
   {
-   "title": "ABN AMRO start AI-pilot met Wonderful",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXk3eEthLVlfNlg2d003cTVqSWxPMTlJTjZjamljaVVuSW54WXd2MFlueW5qMlBqX2V0RVp1X3J1ZXJ6Z25ZTXRscVlpSG50VWI4OGhCbUFhMVQ2ZnU2b0REbVBlX0QwTjRHSmRWZWJzMWRUamtPQVV2U1RXaDZOWGpoMzlrQQ?oc=5",
-   "source": "Dutch IT Channel",
-   "ts": 1797318872000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
    "title": "ASN Bank opent derde flagshipstore in Rotterdam",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkZNbVg0dG9mZnRuUEFOMVZDRTlHZ3hDaWlRU0cwdFhTa3VTeU5qQzJCbE10Wmg3MDVwR1R4SHpGcUdaazQ4Um83RmdMa0JKdGw3dHRwUzdzbG16MVdhUTNjT0xZVEtTT0xPaG15QVQwN2x2WXM5OElseU9nbGFSLV9RZVJ1ejdYYUHSAY8BQVVfeXFMT2s5REVScXJUQmFhWENyN1hnOTAzVW03N2RxakNGWGY0bi1hQmYzbHRFc3h6aUZPSFVFbzlhTkxBc1VQOWdWWTlfSEEzeTFNd21nS3o0dkR2RTlfVVdHdWpreUJMR1p2aTVfNlVsTjFQVjhvdmRQTkphZWt3RzJwVVZVME52WlZBaThjNzBjSUU?oc=5",
    "source": "Banken.nl",
@@ -414,6 +411,26 @@
     "ING"
    ],
    "themes": []
+  },
+  {
+   "title": "ECB verhoogt waarschijnlijk opnieuw de rente: dit merken spaarders bij ING, Rabobank en ABN AMRO",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX0kzUE5aZTZELUNZbnVlRGRvRVdCQjVpQ2JQQmNodWFFSVpjQ1JNUm51QXB1cDNnT1dsdXgtRHlNOUNQOHpmVFh2SmpEOHZOV3hsTHBhVlFWY2wxQXgxbDExdjR0MmI5dmpYdlNkbHlDREUwR3A1U01MNGtjOGRjb1ZTTFd1Z0h4X05CRVhKMA?oc=5",
+   "source": "Newsbit",
+   "ts": 1797261240000,
+   "banks": [
+    "ABN AMRO",
+    "ING",
+    "Rabobank"
+   ],
+   "themes": [
+    "Toezicht",
+    "Tarieven",
+    "Strategie & product"
+   ],
+   "more": 1,
+   "also": [
+    "Newsbit"
+   ]
   },
   {
    "title": "ABN Amro geeft medewerkers kerstpuzzel met AI-slop. ‘Hoe durf je dit naar al het personeel te sturen?’",
@@ -506,18 +523,6 @@
    ]
   },
   {
-   "title": "ING Bank voorspelt dat de goudprijs in het vierde kwartaal van 2027 $4.500 per ounce zal bereiken, terwijl zilver meer ruimte heeft voor een sterk herstel.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3czTk4yRFhYTGpQOFBYOTlIMXNIdWJCWHVzdDJkS01qOEU2RmFvbVlCOC1sN3R3RkJWdjdrQnMxTDZveW16N3lMUHJBTEI2a2c0dzBRUURhNUx0M2Q3V1J3NVBqS0ZlYTZ0emc2VHFpVVZUbHZqWE9DaDNRLThfVXdEbXlmSTd1Ny14OFJudWUzdURtMEpVT2RCa3N1SFhzd1l5OXJFQ2lidWxFY0tkVlppZ2lXMElZeHA1cmNKM2o?oc=5",
-   "source": "Vietnam.vn",
-   "ts": 1797180045000,
-   "banks": [
-    "ING"
-   ],
-   "themes": [
-    "Resultaten"
-   ]
-  },
-  {
    "title": "Bosschenaren roepen ING met kunstwerk op tot klimaatactie",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTN3MkdBX21uczF2eDFsSnFMOHBDQ3B1OHJjMVd4cElkTVgyTHA2TG96X1Q0TWJ3NXc1Z0I0Nk9FWVMwX3dWSWYwVnFqSGhNX1JYSTNoSEJtSm5RS3pfVUFmWFBKcjFuZ2Z6alFxbXQ4dG10MWIyOGhIYkloa01UUHkxTXJmOGFVWURwclZ1TFlVWWRIblNF?oc=5",
    "source": "Den-bosch.nieuws.nl",
@@ -554,30 +559,14 @@
    ]
   },
   {
-   "title": "Leden CNV stemmen cao-bod ABN AMRO weg",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tazJHYnAxY3cwdF9YeXZTTUg3N2tzLWQzaF9FTHFqcWVoYjVYN01rUmVHb1JIMjJZcnkxVHdva0dnek56WlJEMjhZbUpiTXQzRTFJeHVzMnZ3cEVBV0VXSU1QRVVzTllVZVlNTU9DU0hCY1laYWhqOHl5aw?oc=5",
-   "source": "ZeelandNet, startpagina van Zeeland",
-   "ts": 1797019539000,
+   "title": "CNV-leden wijzen cao-bod ABN AMRO af",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhdGlpeXB2Y0prcTl3T1VUTGpFTHFfdV9qTzY0M0tFMUQ5WmVTRk9RVzBfemFaa2FTRENYY3NMeENKLWNVYWFqUnYzek1wN1RCX3Y1aC0ycEdPMDZlRU1NaDFNTjVCWVNDOE1fcUE0ZVRoanM?oc=5",
+   "source": "Nieuws.nl",
+   "ts": 1797011261000,
    "banks": [
     "ABN AMRO"
    ],
    "themes": []
-  },
-  {
-   "title": "‘ABN Amro moet zichzelf opnieuw uitvinden’",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1pVRjFJMGVDQ2xFem1ZOV9sbFJTcUJQamUtNEY3N1ZuRmYwbzcyOUtBbmVtRkVPOVF5MFVoNVBkVGR4WDNrWXVoRDkzNHd1ZnItZDZHallHNmdpUkpSV2lFOTJheDJvRnloQ0Z6ZzZlNFB2cnkwdF9ZVUt6aEUzaVFObzJOa05yY1ZyaWdpV3hwUkZy?oc=5",
-   "source": "bnr.nl",
-   "ts": 1797008940000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [
-    "Strategie & product"
-   ],
-   "more": 1,
-   "also": [
-    "Newsbit"
-   ]
   },
   {
    "title": "Rabobank en vakorganisaties bereiken onderhandelingsresultaat over nieuwe cao en sociaal plan",
@@ -595,6 +584,18 @@
    "also": [
     "De Unie",
     "CNV Vakmensen"
+   ]
+  },
+  {
+   "title": "‘ABN Amro moet zichzelf opnieuw uitvinden’",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1pVRjFJMGVDQ2xFem1ZOV9sbFJTcUJQamUtNEY3N1ZuRmYwbzcyOUtBbmVtRkVPOVF5MFVoNVBkVGR4WDNrWXVoRDkzNHd1ZnItZDZHallHNmdpUkpSV2lFOTJheDJvRnloQ0Z6ZzZlNFB2cnkwdF9ZVUt6aEUzaVFObzJOa05yY1ZyaWdpV3hwUkZy?oc=5",
+   "source": "bnr.nl",
+   "ts": 1796976000000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [
+    "Strategie & product"
    ]
   },
   {
@@ -700,14 +701,16 @@
    ]
   },
   {
-   "title": "Luxe conceptstore ‘Villa Arte’ Brink 19 wordt bankier van Lanschot!",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjbWJmSXAtU2lUX2lHbGZQY09fVXNPa0xxbVk3ZnkyUmdtUEZUdkd3ZWlESEdIZ01oTGpmdW5FWUpsZjF5TFNWbjNxb2VNUkRGYUxKZEp4WTB0OXJBVkJtRkxpdHBsX1k?oc=5",
-   "source": "Bol-An!",
-   "ts": 1796774820000,
+   "title": "Video: ABN AMRO positief over risicovolle beleggingen in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjB6UEl1RzRyeHZ2Y0dFVXlQNk9DR0p2b1Y0cHdGRkRlR0M4ektPV09YZS1DSjRfaXBlWTQ4SC1PQ29VSTZYaDAzZzZOT3A2d0E4SjlFMGFzaGh2RjZ6T285X0lpUl8tMEpHVnNYVFVEenlqVmhYODNTQkFSV2tWZFhtOHM5UU5FV29Bcm9ZMHRzRXBYTHJkNmt1ekw2RmxGYXg3ZWpqU2U3SXM?oc=5",
+   "source": "Beursgorilla.nl",
+   "ts": 1796742686000,
    "banks": [
-    "Van Lanschot Kempen"
+    "ABN AMRO"
    ],
-   "themes": []
+   "themes": [
+    "Private banking"
+   ]
   },
   {
    "title": "ABN AMRO: een meerderheid van de leden van De Unie heeft vóór het onderhandelingsresultaat gestemd",
@@ -719,18 +722,6 @@
    ],
    "themes": [
     "Resultaten"
-   ]
-  },
-  {
-   "title": "Video: ABN AMRO positief over risicovolle beleggingen in 2027",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc25Nc3NXVElEYWpmRXJZRzJONzBuLXJ3UVlrTTJFNi1VREpjdVhaVzJOMFZVVnBRWEptcjRNRHVtSjZuWnBPRGhScG9aUE1FLTFINkp0MjJ1ZHZrdmtlZ1VTNGFYV1VnY0RIdHVhRnR6bGZDQTR3NFJXQlpXeFNKUE44WnQxSUJPa2pfTFprb2VFdngzTm9Hb2dQcnRlOThFQmRyb2J3?oc=5",
-   "source": "Belegger.nl",
-   "ts": 1796716800000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [
-    "Private banking"
    ]
   },
   {
@@ -894,9 +885,10 @@
     "ABN AMRO"
    ],
    "themes": [],
-   "more": 2,
+   "more": 3,
    "also": [
     "MarketingTribune",
+    "Adformatie",
     "Sponsorreport"
    ]
   },
@@ -986,6 +978,16 @@
    "themes": [
     "Strategie & product"
    ]
+  },
+  {
+   "title": "ASN, SNS, RegioBank en BLG delen één €100.000-spaargrens",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkg3VnhaTGNLV2RZV2RpU283ZnBRYXZlWnpWMm5wWDlCME5ZMmh0b2JTSTdpbjBDU0RXS0hFZGxva216cTlwUkVjRDJBS214a3NmNEpjMllXZkd4MU5UdjY3ZmlvT3djSy1TZ2sxRGRkRFUwSnpRa1VPbjZqWDJFSXYybC1FT184QjlveURkSUl5QmsybUJ6TXBsZDlUdHJQNVJKcU84LWVnbXNaamc?oc=5",
+   "source": "De Dagelijkse Standaard",
+   "ts": 1796630400000,
+   "banks": [
+    "de Volksbank"
+   ],
+   "themes": []
   }
  ]
 }
