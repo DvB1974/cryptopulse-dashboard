@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-20T15:42:09Z",
+ "updated": "2026-12-20T20:07:03Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -19,7 +19,7 @@
    "title": "Bunq-topman waarschuwt na 'AI-hacks': spreid je spaargeld over verschillende banken",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDdiUU11VFVsdFp2b2ZGOW1JdV9Jc2MtMXhMMTNLOVRfTHc1VjZyelI2cWllZmpybGxORjVFX0VDNl8yMGs0Uk0yQ3RLQ1JBVjkwcHdNZU5RQUhoT2g5TlA4ZklaN0FaZUJkSjUzbXlid2RDMEVHbUtTdk9ZSm8xUVFob0tFUEtwdWtDeWlzeFE1b2dHTktNdEtULVZjQjYtTXdoWFkwYWtWdw?oc=5",
    "source": "WNL",
-   "ts": 1797771900000,
+   "ts": 1797772500000,
    "banks": [
     "bunq"
    ],
@@ -69,6 +69,10 @@
    ],
    "themes": [
     "Strategie & product"
+   ],
+   "more": 1,
+   "also": [
+    "GeenStijl"
    ]
   },
   {
@@ -180,32 +184,12 @@
    ]
   },
   {
-   "title": "Bunq-klant die door fraude 81.000 euro verloor vangt bot bij klachteninstituut",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTE9EZWhSaWVwaFR3Vks4Uk1WanhhaXc5TGM5Rms2dnFpWXZpTlVKYlBPRTNhbzFUQXhlQ2p1bjRfdzhHMjEtZWxxNlRzeHh0RmdGeDA2VnhNZ19zeVBmVVVzMG5TQ3BlY3YxRllrVUcyLUh4ZVhld1p5UUVFVVkzTk1ZWTJwQmloem9oV2FMbFFWZXZydDIwcHl6bWFmbjlKcDVYNjlCdFZmWVdGZnRVRHRMZW0yVnUtZVQyc1Z3?oc=5",
-   "source": "Nieuwskoerier.nl",
-   "ts": 1797432386000,
-   "banks": [
-    "bunq"
-   ],
-   "themes": []
-  },
-  {
    "title": "Rabobank en TechniekHuis slaan handen ineen voor technici van morgen",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1pQT3RKWTQ1dWFaRXNQbHZacWtkU0JYVWhYdmh1RG9aT2NmN0R5cS1GbVUxUC1nRl84OEpfNE9UQ0lzZ3FuTUZ3XzZzbl9tcmk2cG03SmxvbHIyTnZaY0ZXandmd0NKREc5d25VRnU3SXZ4dnEzNzRSVGhnelNrZlNQLXdmYnIzVVB3SDFpekp6UVpqLXdtN1A4TXRxTVdwQWR6QTJfUndqTUgtOS1fVDUzRjlNam82VjgyYVB3?oc=5",
    "source": "Rabobank",
    "ts": 1797431096000,
    "banks": [
     "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ING voorziet stagnatie op woningmarkt, ’Kopers zijn licht pessimistisch’",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2VUXzIwWFREcnZXZUVqTG1TX01VRDh3Z2FMZDV4d28yVG03eWpORW13YTkybVpwWTZQZ3JqVndOWWdnTHhNTTNoQmpyWFRWb19tOHlwOTBuaUV5VV9oaW9uV1RDR3VwR3hzNkN6OU15M2NsRkRucWZiNURQSXI3WEN2VEJJSnB2ZlhOT1ZIcXNMdkNlZWJoSFFITGNnLS1Jc3VLbnNjV0liaWpKZ19saDlNeDdCSExUQ3B3ZA?oc=5",
-   "source": "De Telegraaf",
-   "ts": 1797429600000,
-   "banks": [
-    "ING"
    ],
    "themes": []
   },
@@ -244,6 +228,16 @@
    "themes": [
     "Tarieven"
    ]
+  },
+  {
+   "title": "ING voorziet stagnatie op woningmarkt, ’Kopers zijn licht pessimistisch’",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2VUXzIwWFREcnZXZUVqTG1TX01VRDh3Z2FMZDV4d28yVG03eWpORW13YTkybVpwWTZQZ3JqVndOWWdnTHhNTTNoQmpyWFRWb19tOHlwOTBuaUV5VV9oaW9uV1RDR3VwR3hzNkN6OU15M2NsRkRucWZiNURQSXI3WEN2VEJJSnB2ZlhOT1ZIcXNMdkNlZWJoSFFITGNnLS1Jc3VLbnNjV0liaWpKZ19saDlNeDdCSExUQ3B3ZA?oc=5",
+   "source": "De Telegraaf",
+   "ts": 1797400800000,
+   "banks": [
+    "ING"
+   ],
+   "themes": []
   },
   {
    "title": "Ohpen overgenomen door Cognizant, Rabobank wordt klant",
@@ -354,11 +348,10 @@
    "themes": [
     "Resultaten"
    ],
-   "more": 3,
+   "more": 2,
    "also": [
     "ASN Bank",
-    "CNV Vakmensen",
-    "De Unie"
+    "CNV Vakmensen"
    ]
   },
   {
@@ -408,22 +401,22 @@
    ]
   },
   {
-   "title": "Hoofdeconoom Triodos Bank Hans Stegeman te gast in Oosterbeek",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjQ4eWNJcF8tRlZhX0YtekR6TGcyVzVrbGN1TUJDQkdiRFlLMkQ2ZWpYTDVhOHBhQ1JTaTNmbkFWWEtEbElack53MmpITkF4NjV2X0tKU1RKYmRLLXZaTG83aExPR044ZW9tVGo5RXRwV2tTa054SE9Vd0NUbmJ1c3EtUDNibUtKVl9KQWt2X1NDemZCMDRvZ0VZWllwaVlrZkdLTmE4OHJxc052aG9aZHV4NA?oc=5",
-   "source": "rijnenveluwe.nl",
-   "ts": 1797274083000,
-   "banks": [
-    "Triodos"
-   ],
-   "themes": []
-  },
-  {
    "title": "Waarom we juist ING aanklagen: de uitstoot",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHZQTnJQRjhrZTdGd1BRV0h5VnZWVG5SaV94ZE9ZbC1keHh0Y0k1cndxeTdfQ0pLd1FPZ3dobk9xMHh4dXpLejVzM1dqYWszaUZFVi1hMkQ5QURlcTczZkRTRUpZYmd2ckxwSXFxOUlrbFJEUkJ3VV94RTljam1lNA?oc=5",
    "source": "Milieudefensie",
    "ts": 1797268152000,
    "banks": [
     "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Hoofdeconoom Triodos Bank Hans Stegeman te gast in Oosterbeek",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVQ5Z1MzeUxXV1JEc1ZXVXRxYThnQmdUTXU2eWFTOXFXMGZmY3lwbkV2b3R5XzVOWkxGRWJDS2JNUHFBMF9nQjFRN3RscnpRUmZjSGw1TF9jWWxlQ0VLUVlkbnBrTzBjQjl3bWFBZjhwbEFiSE1wMk9pZTFHSHpVeHpOQnFxc1BNU1g5MmJqV3Z5blh0cUQxQUl2MzgxSERDUmNzeXFlWnBPNU5aSV9CNg?oc=5",
+   "source": "rijnenveluwe.nl",
+   "ts": 1797267733000,
+   "banks": [
+    "Triodos"
    ],
    "themes": []
   },
@@ -725,6 +718,16 @@
    ]
   },
   {
+   "title": "Ook ABN Amro ziet dat AI verdienmodel accountants en adviesbureaus onder druk zet",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLUx5Y0x0Rk1kaXF6U2drOC1WTHZFaWdHS0tCSm1JallYTE1Yd3FWajR3a2tQbkJtdTZyOTctOURBdkRDeV9KZ0Y2czd1WkVYekRibHhiakxNdkFpYmNzR3c2MXFfRW9DYm5Sbl8zd0hEcE83N3FGdFAxX0c0d01YT0Y4RGhTb094VjNaNVpEdGVtTjdBWV9OemdrOXRRQnFSWEszUmlZVWozRjA0V1N3VUh6SkxMX2xXUzJndzhxQmM?oc=5",
+   "source": "Accountant.nl",
+   "ts": 1796803200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
    "title": "ABN AMRO verwacht ook in 2027 geen groei voor de flexbranche",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONS13Wi1WQzFvcWliMkVLVE5qcHZRWHhLTk5mcU95bVhRLXNiUTBVYThoQUt5cndLLUp2TzZDdnhWMWpaXzIwODUwbEVxd2R3UnVLTzM5eUo2UndnUWhNTGV5aFUta3o4SVAtczhZUDFsMl9UdG5wRFE3VjhIQ2tzUUN1YWJsSHNhT0VLcUtYZTNYUVRCMzl0UW1XcklWWVJx?oc=5",
    "source": "Flexmarkt",
@@ -910,10 +913,9 @@
     "ABN AMRO"
    ],
    "themes": [],
-   "more": 2,
+   "more": 1,
    "also": [
-    "ABN AMRO",
-    "AMweb"
+    "ABN AMRO"
    ]
   },
   {
@@ -947,26 +949,11 @@
     "ABN AMRO"
    ],
    "themes": [],
-   "more": 4,
+   "more": 3,
    "also": [
     "MarketingTribune",
-    "FONK magazine",
     "Adformatie",
     "Sponsorreport"
-   ]
-  },
-  {
-   "title": "ABN Amro zet Vopak op de kooplijst",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRnF1NWU1bERtSk1HSE4zZFI5ZlAzZHNQTkVCQWc2NUt4WjRqYVlYNHlwcnBmc0UxWnVxelhDemptUmViUGxFMUhBTm5PRGhURVExWnhZZHRYbHkteUNqOThUbFFfSnpiaHNxRkNjSDR3V3JiRDAtd1dLYzhCS1dObnprRlFKdVNf?oc=5",
-   "source": "Beursgorilla.nl",
-   "ts": 1796630400000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "Accountant.nl"
    ]
   },
   {
@@ -979,6 +966,20 @@
    ],
    "themes": [
     "Strategie & product"
+   ]
+  },
+  {
+   "title": "ING: volgende stappen in het cao-proces",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaWpPclJvUVI5YTVKVUdJVDJIUzhJUV9TMUV4OEx4WHFnYTZSdDdXaVlwNHlpT3dhclRXNE1WOUZhMDBlRk8xa21HZGxXYkZCaWNUc1FKREZnUWpzRnRZS0NFN2ltazdQTVR1bzc4MjB4RWxhRUM1QWRkT1VDSUZfRUxxZmg?oc=5",
+   "source": "De Unie",
+   "ts": 1796630400000,
+   "banks": [
+    "ING"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "www.cnv.nl"
    ]
   }
  ]
