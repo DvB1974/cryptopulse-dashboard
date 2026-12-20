@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-20T20:07:03Z",
+ "updated": "2026-12-20T23:36:52Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -15,6 +15,18 @@
   "InsingerGilissen"
  ],
  "items": [
+  {
+   "title": "Bunq-CEO Ali Niknam spreekt over gevaren AI-hacks. Minister Boekholt-O'Sullivan bezorgd over... Albert Heijn koopzegels",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLbzNnUGk5d1BFVW14eVNIelk1N3lqUi0ycmpVRmZ3S0hSemtnb05fYzNiSm41cWoyamxxQWZDRG9BUko1UFpoVTV1bjJWU0N2ZFN6aUo0d2V2aERHR0lUTHpOeTJwQQ?oc=5",
+   "source": "GeenStijl",
+   "ts": 1797800537000,
+   "banks": [
+    "bunq"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
   {
    "title": "Bunq-topman waarschuwt na 'AI-hacks': spreid je spaargeld over verschillende banken",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDdiUU11VFVsdFp2b2ZGOW1JdV9Jc2MtMXhMMTNLOVRfTHc1VjZyelI2cWllZmpybGxORjVFX0VDNl8yMGs0Uk0yQ3RLQ1JBVjkwcHdNZU5RQUhoT2g5TlA4ZklaN0FaZUJkSjUzbXlid2RDMEVHbUtTdk9ZSm8xUVFob0tFUEtwdWtDeWlzeFE1b2dHTktNdEtULVZjQjYtTXdoWFkwYWtWdw?oc=5",
@@ -60,19 +72,15 @@
    ]
   },
   {
-   "title": "Bunq slaat vleugels uit naar Canada, het geboorteland van ceo Ali Niknam",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV0tTaHRIaUtLSTdBYk1JT2hFcnlONEZ2OG1SVEpIeWtLZFFXampRYWtuUFZtU21YOTBOeTQ3M3dDYm82dEtoVlYtUWNXU3hoSWt6NTRRRC1QQzN6NDJ2NENweS1mdzNreUR3c2pwNlFqbVM4U0xsZlI3NUhYb3F5OEZRUGJJZTdKSGdWRW9LR0s0am9GRG91aGVCc1ZIQUFjN2ZiRFFkaWxyNW00?oc=5",
+   "title": "Bunq slaat vleugels uit naar Canada, het geboorteland van topman Ali Niknam",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSk8yNU1MdU9temw0VXRUTXZHTklYRDhHbzNFMjh4dmZEQ0pPTnJzcldraU45OHNQekFaaENQVEM2RGt3RlR1SDNjSUozQksxdU9MQ0VhS3cydWpXWXc0SGgxODRHczFVZTZ3cXRERlNLWHdFNHItRlVsNm44MTk2QlNMdUFGcF84eGNDdHZWUFdmLXN0OWNaYXg2aDlFdDZDdWlSM0JkVlFwMFVUMS1rbw?oc=5",
    "source": "AD.nl",
-   "ts": 1797599485000,
+   "ts": 1797599460000,
    "banks": [
     "bunq"
    ],
    "themes": [
     "Strategie & product"
-   ],
-   "more": 1,
-   "also": [
-    "GeenStijl"
    ]
   },
   {
@@ -182,6 +190,16 @@
    "themes": [
     "Toezicht"
    ]
+  },
+  {
+   "title": "Bunq-klant die door fraude 81.000 euro verloor vangt bot bij klachteninstituut",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTE9EZWhSaWVwaFR3Vks4Uk1WanhhaXc5TGM5Rms2dnFpWXZpTlVKYlBPRTNhbzFUQXhlQ2p1bjRfdzhHMjEtZWxxNlRzeHh0RmdGeDA2VnhNZ19zeVBmVVVzMG5TQ3BlY3YxRllrVUcyLUh4ZVhld1p5UUVFVVkzTk1ZWTJwQmloem9oV2FMbFFWZXZydDIwcHl6bWFmbjlKcDVYNjlCdFZmWVdGZnRVRHRMZW0yVnUtZVQyc1Z3?oc=5",
+   "source": "Nieuwskoerier.nl",
+   "ts": 1797432386000,
+   "banks": [
+    "bunq"
+   ],
+   "themes": []
   },
   {
    "title": "Rabobank en TechniekHuis slaan handen ineen voor technici van morgen",
@@ -521,18 +539,6 @@
    ]
   },
   {
-   "title": "ING Bank voorspelt dat de goudprijs in het vierde kwartaal van 2027 $4.500 per ounce zal bereiken, terwijl zilver meer ruimte heeft voor een sterk herstel.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3czTk4yRFhYTGpQOFBYOTlIMXNIdWJCWHVzdDJkS01qOEU2RmFvbVlCOC1sN3R3RkJWdjdrQnMxTDZveW16N3lMUHJBTEI2a2c0dzBRUURhNUx0M2Q3V1J3NVBqS0ZlYTZ0emc2VHFpVVZUbHZqWE9DaDNRLThfVXdEbXlmSTd1Ny14OFJudWUzdURtMEpVT2RCa3N1SFhzd1l5OXJFQ2lidWxFY0tkVlppZ2lXMElZeHA1cmNKM2o?oc=5",
-   "source": "Vietnam.vn",
-   "ts": 1797180045000,
-   "banks": [
-    "ING"
-   ],
-   "themes": [
-    "Resultaten"
-   ]
-  },
-  {
    "title": "Bosschenaren roepen ING met kunstwerk op tot klimaatactie",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTN3MkdBX21uczF2eDFsSnFMOHBDQ3B1OHJjMVd4cElkTVgyTHA2TG96X1Q0TWJ3NXc1Z0I0Nk9FWVMwX3dWSWYwVnFqSGhNX1JYSTNoSEJtSm5RS3pfVUFmWFBKcjFuZ2Z6alFxbXQ4dG10MWIyOGhIYkloa01UUHkxTXJmOGFVWURwclZ1TFlVWWRIblNF?oc=5",
    "source": "Den-bosch.nieuws.nl",
@@ -556,7 +562,7 @@
    "title": "Video: ABN AMRO waarschuwt voorzichtig te zijn met Europese beleggingen",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUZGOURJeEZPTmJmc240YVBKX1NOaGtEdkRQQjVBbXQ1a2t5eENpeFpRMnRfR1ZXTk9XblQ0UWtYOGZRMWJ1YWxLV0VUTjBjbGZfRWRYNGpYZDVDWmNaSW1VemR4NWtnS0IxZlVYMGtpaEJoemp6eUc5QV9iU0NlN01yZkdZMzYzdDU5TUZvQlFyMXo0bmc5NjhCMGVuT1hvNkFMMFVLUTFMdjNj?oc=5",
    "source": "IEX.nl",
-   "ts": 1797070080000,
+   "ts": 1797062400000,
    "banks": [
     "ABN AMRO"
    ],
@@ -742,22 +748,22 @@
    ]
   },
   {
-   "title": "Luxe conceptstore ‘Villa Arte’ Brink 19 wordt bankier van Lanschot!",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjbWJmSXAtU2lUX2lHbGZQY09fVXNPa0xxbVk3ZnkyUmdtUEZUdkd3ZWlESEdIZ01oTGpmdW5FWUpsZjF5TFNWbjNxb2VNUkRGYUxKZEp4WTB0OXJBVkJtRkxpdHBsX1k?oc=5",
-   "source": "Bol-An!",
-   "ts": 1796803200000,
-   "banks": [
-    "Van Lanschot Kempen"
-   ],
-   "themes": []
-  },
-  {
    "title": "Putin staat lokaal bedrijf toe 100% van de aandelen van bank ING in Rusland over te nemen",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVDhvUzVFLXhPWUlNd0F6akNfQUNsNDZic2w5ZDN0NUVORDFydV81dUtpdWp4ZDNWN3VBUkVyY3RvSDdVZURyYWJhdTNhZFdGMXNzbVQyRzFlemRIRW9yX1dSdzNXbTVrR0lKbF9nZW50RU52WkVud3FqX2lyOFpyUzhXb1JnTllhY1Y4Wm5KeHJzQTE2RVBVWFV3SXZVdEtmRmlEOGQtcmJ3NkFBdGZOWGVfMll0dklsczc3NE5wMFhpTDNvWTd1YlB2N08?oc=5",
    "source": "IDNFinancials",
    "ts": 1796799600000,
    "banks": [
     "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Luxe conceptstore ‘Villa Arte’ Brink 19 wordt bankier van Lanschot!",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjbWJmSXAtU2lUX2lHbGZQY09fVXNPa0xxbVk3ZnkyUmdtUEZUdkd3ZWlESEdIZ01oTGpmdW5FWUpsZjF5TFNWbjNxb2VNUkRGYUxKZEp4WTB0OXJBVkJtRkxpdHBsX1k?oc=5",
+   "source": "Bol-An!",
+   "ts": 1796774820000,
+   "banks": [
+    "Van Lanschot Kempen"
    ],
    "themes": []
   },
@@ -848,11 +854,7 @@
    "banks": [
     "Rabobank"
    ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "Rabobank"
-   ]
+   "themes": []
   },
   {
    "title": "NS, Rabobank en ASML gaan strijd aan met verkeersellende: werktijden moeten op de schop",
@@ -966,20 +968,6 @@
    ],
    "themes": [
     "Strategie & product"
-   ]
-  },
-  {
-   "title": "ING: volgende stappen in het cao-proces",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaWpPclJvUVI5YTVKVUdJVDJIUzhJUV9TMUV4OEx4WHFnYTZSdDdXaVlwNHlpT3dhclRXNE1WOUZhMDBlRk8xa21HZGxXYkZCaWNUc1FKREZnUWpzRnRZS0NFN2ltazdQTVR1bzc4MjB4RWxhRUM1QWRkT1VDSUZfRUxxZmg?oc=5",
-   "source": "De Unie",
-   "ts": 1796630400000,
-   "banks": [
-    "ING"
-   ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "www.cnv.nl"
    ]
   }
  ]
