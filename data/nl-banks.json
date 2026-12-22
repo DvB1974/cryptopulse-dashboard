@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-22T11:40:28Z",
+ "updated": "2026-12-22T19:22:30Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -16,12 +16,66 @@
  ],
  "items": [
   {
+   "title": "ABN Amro bouwt bankdiensten aan Internationaal Strafhof vanaf februari af vanwege Amerikaanse sancties",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS1VRdVZQWmpWQk9iVkhCZmpBSTlaUXZUeU40OTEzVzIwTERudUJUV3hXa25Da2hKOHYteVZLdDZNQmplSWlhdXlTd1hSdHczYTR1T3dKTzIzWXBveU5KUFVhU1d0eGpCQnBhZnFDbkxFbFg5eWZPMDhQM2NpcVBheURwQUV4RzBNVFZFMlZtUmtwd2pTbXVSbGY3WFJYUEs1aUFaUFkwcGs1MGtUR3dwS21zTFhmVUFsRDI2eA?oc=5",
+   "source": "AD.nl",
+   "ts": 1797956220000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [
+    "Toezicht"
+   ],
+   "more": 9,
+   "also": [
+    "de Stentor",
+    "De Gelderlander",
+    "bnr.nl",
+    "NU",
+    "NU"
+   ]
+  },
+  {
+   "title": "Minister Heinen: toezichthouders beoordelen klimaatbelofte ING, niet het kabinet",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSUtlbXpRR0hYQ3BJSnpJX0NlcV85Sl9ILWMzZUY1TE91NUttQzRSQlVITzNkV2hSQ1R1QW15N1ZrcWlqMHBqbEc2TVQxdXVrUTVLM0dhbEx1TzVuM1JsdTdidXR1eGl3UnhndFVFX3ZjSTVQQU5ZUkItZzBjRGNsM21EalJibjRBMWZWWFFtRjlKNWg2NDVWOHBST3RGRzkxOTlubDNBS05hZ3hIWjRvekR1QVJ2UUtlUnZxZlRSUGo?oc=5",
+   "source": "Duurzaam Financieel",
+   "ts": 1797954607000,
+   "banks": [
+    "ING"
+   ],
+   "themes": [
+    "Toezicht"
+   ]
+  },
+  {
+   "title": "bunq verhoogt rente op termijndeposito's",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdWgtRUZDWm02SnBDOTd3VXo2cmRTM2pfTVRGTUUxZ3ZXQzVRRGFvZUFEVEpmbUFJUE1hTWR5am1ha19nLWIyV1FnRXQxMmt6WmhsV2F2Z0NMNHZ4VUcxcE1RUERCenZkbTA3TkFscm8zTHV4NEpkUHh5dUNtMXhaWVRYaV9ZTUIwUjN4WGZjWHBMaWs?oc=5",
+   "source": "Persberichten.com",
+   "ts": 1797947280000,
+   "banks": [
+    "bunq"
+   ],
+   "themes": [
+    "Tarieven"
+   ]
+  },
+  {
    "title": "Waarom raadt de baas van bunq je aan ook bij een andere bank een rekening te openen?",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWdBU3QtNjdneGdLX1NGRXc2S1lNRHkxcUNMUlhtREowT19nQjJDQzNKTjM5M2NSVVBMVkZNZElLVXBFQXdpNEVWb2l3aWxmbTAyc1V2aTd3UVdJQTFOQ0VsNWdiVi1Sak4yVnBjUmhmelBGTmxxc29Xb2xWQWJNblM1U1ZpN3h4LVBfUU9n?oc=5",
    "source": "www.debelegger.nl",
    "ts": 1797885902000,
    "banks": [
     "bunq"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ING: een update rondom de cao-onderhandelingen",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUdZUGdzMTBmME56VDNZVmlPWmNmMlJOR0tPRmJzdU4xZ1R3WE1yLW1ubzAtNFZsYUxNcFRacVU5VmtlQmcydkVBNUhvLU1OcDV4Wm9TUG9xc0RkS1FwM1JJbGp2a2h3dzdhblhqRF80Qk9faWxObXN6ZFBZdVFPYjdTV2FOMlBVNFItY1d3?oc=5",
+   "source": "De Unie",
+   "ts": 1797879284000,
+   "banks": [
+    "ING"
    ],
    "themes": []
   },
@@ -36,12 +90,12 @@
    "themes": []
   },
   {
-   "title": "ING: een update rondom de cao-onderhandelingen",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUdZUGdzMTBmME56VDNZVmlPWmNmMlJOR0tPRmJzdU4xZ1R3WE1yLW1ubzAtNFZsYUxNcFRacVU5VmtlQmcydkVBNUhvLU1OcDV4Wm9TUG9xc0RkS1FwM1JJbGp2a2h3dzdhblhqRF80Qk9faWxObXN6ZFBZdVFPYjdTV2FOMlBVNFItY1d3?oc=5",
-   "source": "De Unie",
-   "ts": 1797858221000,
+   "title": "Evi van Lanschot: inkomensgat overbruggen met lijfrente of box 3?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0E0M1JYTHBibHVBUndKVngzb285RWFBTTVpcWhrXzB5SUtmb2ZCV3hSb0xJWmhxZ1U5bllBSDdGc1Z1UDgwZk00TFQwQXY5bHFkNnBqWFhIYnJPc2dubUhQVmVZd0xpd19DVUY5aldVT244S1FTaGZTSWloWlhBMjVhbnVCeEFCYlhXdWVtMWNKQlBkTkVz?oc=5",
+   "source": "VVP online -",
+   "ts": 1797854518000,
    "banks": [
-    "ING"
+    "Van Lanschot Kempen"
    ],
    "themes": []
   },
@@ -439,11 +493,10 @@
    "themes": [
     "Resultaten"
    ],
-   "more": 3,
+   "more": 2,
    "also": [
     "ASN Bank",
-    "CNV Vakmensen",
-    "De Unie"
+    "CNV Vakmensen"
    ]
   },
   {
@@ -523,40 +576,6 @@
    ]
   },
   {
-   "title": "ING Bank: cao loopt af op 31 december. Wat nu?",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWVERmxOeE14cEV4cjU2eENmV01WSkFVV0FYaHpoOGlZSGtpbWVTRm9ZcGI4TXM0WVRZWFZpN1Q2V0tzVTdBUERPbURrUjh4U1F4XzZQb2hnSjZEQXRUTmFuTWxVYkcxTHc3RHZoMmtDNjVNRWU0Y1A3YUFfYXZJWmRzWXM0anFvSWxn?oc=5",
-   "source": "De Unie",
-   "ts": 1797259279000,
-   "banks": [
-    "ING"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ABN Amro geeft medewerkers kerstpuzzel met AI-slop. ‘Hoe durf je dit naar al het personeel te sturen?’",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUI0ZFgtMWhzZzZ1eTAtekxudHY0MVBnOWdHblg5ZzZNMWNjbTd4bkgycmVxNzVRT1NSd2FocVQ3YTBJQmhEelVpZU5mVTVXRGpvOG1CM3FwdndvX1RyVTc0akY5N0Z6eDJmQ3VvLV9ORlZXUndYTkF6ZHhxRDFWV1I2WXRYNmJhazRrYUJXNnJVdnY1S0FTTDVodUdRZGdXTVNhdWptUEFnZU5obVNaY3E2QlFROFNUZ0k2aXNuTnczZ2tTV3Z1ZnRXR2dKM25ITG1MbWV3?oc=5",
-   "source": "de Volkskrant",
-   "ts": 1797258540000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ABN AMRO geeft personeel AI-puzzel cadeau vol bizarre fouten: 'Beschamend'",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnVzczd5Z2M3WHlLSmZ2UmdfeGhNTjdRQnh5YmExdGVSWnlTZ0tRaWlvOElhTkdWLTBzenlWQzFGeVktSTEtZ0ZQZE00NDFXMF9tMER1b0Z0V3hDSnF2SzZjdEMxbmJsTVFoaDc1S05lZ1VrOGVVX18zMFdwMVBLTGlvSnl3MDVDcW11dEVzMkpXd1BIdS1ic0tiYXlIaEFzekdrUWtjcnpqc0g2UjdkakRR?oc=5",
-   "source": "RTL.nl",
-   "ts": 1797255407000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "AD.nl"
-   ]
-  },
-  {
    "title": "Rabobank ondersteunt fieldlabonderzoek naar waterstof op agrarische bedrijven",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM2FyT05LTnhQb0ZJUEVqclpwTHZFV1pqWHBsTUJxMVRMZHg1czNpTWI3Zm9ib3J3MUk1V1RXRTdsQThEVDg3V1lhSHFXNXIxVlhFMmdCeFphMGk5TGFhUHgxcGlMM05Xa21DMDdoZl9NYk5pZXQxdmNZS3QzSTVKc3Rzb2lQYldWaENiOXJCZ2RJeVRiczMwdU1pWHZhR3ZkalBLVThZbkFvR01MVHZIZHFRc3REV2xncUFEV1UtRXVyUDVYTDhoMkJR?oc=5",
    "source": "Rabobank",
@@ -585,6 +604,30 @@
    ]
   },
   {
+   "title": "ABN AMRO geeft personeel AI-puzzel cadeau vol bizarre fouten: 'Beschamend'",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnVzczd5Z2M3WHlLSmZ2UmdfeGhNTjdRQnh5YmExdGVSWnlTZ0tRaWlvOElhTkdWLTBzenlWQzFGeVktSTEtZ0ZQZE00NDFXMF9tMER1b0Z0V3hDSnF2SzZjdEMxbmJsTVFoaDc1S05lZ1VrOGVVX18zMFdwMVBLTGlvSnl3MDVDcW11dEVzMkpXd1BIdS1ic0tiYXlIaEFzekdrUWtjcnpqc0g2UjdkakRR?oc=5",
+   "source": "RTL.nl",
+   "ts": 1797235200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "AD.nl"
+   ]
+  },
+  {
+   "title": "ABN Amro geeft medewerkers kerstpuzzel met AI-slop. ‘Hoe durf je dit naar al het personeel te sturen?’",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUI0ZFgtMWhzZzZ1eTAtekxudHY0MVBnOWdHblg5ZzZNMWNjbTd4bkgycmVxNzVRT1NSd2FocVQ3YTBJQmhEelVpZU5mVTVXRGpvOG1CM3FwdndvX1RyVTc0akY5N0Z6eDJmQ3VvLV9ORlZXUndYTkF6ZHhxRDFWV1I2WXRYNmJhazRrYUJXNnJVdnY1S0FTTDVodUdRZGdXTVNhdWptUEFnZU5obVNaY3E2QlFROFNUZ0k2aXNuTnczZ2tTV3Z1ZnRXR2dKM25ITG1MbWV3?oc=5",
+   "source": "de Volkskrant",
+   "ts": 1797235200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
    "title": "KBC Securities en Van Lanschot Kempen Investment Banking lanceren Falcore, een 50/50 joint venture",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdXBpNU5vSlRfVXZEN3ZvRzB5VjA4U0V6X08zT0p4LU40RXM0a3EzdnZZUm05V3lZczFvSjROd1g2MjNMM2wzVlpMNW1fZjkySk9HX1g2VDhSVXlQWHllal9OYUJYVVNMSE8tQlZzRWRnaldNb0RVQ1lDclVMRGNYOUlzSGRDb2NoNXZxVDdCWGRvMGRrZi1tSUxlV0FZdHFaRnl6Mlh2b05peEEtYWhvZ3hRalJJYmFZNDk3NVZ3?oc=5",
    "source": "newsroom.kbc.com",
@@ -595,7 +638,7 @@
    "themes": [],
    "more": 2,
    "also": [
-    "Beurs.nl",
+    "De AandeelHouder",
     "Banken.nl"
    ]
   },
@@ -616,7 +659,7 @@
    "title": "Bosschenaren roepen ING met kunstwerk op tot klimaatactie",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTN3MkdBX21uczF2eDFsSnFMOHBDQ3B1OHJjMVd4cElkTVgyTHA2TG96X1Q0TWJ3NXc1Z0I0Nk9FWVMwX3dWSWYwVnFqSGhNX1JYSTNoSEJtSm5RS3pfVUFmWFBKcjFuZ2Z6alFxbXQ4dG10MWIyOGhIYkloa01UUHkxTXJmOGFVWURwclZ1TFlVWWRIblNF?oc=5",
    "source": "Den-bosch.nieuws.nl",
-   "ts": 1797171661000,
+   "ts": 1797148800000,
    "banks": [
     "ING"
    ],
@@ -626,7 +669,7 @@
    "title": "Rabobank: Inflatie en belastingen vreten aan de koopkracht",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3ctNXhVNXZGVTlBaU4yNG9XbThzUG1rMVlnNktMeUN5ZEFhSVdMTGpUQ1Y4ZXhRdTNMYXZvejN6THN4SFFRZWduZ1BrcFE3Ynh4c2tjOTZDOUxMQXppX3ExQUNrQXBxQUtvZDZqaGY0MjlMc3JpSHFabUhnRHRyQ2UzTndRMnJSNjBUUUxZRlhPbS1tckx3QjhZNzU?oc=5",
    "source": "AD.nl",
-   "ts": 1797167368000,
+   "ts": 1797148800000,
    "banks": [
     "Rabobank"
    ],
@@ -647,16 +690,6 @@
    "also": [
     "NU"
    ]
-  },
-  {
-   "title": "Kerken vragen ING te stoppen met fossiel. ‘Vergeef ons, en het systeem waar we onderdeel van zijn’",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWFtSTJPcGZPelItcmdpNTVaOWFFNVJ4OVkyR1phWHNJZ2J6V1dVYXJQdTF5OHRTTHZEZE1pNXcwTFprZnZuNzJBX2U2Mktoak0wOUdnS2hlelRvMG4yZDdieVVkd2RSUzkwTXhPRVRmTE1heEdrXzdkYTJ6b21FYV9nTHR2VHFleGtsSXFVV1lKeHhiRzVPQ2VPWjlZa2xBLXVSRm52eEJZSzVzVW13ckZ3X3NLWjc0T1lDdWFJSFN5ZWtLa1Bua21XRlFwd2FKa0FBcGRR?oc=5",
-   "source": "Nederlands Dagblad",
-   "ts": 1797062400000,
-   "banks": [
-    "ING"
-   ],
-   "themes": []
   },
   {
    "title": "ABN AMRO Bank N.V. kondigt vertrek van Michiel Lap uit de raad van bestuur aan",
@@ -706,8 +739,8 @@
    ],
    "more": 2,
    "also": [
-    "CNV Vakmensen",
-    "De Unie"
+    "De Unie",
+    "CNV Vakmensen"
    ]
   },
   {
@@ -767,12 +800,11 @@
    "themes": [
     "Strategie & product"
    ],
-   "more": 4,
+   "more": 3,
    "also": [
     "Nieuws.nl",
     "Het Financieele Dagblad",
-    "bnr.nl",
-    "MarketScreener Nederland"
+    "bnr.nl"
    ]
   },
   {
@@ -926,11 +958,10 @@
     "ING"
    ],
    "themes": [],
-   "more": 4,
+   "more": 3,
    "also": [
     "De Telegraaf",
     "RTL.nl",
-    "ZeelandNet, startpagina van Zeeland",
     "Business AM"
    ]
   },
@@ -955,26 +986,6 @@
    "ts": 1796716800000,
    "banks": [
     "ING"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Rabobank en Zwarte Cross brengen woondromen tot leven",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFd3bE9YNjlMdk9uSFRLZF9feWhKV2ZXWVBWUFA3aEx1cU9saWdVUElHOWpZYTRzN3BIWFAyUmNtdDdhMTY4TE40ZmJFaWRBYUNHYU1QejU1SGVfVDhhV05tS19ocjE3WFZpZnk2Y3A3SktvcHIyQ2J3RWtIc3loeEk3MjQ0NlExZzJaX004X2RYWElBUGpmN29DLVVHZzFHc0I5eXFFbU5sdw?oc=5",
-   "source": "Rabobank",
-   "ts": 1796716800000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Christiaan Zwart (ASN Bank): ‘We moesten fundamenteel ingrijpen’",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SNWFyNjVSVW92Y3czaDdFSjRIZTJKM25aVXNIdGZXMTZWUDNrN3ZkT2txT2JZbkQ3OXpzOGZJSkQwbXV6T05uVVdsVUNzaE4xUHRXRG1aNm5xSlFBQ0NtZnlOcnVOUG5tZG5hTWxvMHpMSzM0WGc?oc=5",
-   "source": "Management Scope",
-   "ts": 1796716800000,
-   "banks": [
-    "de Volksbank"
    ],
    "themes": []
   }
