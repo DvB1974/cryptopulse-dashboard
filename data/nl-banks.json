@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-21T21:06:06Z",
+ "updated": "2026-12-22T11:40:28Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -29,7 +29,7 @@
    "title": "Ook Bunq stort zich in de lastige Mexicaanse bankenstrijd",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1AxNmxadkh2WWFyMmFYYS10V2FHeXpNYzVRdFBuYmJjS3I3S2NJWTlkQUI0Y2hVSDRSbmZ1c1V5V1QxZHdCZms3QllieVFCUGVhazZHaXhfZFRiVTRZaENKQzBKODNGb2NHdWxwQktlZXc0RExvMmlCMkZ6VFRFOE1IUE1LckROb3c5bkhGdW13NENzV21RZw?oc=5",
    "source": "Het Financieele Dagblad",
-   "ts": 1797865205000,
+   "ts": 1797865214000,
    "banks": [
     "bunq"
    ],
@@ -42,6 +42,16 @@
    "ts": 1797858221000,
    "banks": [
     "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "NIBC verdubbelt statiegeld",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMaThGM1NUbXpNN3ViLWtuRVM0NWUtd2t4Y1k3OHV5aEF5UFRBVktTTV9lcXRDaGk3Zi1PSXZSVjFtbWxCVTVsRkpaeTlNQ09yVlNERnlNNi1QRVVMX3paaHZiZHA2dw?oc=5",
+   "source": "VVP online -",
+   "ts": 1797854518000,
+   "banks": [
+    "NIBC"
    ],
    "themes": []
   },
@@ -262,16 +272,6 @@
    ]
   },
   {
-   "title": "Rabobank stimuleert kansengelijkheid via sport",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejlpdWdoRzdlRl9YWm9aU243Y3VqNmd4SUxvUnVMQVN4WGJKeDdMZ0puUERjckp6NGhoTmJjNGNzYUxmTl9hR3BMTE5OTXlDVTZBWG9qdHhEb3d5QXRqejFjRHR5QWVkcHVINlJBQUdTMVJPTEJNWnhfUEhxR3d4a0UyM1Y3SmQxQ19LSnU0enBXLVdDN1gzbHh3cTdGeXhT?oc=5",
-   "source": "Rabobank",
-   "ts": 1797492500000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
    "title": "Transfers: Pensioenfonds Achmea, Pensioenfonds ING, DNB, Pemberton AM, ABN Amro, Falcore",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGo4eVo3ZDJJUENVWDNoQU5FMTVaaFR6U0JpWDRLQV9FNEVGdmRxVTBVZFRPaHVsWGo2Z1pEVnJYMFJEUndVaV9RRElHNU9vTDRkbE5uS1ZwQlVXTkhpSi1XZUoxclhGYl9QZEZmTmJGeWtIZFZHeTRiVFdJWHhMdFdWMVNDMXZKdEtoLXJ2VWd3amdmQzBQWjd4WHgzbWNpa1J0VTg0dF94SDdwQi1RSFdicFE0dVBrRldLQ2s1VGJITE0?oc=5",
    "source": "Investment Officer",
@@ -293,6 +293,18 @@
     "Rabobank"
    ],
    "themes": []
+  },
+  {
+   "title": "bunq verhoogt rente termijndeposito’s, spaarrekeningen en zakelijke spaarrekeningen",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN3hXaWZCV3lZTkFDSm5WeS1iT1FFdmM4Z1F4V2FRMlB2N04wYVBORzNEcGZsQ1l0UWVESjZWbHZMNDZOZkFVa0V6Q0VQVE9uREVqZmE5dVhuWGRmZnQ0MXRjOFROWUlVTWh5MGdWeFJaM3BSb0RFNDRWVUphVzMwQ2hTZTNfRDUwbHFiZ19GRFZraXRueEZiRllhc2JtZWdNbkxRbGxaTk4?oc=5",
+   "source": "Emerce",
+   "ts": 1797428040000,
+   "banks": [
+    "bunq"
+   ],
+   "themes": [
+    "Tarieven"
+   ]
   },
   {
    "title": "ABN Amro is dit jaar de klos met zijn door AI gemaakte kerstpuzzel: ‘3 miljard euro winst, maar te gierig om een tekenaar in te huren?’",
@@ -317,36 +329,12 @@
    "themes": []
   },
   {
-   "title": "Spaarrente blijft achter bij ING, Rabobank en ABN AMRO: zoveel levert 10.000 euro op",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVdiS0J5aXM4SlFrQUJRdE9aSnpYSFBwU29Ja0hLNE5oUTVpQk4xNFpVbE1KVVE5cG5xTXNSMWJvWjFiQ0NndUNYR3ZCaVNxUWYzM24zWUZtdk9YNVpBaFNPeGlCUk1pZ1VMTTlkbXJMa1BDdS05OU4xN0RWNWdXeXJkMFdoOVFSRFRsQmp4a0lHM2RTMnJMYWU1VnViV0dKWW5tTA?oc=5",
-   "source": "Newsbit",
-   "ts": 1797414091000,
-   "banks": [
-    "ABN AMRO",
-    "ING",
-    "Rabobank"
-   ],
-   "themes": [
-    "Tarieven"
-   ]
-  },
-  {
    "title": "ING voorziet stagnatie op woningmarkt, ’Kopers zijn licht pessimistisch’",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2VUXzIwWFREcnZXZUVqTG1TX01VRDh3Z2FMZDV4d28yVG03eWpORW13YTkybVpwWTZQZ3JqVndOWWdnTHhNTTNoQmpyWFRWb19tOHlwOTBuaUV5VV9oaW9uV1RDR3VwR3hzNkN6OU15M2NsRkRucWZiNURQSXI3WEN2VEJJSnB2ZlhOT1ZIcXNMdkNlZWJoSFFITGNnLS1Jc3VLbnNjV0liaWpKZ19saDlNeDdCSExUQ3B3ZA?oc=5",
    "source": "De Telegraaf",
    "ts": 1797400800000,
    "banks": [
     "ING"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Ohpen is overgenomen door Cognizant en krijgt Rabobank als grote hypotheekklant",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ySTAtM3NVOERRamxzLUFpVFlWYUd2a3FIUFdmdy02UzJmcUI3T1dTcDNZamFxSkFiUWVQaTZ4akRVYTV0MWJ1R1RLS0h0SlZSU21jX21iR2wyd1BWOXFJ?oc=5",
-   "source": "MT/Sprout",
-   "ts": 1797399584000,
-   "banks": [
-    "Rabobank"
    ],
    "themes": []
   },
@@ -365,18 +353,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yQ3FpNXE1Nk5iWi02QzA4dVhRVjhiZmo1amNKVnZxeXVhSDEwVEdveF9zd1FabVVwcGZJcTgwOG9VeTJOc0hQaDA3UzRHQkstYjdIYURwQl9vR0lkWkU1S2VHUFN6RVY5YVNRZ21rX0phQQ?oc=5",
    "source": "SpaarrentesVergelijken.net",
    "ts": 1797377940000,
-   "banks": [
-    "bunq"
-   ],
-   "themes": [
-    "Tarieven"
-   ]
-  },
-  {
-   "title": "bunq verhoogt rente termijndeposito’s, spaarrekeningen en zakelijke spaarrekeningen",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOC1uSjR5MVpLZWp4VGdiSXRZRzdPX2tlXzFDem1ZSmZYa2NQR016ZjVlNDlUOTE0YlpjaEdDbWw5OVM3U25jc0NzNHlEbTBlWEtQdXNhS2ctYU5xWHlCQmFNWURQVnVQOHB6SWllcTlPa0VXMDJ1STRZMGFncUpKR3FQbWV1bGJIei1qOTJMRHZkUVpaLWFoVUw0VUJObUZNc3dWT1ZtTUprTTRiU05BS0pEYlhuQmpsX3Y5ZllaT3l3MlBkRjBNbkxJaw?oc=5",
-   "source": "Persberichten.com",
-   "ts": 1797365100000,
    "banks": [
     "bunq"
    ],
@@ -405,6 +381,20 @@
     "Rabobank"
    ],
    "themes": []
+  },
+  {
+   "title": "Rabobank vernieuwt hypotheekverwerking met Cognizant",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXBobGNJU2VOZ0lJWG9pRjZ4VEZjS3MyQzMtYjhWZ3M5bGExYVpLeU5jV1hKRGNrTmVpbFdFWk1xdmlyYlVzc2xnOXB1azg2dXQ5SFhNNXptR1JWMWFxRkc4UmhfeW1zYlFxQnhvMFdsZktodzZRd2UxNUxQQmFjcUFMdjRoVmQ5LVE?oc=5",
+   "source": "InFinance",
+   "ts": 1797337366000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "MT/Sprout"
+   ]
   },
   {
    "title": "Samen van kind tot kampioen: Rabobank en HHC Hardenberg verlengen partnership",
@@ -591,7 +581,7 @@
    ],
    "more": 1,
    "also": [
-    "VVP online -"
+    "Newsbit"
    ]
   },
   {
@@ -669,6 +659,16 @@
    "themes": []
   },
   {
+   "title": "ABN AMRO Bank N.V. kondigt vertrek van Michiel Lap uit de raad van bestuur aan",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQWhkQXNUaEwxbHg2UnFkcnVGTFJjczNvQ3ZKNlhTMHY5RnZzRkxLR2JnRHQzY2t6eE1QRGhrcDgwSkZaRDJMUVNQNnFaanNOc3NySmlhQnYtMWQxa2l4OTVyOVhLWHFtOUdEdTFWRHhyYngwd0g3eVE3Zlk4dVJ6MVdyNnR2UjJnUTZGdWVKd0E4M0M3Z1ZncGs4dXZrQlYyNURZRFJub21paF9wLWpBdXNmd3ZqME1pR0p0aTRUOXptUjRhUXVxUTJyUUhOUWg0cnc?oc=5",
+   "source": "MarketScreener Nederland",
+   "ts": 1796977299000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
    "title": "‘ABN Amro moet zichzelf opnieuw uitvinden’",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1pVRjFJMGVDQ2xFem1ZOV9sbFJTcUJQamUtNEY3N1ZuRmYwbzcyOUtBbmVtRkVPOVF5MFVoNVBkVGR4WDNrWXVoRDkzNHd1ZnItZDZHallHNmdpUkpSV2lFOTJheDJvRnloQ0Z6ZzZlNFB2cnkwdF9ZVUt6aEUzaVFObzJOa05yY1ZyaWdpV3hwUkZy?oc=5",
    "source": "bnr.nl",
@@ -678,6 +678,18 @@
    ],
    "themes": [
     "Strategie & product"
+   ]
+  },
+  {
+   "title": "Belfius en ING verlagen hun ETF-kosten: waar beleg je het goedkoopst?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFR4S3NQWTBEMXByZnIyWkZVRVdWc2Y1RHRzVUNYa0FFQU1EeGFCMXg0cmEzUXlBTDYzS2RiSUJ2dXFNbXlLNXVFVU94dFRwMXdacU1MOFJvMTBKaDRoMXNvZzBST2E0NGNNb2lCZG9oRWRwOWtGUE02NWtaLWI3dmtqTFMwcWE5WE5kOC1IcmV1ZGh6TXRGMQ?oc=5",
+   "source": "Testaankoop",
+   "ts": 1796976000000,
+   "banks": [
+    "ING"
+   ],
+   "themes": [
+    "Tarieven"
    ]
   },
   {
@@ -758,8 +770,8 @@
    "more": 4,
    "also": [
     "Nieuws.nl",
-    "bnr.nl",
     "Het Financieele Dagblad",
+    "bnr.nl",
     "MarketScreener Nederland"
    ]
   },
@@ -864,6 +876,22 @@
    "themes": []
   },
   {
+   "title": "ABN AMRO positief over risicovolle beleggingen in 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXB6NmE0UlBnYlM2LXlkWk04T3FBTi1tS2NBUDRBMTdLNlNtZDVGT0hKWDJwWHVMUk9iNUdldTN0TWp3TER0T0JPa1ZuaTJ6UWxCTFphTGlmZ1RuV2RhS0Vxb2NyUDFDeV9FTnYwTXM1aDZTbzRGendFN0kzaG5NR2xOWktuSURPZ0pYY0hEaERsT2Y4dVlzZQ?oc=5",
+   "source": "De AandeelHouder",
+   "ts": 1796734961000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [
+    "Private banking"
+   ],
+   "more": 1,
+   "also": [
+    "IEX.nl"
+   ]
+  },
+  {
    "title": "ABN AMRO: een meerderheid van de leden van De Unie heeft vóór het onderhandelingsresultaat gestemd",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQVhRdDU0LUxpcEd3bFk5Zkw2S1U2d29JTnJ2VUpWcVF2SUdUdmFxM0dURmlxTUpkSW9MaDdvekt5VE1aZXdOeTg3bDdXd29udzY4c1h6dms5N3FPLUNGNVhlaGxhMkRfV1NFelhzdjItVE9obWZ2eGNudTBXdVFfX2k4NHk2bnh4QjU5RnljRE5ISE9EM2ZmVFBoVFRfNmhaemFoSE1GY0UyenJ1LWpnejNQUEZCQ0RuaVBCaktrSVJBemVuOUhiYi1QbnQxUkkzZ0VV?oc=5",
    "source": "De Unie",
@@ -873,22 +901,6 @@
    ],
    "themes": [
     "Resultaten"
-   ]
-  },
-  {
-   "title": "Video: ABN AMRO positief over risicovolle beleggingen in 2027",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc25Nc3NXVElEYWpmRXJZRzJONzBuLXJ3UVlrTTJFNi1VREpjdVhaVzJOMFZVVnBRWEptcjRNRHVtSjZuWnBPRGhScG9aUE1FLTFINkp0MjJ1ZHZrdmtlZ1VTNGFYV1VnY0RIdHVhRnR6bGZDQTR3NFJXQlpXeFNKUE44WnQxSUJPa2pfTFprb2VFdngzTm9Hb2dQcnRlOThFQmRyb2J3?oc=5",
-   "source": "Belegger.nl",
-   "ts": 1796716800000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [
-    "Private banking"
-   ],
-   "more": 1,
-   "also": [
-    "De AandeelHouder"
    ]
   },
   {
@@ -963,16 +975,6 @@
    "ts": 1796716800000,
    "banks": [
     "de Volksbank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Kooplijsten: de 3 favoriete aandelen voor 2027 van Mark Boskamp (Triodos)",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1IwRF8xdWFzSXpQZ3ZVVDZRQXE1S2xJMEFuenRaZUliNE9QQUNrbG9TcWZvdzhCQ3pkVmhKcU9IRExBUWlKeFdRbXRPMndLOE5uMlJid2RISmJMQm16YUZvNGtvaExISDBQSEIwUUR6d1JzX09zRzQ5eEM1LUdBZGZ4OHRPRVlDemRQYkZNb19zbjhqaW9nZFhkbEQ0MlhtNDNiZlFsY3ZiRjdEV2c?oc=5",
-   "source": "IEX.nl",
-   "ts": 1796716800000,
-   "banks": [
-    "Triodos"
    ],
    "themes": []
   }
