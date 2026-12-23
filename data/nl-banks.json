@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-22T19:22:30Z",
+ "updated": "2026-12-23T00:30:34Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -16,24 +16,15 @@
  ],
  "items": [
   {
-   "title": "ABN Amro bouwt bankdiensten aan Internationaal Strafhof vanaf februari af vanwege Amerikaanse sancties",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS1VRdVZQWmpWQk9iVkhCZmpBSTlaUXZUeU40OTEzVzIwTERudUJUV3hXa25Da2hKOHYteVZLdDZNQmplSWlhdXlTd1hSdHczYTR1T3dKTzIzWXBveU5KUFVhU1d0eGpCQnBhZnFDbkxFbFg5eWZPMDhQM2NpcVBheURwQUV4RzBNVFZFMlZtUmtwd2pTbXVSbGY3WFJYUEs1aUFaUFkwcGs1MGtUR3dwS21zTFhmVUFsRDI2eA?oc=5",
-   "source": "AD.nl",
-   "ts": 1797956220000,
+   "title": "Spaargeld bij ING, Rabo of ABN AMRO? Hier krijg je tot 900 euro meer",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPenRqVWdFNmowdE43V2t2dEhTVDQwSDdkU25wSTJSbncyZ28yWlg2dWZwT1YyTGN5cEJvbmV6OEM4dGRmR3drN2ptcWhaMnF0dlplR2hITEdMNExuVU9mUDlKNXhrM2x3azc4Z3NRZUlJckhLRkpKLU1kUE1NeDZyUXlB?oc=5",
+   "source": "Newsbit",
+   "ts": 1797969300000,
    "banks": [
-    "ABN AMRO"
+    "ABN AMRO",
+    "ING"
    ],
-   "themes": [
-    "Toezicht"
-   ],
-   "more": 9,
-   "also": [
-    "de Stentor",
-    "De Gelderlander",
-    "bnr.nl",
-    "NU",
-    "NU"
-   ]
+   "themes": []
   },
   {
    "title": "Minister Heinen: toezichthouders beoordelen klimaatbelofte ING, niet het kabinet",
@@ -45,6 +36,26 @@
    ],
    "themes": [
     "Toezicht"
+   ]
+  },
+  {
+   "title": "ABN Amro stopt met het verlenen van bankdiensten aan het ICC zodra Amerikaanse sancties in april van kracht worden, volgens door Reuters aangehaalde bronnen",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWFrU2RkbXl5VmFfdVpOenhacjBKdGZrZDViUnlYSFFWSllNNWZYUW5oU1NBS01LMkFOX0tkSFhpMmZlSXcxTnBxY3RTNGpWOVpabmVTYlhORFV6dXV6UkU1WEhrN0l4WXBtT3ZTNUc1TVN0TGlPZ1dEeHJqZ2NleHZhQmVQUFE1YW1SMXBnci1OcDl4TzV2dm9pOFlKOVFFUjN5NV96eWlScGo4UDFWRGlhREpoMnNPbHJMWTBuV09BMUhjSnlSNnJlVnptWHgtUVlyQnZJNDlpaTQtMkpNYzI0djRsVU9ZRzZZSkdqUkU?oc=5",
+   "source": "MarketScreener Nederland",
+   "ts": 1797953944000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [
+    "Toezicht"
+   ],
+   "more": 11,
+   "also": [
+    "AD.nl",
+    "AD.nl",
+    "de Stentor",
+    "De Gelderlander",
+    "NU"
    ]
   },
   {
@@ -86,6 +97,16 @@
    "ts": 1797865214000,
    "banks": [
     "bunq"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ASN Bank gaat duurzame schadeverzekeringen a.s.r. aanbieden",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjhObVVSQ3VVT0xzTzB0UHdMQXJTOWowYmVuY2NHNnBqR29jdlZmV1pmSnNuMGJkQ2lCZWFURDVHR2pJZmhfeC1lbEdBNEE5cGhDWXFibklvb1JQcGIyMlJtMXlDSE5heEtPOHBwdmxRUmVuZVNjc1B2Y1hBOE9JQ2piMjRGOURuQklVRVl2Q08?oc=5",
+   "source": "VVP online -",
+   "ts": 1797854518000,
+   "banks": [
+    "de Volksbank"
    ],
    "themes": []
   },
@@ -473,16 +494,6 @@
    "themes": []
   },
   {
-   "title": "Emerce Talks: ABN AMRO decentraliseert digitale innovatie",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUF1TVYyaXNjS2NURDdsWW1pQWJFMGQxMV9VU3JyU01rQXRwSUE1a1ZsWWZOekk4SExWVUV0aHF1bWJCRDNydUw1dHFVNUVVakJ0OUdOYW5xSWVFazl3YWlOcm9XY3RnSjhCcklHRW5kWW5tUEd3Rk9sa0FYYkhoQUk0cVhOQ0pXUXRjSEdB?oc=5",
-   "source": "Emerce",
-   "ts": 1797332520000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
    "title": "ASN Bank bereikt cao-onderhandelingsresultaat",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51ajBUeTFOX3duc0ZwaEVGZGRxenNlbmJ0aUFtaHVuTTBmWDRlYjNqR0hSdlBRWXVaWDdwWTJodlppWEdReXRBT0hFM0x4d0tvdGdNUjQyOFZ1Zl9QU1RZNUxoVHhva3BlelJTU0s0RzROaEVTSzdjb3lTWWlqQQ?oc=5",
    "source": "AMweb",
@@ -530,20 +541,6 @@
     "ABN AMRO"
    ],
    "themes": []
-  },
-  {
-   "title": "ASN Bank opent derde flagshipstore in Rotterdam",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkZNbVg0dG9mZnRuUEFOMVZDRTlHZ3hDaWlRU0cwdFhTa3VTeU5qQzJCbE10Wmg3MDVwR1R4SHpGcUdaazQ4Um83RmdMa0JKdGw3dHRwUzdzbG16MVdhUTNjT0xZVEtTT0xPaG15QVQwN2x2WXM5OElseU9nbGFSLV9RZVJ1ejdYYUHSAY8BQVVfeXFMT2s5REVScXJUQmFhWENyN1hnOTAzVW03N2RxakNGWGY0bi1hQmYzbHRFc3h6aUZPSFVFbzlhTkxBc1VQOWdWWTlfSEEzeTFNd21nS3o0dkR2RTlfVVdHdWpreUJMR1p2aTVfNlVsTjFQVjhvdmRQTkphZWt3RzJwVVZVME52WlZBaThjNzBjSUU?oc=5",
-   "source": "Banken.nl",
-   "ts": 1797309890000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "VVP online -"
-   ]
   },
   {
    "title": "Hoofdeconoom Triodos Bank Hans Stegeman te gast in Oosterbeek",
@@ -628,6 +625,20 @@
    "themes": []
   },
   {
+   "title": "ASN Bank opent derde flagshipstore in Rotterdam",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTHMzdWc2T3pTOGNWRXR5b3pGNFc0bjdkUnRQRnJtaFF2a2twQUNLbUtjbjRYX0plUVdycHJMb21jLWVCWFBGVjhobEZwdGF1d1dFWlktS2lma1B0OUIzb2doZlB0Sk42eG1keWUzZThCQi1feUxXc25rX1pyNXFxdVJqOXRTRW9CcXhEb2dSbS1rMmQwM3Zv?oc=5",
+   "source": "Duurzaam Financieel",
+   "ts": 1797235200000,
+   "banks": [
+    "de Volksbank"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "VVP online -"
+   ]
+  },
+  {
    "title": "KBC Securities en Van Lanschot Kempen Investment Banking lanceren Falcore, een 50/50 joint venture",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdXBpNU5vSlRfVXZEN3ZvRzB5VjA4U0V6X08zT0p4LU40RXM0a3EzdnZZUm05V3lZczFvSjROd1g2MjNMM2wzVlpMNW1fZjkySk9HX1g2VDhSVXlQWHllal9OYUJYVVNMSE8tQlZzRWRnaldNb0RVQ1lDclVMRGNYOUlzSGRDb2NoNXZxVDdCWGRvMGRrZi1tSUxlV0FZdHFaRnl6Mlh2b05peEEtYWhvZ3hRalJJYmFZNDk3NVZ3?oc=5",
    "source": "newsroom.kbc.com",
@@ -638,7 +649,7 @@
    "themes": [],
    "more": 2,
    "also": [
-    "De AandeelHouder",
+    "Beurs.nl",
     "Banken.nl"
    ]
   },
@@ -802,7 +813,7 @@
    ],
    "more": 3,
    "also": [
-    "Nieuws.nl",
+    "Beleggen.nl",
     "Het Financieele Dagblad",
     "bnr.nl"
    ]
@@ -958,10 +969,11 @@
     "ING"
    ],
    "themes": [],
-   "more": 3,
+   "more": 4,
    "also": [
     "De Telegraaf",
     "RTL.nl",
+    "ZeelandNet, startpagina van Zeeland",
     "Business AM"
    ]
   },
@@ -978,16 +990,6 @@
    "also": [
     "quotenet.nl"
    ]
-  },
-  {
-   "title": "ING: Fed kan morgen de markt verrassen ondanks verwachte renteverhoging",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlI1NHBnS3lrRUJVWTlfZ0pDM3ZiTHJDQTlCel9TaWNtVHJLSUR2MFI0SlBBc3ZQTEk5cUhVRkkzSEk4ZGd1UU9BSHZxWnNtODB1OTlGOS0wU1dta0N0Z2ZPSWgwenMzbWNjdlRBWEVSbkxDdW55ZE9tUHhfZkF5RjNKQ0dERnE3ai1CQWpJT1ktX3JiSXI4WGhCSkxtWERoQnM4di1jQVhtbHFoNVVn?oc=5",
-   "source": "Crypto Insiders",
-   "ts": 1796716800000,
-   "banks": [
-    "ING"
-   ],
-   "themes": []
   }
  ]
 }
