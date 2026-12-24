@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-24T00:25:02Z",
+ "updated": "2026-12-24T11:32:19Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -15,6 +15,26 @@
   "InsingerGilissen"
  ],
  "items": [
+  {
+   "title": "ING: hoe lang nog feest? De koers van ING in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYm5WVFdNemdHeW01YTF6VmFDOUVtb3FKY2ttckw5RHM0aFpEQllUX3hMRWpIRWNjTzNjUHRzMXhUM3A0SHVKY2J4VGJWMXpjMlBlMDVaM1o1QWhjTHRRRzJodmdQU3ZnWExIZFV0X1FzR19LdTBCYUJnb2wxLWEzakd3?oc=5",
+   "source": "De Kritische Belegger",
+   "ts": 1798110714000,
+   "banks": [
+    "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ABN AMRO autonomie AI-agents: ‘Klant blijft aan de knoppen’",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOODhKUTFOdGtQMW5McXVDUGhLckVzaFVMdTJFbXhrZ1BOWk9taGVaX2ZiTWtTVHNLemRLbnJWbFJKWHlkeENNel9iNEd1X0hScUVVLXZIa0pZczViMENBYU1XdVAxY3BaSDhKVGMzUDZsbVZxdGFKTXR2Nm85S2FJRmVnWQ?oc=5",
+   "source": "Emerce",
+   "ts": 1798090680000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
   {
    "title": "ABN Amro is gezwicht voor Amerikaanse druk, maar dat zou elke bank doen",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZF8zYXowRUNpYjNVaHB1TDdlQ1hVeDNVS0hRUU5iWWtWMzlWMWlUQmlRQ0ZtLUVlMlFvRFJ1MGU2UzcxRVJZbG91TU1NSDFZb3lRZUhJYS1CdkZkc1Z1MHR5MHRQaGowY0toMkhGWUFwTzRLRXJDTTZLeVhtNkxkOVM3RkhvamFHNDlNTlJXb0kxb1lVRWRUdDdMV0RDNXBtQzVCMWVxUjNka0ZfY1Nn?oc=5",
@@ -37,9 +57,19 @@
   },
   {
    "title": "Omtzigt zet tanden in situatie rond Strafhof: ‘Moet een alternatief klaarstaan voor ABN Amro’",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS0FWcEs0QWxGRlRSY1RiOXY3bkJCTzZBbUJWaTBKZndVRFdfU3RscjJzM085NDNKeFFMMVJRcktyR1JCMjNhd2lwNGNIRnNYYS1RZngzem1GMzUzOUh0aHRMSXF4MEVUM1VLSFVnTGZHYkU5dEZnR2owSWNJQ083QWlKdnVpSTdKcDJHU2hqWmdqamFKNnlGM2xRejdncTJscEJ5ckZ3MWpwamhXSEluWldUNVVNbzRWSjlucGR4eDl6MnBXby1wNERIZnNlR2tkeERNcnF3?oc=5",
-   "source": "De Gelderlander",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHJZSEQ2QVM3Uk1JWnJnZGlDZFQ4TEJEdVJxWVJLUmZCaGd0U2JnS2lFTEJaTGlkeGtmTVRrd1Yyd2xicGZRWGZuZ2dtSUtjNktOa0E0NG5xNFQ2dG9zV2VjNExTOGNuclZWRlgxTTEyLU8wWFBUYjRpV2xqSHNLTmc2am12TEtPSTFlQWVMa1FNZ0VfUW9HMXV5Ym9oSTBnUTBnMzZZQjlaaGNUaUNkeDNqdXpieUdObEl0RU96X0ktUjVXWXlYcw?oc=5",
+   "source": "AD.nl",
    "ts": 1798045200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ABN AMRO opvolgen als huisbank Strafhof? Een vrijwel onmogelijke Catch-22",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0Q3b2E5TDA5c0JKR2ttazNWUVVWdmVuT1VpMFVkcU9iRDF1dVlDb1VhaWJMXzg3TzRjMzg3Q3EwUUZ0aDAwRVBDQkE5YkNERHduZi1XLUY1MHhsOUNsNzhzSVFVTzZtM2tCQUxxQjJuaXpGM2hYRk5lcFFtbWVWTU5OMVFiZDNXVUtFOFUwNG1qUQ?oc=5",
+   "source": "RTL.nl",
+   "ts": 1798044035000,
    "banks": [
     "ABN AMRO"
    ],
@@ -49,7 +79,7 @@
    "title": "ABN Amro en andere ratten verlaten nu al het schip van het Strafhof",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFVnNHJHQW5jeTFuSkpJajVUandfSWQxNUJqYnpERGJiYVNMTVlKUV9UdEx3NGtkam1SVWxyNDFOZ0NsazVBSEVKWk1pQXdrRldHVFNXblhEZ2hiLUw3UTZUOHNsdVFQcE1tcmgxZHgyT3MxQjJTeF9XTzh4WV9RbURoOGV5LWRHbGJsMGJUSENPOVNkQ2J1RFFzNVo1RlFYNW5TTzUwcTQ?oc=5",
    "source": "bnnvara",
-   "ts": 1798027640000,
+   "ts": 1798027632000,
    "banks": [
     "ABN AMRO"
    ],
@@ -131,7 +161,7 @@
    "themes": [
     "Toezicht"
    ],
-   "more": 14,
+   "more": 16,
    "also": [
     "AD.nl",
     "AD.nl",
@@ -155,16 +185,6 @@
    "also": [
     "Banken.nl"
    ]
-  },
-  {
-   "title": "Waarom raadt de baas van bunq je aan ook bij een andere bank een rekening te openen?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWdBU3QtNjdneGdLX1NGRXc2S1lNRHkxcUNMUlhtREowT19nQjJDQzNKTjM5M2NSVVBMVkZNZElLVXBFQXdpNEVWb2l3aWxmbTAyc1V2aTd3UVdJQTFOQ0VsNWdiVi1Sak4yVnBjUmhmelBGTmxxc29Xb2xWQWJNblM1U1ZpN3h4LVBfUU9n?oc=5",
-   "source": "www.debelegger.nl",
-   "ts": 1797885902000,
-   "banks": [
-    "bunq"
-   ],
-   "themes": []
   },
   {
    "title": "ING: een update rondom de cao-onderhandelingen",
@@ -241,6 +261,18 @@
    ]
   },
   {
+   "title": "Bunq-CEO Ali Niknam spreekt over gevaren AI-hacks. Minister Boekholt-O'Sullivan bezorgd over... Albert Heijn koopzegels",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLbzNnUGk5d1BFVW14eVNIelk1N3lqUi0ycmpVRmZ3S0hSemtnb05fYzNiSm41cWoyamxxQWZDRG9BUko1UFpoVTV1bjJWU0N2ZFN6aUo0d2V2aERHR0lUTHpOeTJwQQ?oc=5",
+   "source": "GeenStijl",
+   "ts": 1797845559000,
+   "banks": [
+    "bunq"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
+  {
    "title": "Vakbonden voeren actie bij ING tegen loonbod van 1%",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzVMWFZjZzQyTWROTzBLeUt3alJwUkNTV09fTGQxOE1ESWU5M1c0STQxemdUQ0c4a3A0U2xJUkRCR3QybjJyRERYYTRFTWlrbzlrQlJQdnhWQ3dOSGhvV2tVUnZkUDNvYmNpQ0tfRHVlWEVoc1JETXo4ZEFvLTFoMXNIVHZuV0U3bXVnRzZB0gGTAUFVX3lxTE9LSXNpN25SQmdyd2Q4WWhlenZlSGFCRlc4Q0tYY0lTWU5uUWtNWWh4SkpUYTBsZ3V5RngxdVlWVUNUVnhpelZRRENfX2NXZVRRR091Mk9HSlRkRzViWkhZSGt3OThkVTdsbzhDdGZVM0ZuU1hlSEZjU1lGWV9UY3pwSWFMUW5ieFI2S0NiSFFVUXJkTQ?oc=5",
    "source": "Banken.nl",
@@ -272,18 +304,6 @@
    ]
   },
   {
-   "title": "Bunq-CEO Ali Niknam spreekt over gevaren AI-hacks. Minister Boekholt-O'Sullivan bezorgd over... Albert Heijn koopzegels",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLbzNnUGk5d1BFVW14eVNIelk1N3lqUi0ycmpVRmZ3S0hSemtnb05fYzNiSm41cWoyamxxQWZDRG9BUko1UFpoVTV1bjJWU0N2ZFN6aUo0d2V2aERHR0lUTHpOeTJwQQ?oc=5",
-   "source": "GeenStijl",
-   "ts": 1797800537000,
-   "banks": [
-    "bunq"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
    "title": "Bunq-topman waarschuwt na 'AI-hacks': spreid je spaargeld over verschillende banken",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDdiUU11VFVsdFp2b2ZGOW1JdV9Jc2MtMXhMMTNLOVRfTHc1VjZyelI2cWllZmpybGxORjVFX0VDNl8yMGs0Uk0yQ3RLQ1JBVjkwcHdNZU5RQUhoT2g5TlA4ZklaN0FaZUJkSjUzbXlid2RDMEVHbUtTdk9ZSm8xUVFob0tFUEtwdWtDeWlzeFE1b2dHTktNdEtULVZjQjYtTXdoWFkwYWtWdw?oc=5",
    "source": "WNL",
@@ -312,6 +332,16 @@
    "ts": 1797667200000,
    "banks": [
     "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ABN AMRO biedt 3,05 procent voor spaargeld één jaar vast",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXdQVjU4WVdCV18zYS1ZbnowUDg4S3M4Y01xVnNadGFDRzJLVXhRSzZWNl80SlpsQWg5Z2VuVG01N3RqS0NhMjl3Qm1McXd3NzBfZXBxdHE4NzVWZC1zYnJzVTV6VXdsRHZYbUtsWTBFTVU0elRMdnpSOFdJcG5ReU5XOTNZYldFVGg3TTJDVkgxd2FJdEZSUmx4cw?oc=5",
+   "source": "Crypto Insiders",
+   "ts": 1797660180000,
+   "banks": [
+    "ABN AMRO"
    ],
    "themes": []
   },
@@ -442,18 +472,6 @@
    ]
   },
   {
-   "title": "ABN AMRO Bank N : Investment Solutions en Marsh kondigen strategische samenwerking aan",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMHduU0lqbEFiSmU0YjMtMWRyQ1pUWG9fOC10dUZFdEhRZHZ4bkJieDhGQzlvaGU2SGY1bFZET2ZiWHpPNGRQRmNxM0Z5RW1DSTRjRTFpcElxSGtoMjFNZlhmODh5a0F5N2FlOTRRRGhpU3hWZlRibnU2ckQzWmNxRTBaX2Y4VXpDVjBIQ25MUmJ4cHVzT0hnaE9lUlhaM3I4TlY3b09nZW1laEx1a3hqSlAtemtLb0pZZFJfZXVxbVZsUW15MlZiUDdwbTNUX3ctMzFyNnZlT2VjanM?oc=5",
-   "source": "MarketScreener Nederland",
-   "ts": 1797493205000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
    "title": "Transfers: Pensioenfonds Achmea, Pensioenfonds ING, DNB, Pemberton AM, ABN Amro, Falcore",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGo4eVo3ZDJJUENVWDNoQU5FMTVaaFR6U0JpWDRLQV9FNEVGdmRxVTBVZFRPaHVsWGo2Z1pEVnJYMFJEUndVaV9RRElHNU9vTDRkbE5uS1ZwQlVXTkhpSi1XZUoxclhGYl9QZEZmTmJGeWtIZFZHeTRiVFdJWHhMdFdWMVNDMXZKdEtoLXJ2VWd3amdmQzBQWjd4WHgzbWNpa1J0VTg0dF94SDdwQi1RSFdicFE0dVBrRldLQ2s1VGJITE0?oc=5",
    "source": "Investment Officer",
@@ -553,20 +571,16 @@
    "themes": []
   },
   {
-   "title": "ASN Bank bereikt cao-onderhandelingsresultaat",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51ajBUeTFOX3duc0ZwaEVGZGRxenNlbmJ0aUFtaHVuTTBmWDRlYjNqR0hSdlBRWXVaWDdwWTJodlppWEdReXRBT0hFM0x4d0tvdGdNUjQyOFZ1Zl9QU1RZNUxoVHhva3BlelJTU0s0RzROaEVTSzdjb3lTWWlqQQ?oc=5",
-   "source": "AMweb",
-   "ts": 1797332400000,
+   "title": "ASN Bank: Onderhandelingsresultaat nieuwe cao en Sociaal Plan",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUJhWnhPaU1yVWF3X0MyY2stTEhaaTNNVHllcU5paHdlSGdGTTNUNE1DM1NpM0dteDRSN0VBN0VNdE85N3hIYjBYZjE0dklJVlM3SVlDUmVROGdmTElGWkZXX0FLc3dESUd4NWhHNm5fTGJmdjEwb0pFMzRORWhERHprZkdwQ3R2X3RqSXpocUxtVDZMQUFyZW5Xd185UmdydnNwRWJqNXJzckRCNUxwcExtdWctM1pxZE9Bdm1taDhIb3V2OFR1LVQtaEd6WTA?oc=5",
+   "source": "CNV Vakmensen",
+   "ts": 1797334150000,
    "banks": [
     "de Volksbank"
    ],
    "themes": [
-    "Resultaten"
-   ],
-   "more": 2,
-   "also": [
-    "ASN Bank",
-    "CNV Vakmensen"
+    "Resultaten",
+    "Strategie & product"
    ]
   },
   {
@@ -845,11 +859,12 @@
    "themes": [
     "Strategie & product"
    ],
-   "more": 3,
+   "more": 4,
    "also": [
     "Het Financieele Dagblad",
     "bnr.nl",
-    "Beleggen.nl"
+    "Beleggen.nl",
+    "MarketScreener Nederland"
    ]
   },
   {
@@ -939,26 +954,6 @@
    "also": [
     "bnr.nl"
    ]
-  },
-  {
-   "title": "Miljoeneninjectie van Rabobank moet talent TeamNL helpen richting internationale top: ‘Anders kalft alles af’",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT05ObzZEcHFER0h5bVNJMllOMG1Yb1A2aEw1Njg0Zlpaa0V3X3VuYy1GRVAxYVlEdmxSNzhIbndLMU9ORFNjZXhPUUY2ekt4QmVlVWNNRmxEZG8xbENJVl9fQmZ3aDN6NExUd1RoYTd1X3BmWXR1ZGgzekpZYjctZ2lmbzllT045VlJ1QmRjY2xKMEpKVUpWR3dXazNVU3dFdU5STVhNYVJJdC1BUldhcVBlZm0zMjl2MWxDblVudzlUT2JSSFpSZkpBdDk1WVJ0b0p1OU9Hd2ZtZVljLXluQkd3UQ?oc=5",
-   "source": "AD.nl",
-   "ts": 1796803200000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ASN Bank verkoopt taxatieplatform Fitrex aan Blinqx",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOam9VeVdMLWQyLXRqN25QX3VlQm5XRS1BM2pXQjB1WEZFYVFDSFdrNTNyUWlLdDVTNEUzemh4RFB3bm1HanFsR2JfVzRuVEhtQVZnNGtaRzBaQzZxRVJ1WDItS2NjazhzM19nS3hoRHdaZE92SURnSmE2SHVibzI3ZG52cEQ2UmVpUlNqajRiONIBlAFBVV95cUxQSHcxaHlZRnVYc1dlbXl5R3NaLS1TejZNTDJFQ1kyN1R4bVFIN3VrU3hhd1pKN3dFRmxXVnR1REFuZmswbzZKSFgtZHg4dXhxTFZjRGJlbzdpNzJiYlFOWVNKVzUyWTE1VkFzX25GaU5BSDQ2RndyN24zQm9TbF9kMlU5WWV3dVUyU1g1WTkzYUF4T0Mx?oc=5",
-   "source": "Banken.nl",
-   "ts": 1796803200000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": []
   }
  ]
 }
