@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-26T17:41:53Z",
+ "updated": "2026-12-26T21:54:19Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -182,7 +182,7 @@
   },
   {
    "title": "ING verwacht volgend jaar nieuwe krimp voor Nederlandse horeca",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0RpbkY5V3VHblA0a2FaZGdVRU83N0dtTHdmYmprYURRVWlITjZncno0ZmlBY2FKX2twMXR1TUtCYkdWdVA4UU9pWktHN2F3OENTTEtwNUVBWjl0SlVEMkdJYktaVGdzZFVwR2E3dEZqdXJ5SHliLVNZSEIzZjdhSzVoNEk3V3FvOE1wSlc1bmtybF9SSGJjNHZ6ZGVoa3FERUZDXzh4NklLbTdjaWl4Z2JvYVdYQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNjhONTlreUM4YWFyX2J5ZkhOT3dYTFRja19KR1ZxdVhZcnpoTXRHR1BDeWd3VUNvV3ZmaHFXUGJJbURWRXZ6RkMzZHp0T1hXN2tKaEotLUx6NmoyU2JQd25Wak9WOEhBRGdCLXRvQUh1TkJna0JPcU1hcWNVLVJoZE9vSV96elRWZzc4ckVwRlJlT3V0VmstNlRFYlJQLTFTblV6eTh3SlBjUQ?oc=5",
    "source": "bnr.nl",
    "ts": 1798013220000,
    "banks": [
@@ -239,6 +239,32 @@
    "more": 1,
    "also": [
     "Banken.nl"
+   ]
+  },
+  {
+   "title": "Reuters: ABN AMRO gaat bankdiensten aan ICC in februari afbouwen",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVk9FLWhVOUQ1a24xbWhSSTJXTUdHSHdoUTVjZnZGVnlLWkZzSjJxN19EU1RuR043dFcwVVlRSVFfOXlZQXV0V0NySzFoS1ItTWEyN2JCRmNBUE5DUEtvWXkzRTYxd0hCdE0xZ1FrNHplMEtSVDllT1ZVMXVUaFFqRlNua2MydkUwaVNWdUo2VXFvMVNhTlZJdXROem4?oc=5",
+   "source": "ZeelandNet, startpagina van Zeeland",
+   "ts": 1797926400000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "MarketScreener Nederland"
+   ]
+  },
+  {
+   "title": "Wat doet de hypotheekrente volgens ASN Bank?",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX29GOEN5NkVFa0E1VkRyY3RYLWhIbkxMeTdFUjQ0YlNIZ1oycU94Z3RRTV9HMWxFSUc2RGdUdHhDdlJ6Z2g1eV94aTJCQ0dVSTVRQnhRV1pHaEtHVmxwVDgydV9OUXphenVaOGNiajFPYWJwaEZNVElrcF82MFRIaA?oc=5",
+   "source": "Hypotheker",
+   "ts": 1797926400000,
+   "banks": [
+    "de Volksbank"
+   ],
+   "themes": [
+    "Tarieven"
    ]
   },
   {
@@ -336,13 +362,13 @@
     "ABN AMRO"
    ],
    "themes": [],
-   "more": 15,
+   "more": 14,
    "also": [
     "AD.nl",
     "Brabants Dagblad",
     "Brabants Dagblad",
-    "Nieuws.nl",
-    "NU"
+    "NU",
+    "Reformatorisch Dagblad"
    ]
   },
   {
@@ -478,6 +504,16 @@
    "themes": [
     "Tarieven"
    ]
+  },
+  {
+   "title": "ABN AMRO verwacht voor 2027 stilstand in flex en consolidatie door Wtta",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3ZpTVhmaVlJMl9XYXZxOXNkcENhSnBBb1V2ZndIeDdGbFoyT0V1V1F2dGZmZU0tdE5rVFV4Q0R3MDU5S0pTdTV4V2tQeDFidU1SeXlwT3F2LWtJendRdHFjbGc0OE04cVpISmduTmVJVUtOdmdaMkxTR2s3X1FqMW9weURwNy13RzhLQ0NjX0tFTDNob3N0SUs5dGdjbWstaVNaam5OWmY2UQ?oc=5",
+   "source": "Flexnieuws.nl",
+   "ts": 1797509387000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
   },
   {
    "title": "Steun deze actie! Rabobank FEC Onboarding in Actie voor 3FM Serious Request 2026",
@@ -771,10 +807,9 @@
     "Van Lanschot Kempen"
    ],
    "themes": [],
-   "more": 2,
+   "more": 1,
    "also": [
-    "Beurs.nl",
-    "Banken.nl"
+    "Beurs.nl"
    ]
   },
   {
@@ -901,46 +936,6 @@
     "ABN AMRO"
    ],
    "themes": []
-  },
-  {
-   "title": "Achter de schermen bij ABN AMRO: wie krijgt toegang tot het geefgeld?",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2Ria3ZUd0k3c1hHb2s0cmpDN2FEVGlFTlRYLVdhZXh0b2ZmN2taRkdsRjNBVHlRMzFqWE1yQWxORmNGT3BjTlQyR1MwWlBxdUo5NU9EYzBmY29ySWNEVEJJQTc2dFlKdVNBVW92Z3RYLUpTNG0zMXJsUzl5YTBsdG0yYU1CQlcwT3hreEtvR09RVUc1cmhXM0pDN1NrbEJfSk5Ba2VQalN0S0poRXMtTEtWOFgzYnpsOXlYSENtUzBQakFJMUE?oc=5",
-   "source": "Vakblad fondsenwerving",
-   "ts": 1796889600000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "NU"
-   ]
-  },
-  {
-   "title": "Rabobank in Amsterdam Noord: Vanaf 5 april 2027 welkom op Distelweg.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUxqRkZSVEM5cm5RRUJaSE4yN1lSaWhLZzB2alBUS01DSHM1cXVabDItX09iTWVSLTlGMlB5VmVKb2lzdEFKTkl1MHJFNXYtM2xqQ1pCQmFqR3A4QjUxYnoxWG5ib2VGSVNteklTU21lX1ZrOEJ4VlIydEZRRzBQMW5lZ25ReFpUV1JnZzV1VVdQQjVMU2hQMTc2MTJHdXFQV05vdWhpREN2Y3JEME9xV3JfVV9WZTJHQTgw?oc=5",
-   "source": "Rabobank",
-   "ts": 1796889600000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Rabobank Rijk van Nijmegen zoekt nieuwe commissaris en toekomstig voorzitter",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUpfTTZGTDltSUtIODJ3RE1lVXFVNGpNTlNJNFZzc09yQ2lmN08zSDlaTU92ZlVPV2FUdlZnQk5mYW5kUmpTNTBzLTlaRGEzSkdrS0N6M0NVcG9tbVhwQ1hlRGxob0NoTjl3bmtqZGtfVWpQVVlWVGZQM0dvcFdFSXpjRVRyejFDdXV4VU5kcXA1empKZzFSWVBuODR3MHBKS2tfNFFDQ2xIbk9BaHZLTEVTSUZXeDlIXzc1Z3pIMTVUcTJwMW53Zg?oc=5",
-   "source": "Rabobank",
-   "ts": 1796889600000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": [
-    "Strategie & product"
-   ],
-   "more": 1,
-   "also": [
-    "Rabobank"
-   ]
   }
  ]
 }
