@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-25T18:44:43Z",
+ "updated": "2026-12-26T00:03:36Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -19,7 +19,7 @@
    "title": "Vrolijk kerstfeest voor slachtoffers helpdeskfraude: ABN Amro moet gehele schade van ruim ton terugbetalen",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQXVGeU1pSGR6cWtSVW8yUWNQNUVXZlU0VUNLYXA3eG1DVnpLRnJMczEtaVhITF9iemh0OWx3dGdhMTYzOHVMZWk0dWZaSllUbmd1cFYzQTcwSTFyS19rVGMyeTFZQmpjeFJmVWFESHRRNWllRUpqSnVVN1BfYzB5b21rci11QW9ualZnN0Y0TUVvcUhyMVBNQVh2WXEtWGw1U1ZieUs0V3NXTnRfM042Y1dkT2ltSERIUEFfU2k5M2lfaS1mVFpSQkdWZDFUOElTR250WTBNYm5ONW9VOWpDNENYQjF6REcwWVdreHpjczhlODA?oc=5",
    "source": "De Telegraaf",
-   "ts": 1798223087000,
+   "ts": 1798243305000,
    "banks": [
     "ABN AMRO"
    ],
@@ -162,9 +162,9 @@
   },
   {
    "title": "ING voorspelt nieuw krimpjaar voor Nederlandse horeca",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTdpbF92YkxVME8tRlRMMFZjSlJYbDhkWFRpWmNPSGZIeXBrX0hZcTk2aHR2eVgyT1BFYVBPUzZSMi1FQ0xRUUwzTFVOaWZyWTNPanlRNHRfY3NJakNmNWVMMG5hR0trTEpValpENnQ1bWlmb1N3ajZZTlhFOER1SEhsVDdRaWMtSUl4Q25lb0NEWDVvaUh3Q3N2UTNBaVZuazBsaWc1dk1oUQ?oc=5",
-   "source": "Drimble",
-   "ts": 1798003797000,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYW9PbkRDYnNOZlZzWDFtb0lzR01CN1hxTlR3d3U2MDhxaEFKN2lBdTVIRG9vY1hJcEpjejYwNkZzTTk2WmNCbzZYYzdRZ1JFQzRzWVFYTVpQM2ZNR2JSOEhsNE1sc2JZa1NfdzJvUV95NUF0bFNjbU9HZVBrVXpub3dzTXpmUTVMLXQ0VHhnZ3ZteUlOeGU0RmZya0FyMDJDbzBjaTZZVQ?oc=5",
+   "source": "Nieuwskoerier.nl",
+   "ts": 1798002000000,
    "banks": [
     "ING"
    ],
@@ -198,7 +198,7 @@
    "also": [
     "AD.nl",
     "de Stentor",
-    "De Gelderlander",
+    "Brabants Dagblad",
     "NU",
     "NU"
    ]
@@ -359,6 +359,16 @@
    "themes": []
   },
   {
+   "title": "Waarom we juist ING aanklagen: de uitstoot",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHZQTnJQRjhrZTdGd1BRV0h5VnZWVG5SaV94ZE9ZbC1keHh0Y0k1cndxeTdfQ0pLd1FPZ3dobk9xMHh4dXpLejVzM1dqYWszaUZFVi1hMkQ5QURlcTczZkRTRUpZYmd2ckxwSXFxOUlrbFJEUkJ3VV94RTljam1lNA?oc=5",
+   "source": "Milieudefensie",
+   "ts": 1797667200000,
+   "banks": [
+    "ING"
+   ],
+   "themes": []
+  },
+  {
    "title": "ABN AMRO biedt 3,05 procent voor spaargeld één jaar vast",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXdQVjU4WVdCV18zYS1ZbnowUDg4S3M4Y01xVnNadGFDRzJLVXhRSzZWNl80SlpsQWg5Z2VuVG01N3RqS0NhMjl3Qm1McXd3NzBfZXBxdHE4NzVWZC1zYnJzVTV6VXdsRHZYbUtsWTBFTVU0elRMdnpSOFdJcG5ReU5XOTNZYldFVGg3TTJDVkgxd2FJdEZSUmx4cw?oc=5",
    "source": "Crypto Insiders",
@@ -425,16 +435,6 @@
    "themes": []
   },
   {
-   "title": "Woonvisie 2040: Rabobank over passend, betaalbaar en toekomstbestendig wonen",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2VaR25nWEkzandjNUV6U3VxSjdUVEFaaW5nRXF5b0RjdXdlZXc3WTNSUjlqZkpSc3FGb3VleG1RVFZCLU1jVms2MTNtbF8xMGwtWU5lMGt6Z1VMZXRuTVJZdHFPOUV5X2RKc0Q3N25yTTZfcnBhR21JdzhEUWFyS0lUMmFSZFp4MzRKb1hEQVV1ZVVMTEUxLUI1R0x5czV0VWUwWjRFSS1BQmtrSHVTWS1fSVFtQQ?oc=5",
-   "source": "Rabobank",
-   "ts": 1797525799000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
    "title": "‘Drievoudig wereldkampioen en ex-renner Rabobank Oscar Freire aangehouden na aanvallen ex-vrouw’",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTXBEX2tsSlU5TjhDZGZHNXdJM3NOVU0tQlNWMWJoeEcxRTU5ZzJxTUFxV1kxd1JaYlBvTEoxMHpLUVFuV3RaenUyOWNsTjBYRGFfZ05INFVqV1dqMXpYd0Z2dFRlTlRRUG1kM3JNZnVZeFFXbkNUbUZqaEw0WUNDSmNCN0NtUEgtczlyRkR2QmVvZDZhWjI0ZTdaOXNrX0l6bkpZOE9PbTRLc1ZuWUhSNHVhendjOTk2TElwQWprbnZROVZlNWVvODlpR3dpUQ?oc=5",
    "source": "AD.nl",
@@ -465,16 +465,6 @@
    "ts": 1797509272000,
    "banks": [
     "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Van Lanschot Kempen kruipt verder naar beneden",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91Um9GT1p0Q3hDWjB5cGhmZ2ZQTHBIUmhzeFBsQWZxcnNhSGJiektZdDVpc01EMjd3bnVETktUbG1rUDJoRjVNNkNWWXRoWGwxZ2RhRzNabmg3dDd2UTRsYks3SlBQX1Vpd04xUGZZUjJ1cUxN?oc=5",
-   "source": "CashCow.nl",
-   "ts": 1797504111000,
-   "banks": [
-    "Van Lanschot Kempen"
    ],
    "themes": []
   },
@@ -518,16 +508,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1pQT3RKWTQ1dWFaRXNQbHZacWtkU0JYVWhYdmh1RG9aT2NmN0R5cS1GbVUxUC1nRl84OEpfNE9UQ0lzZ3FuTUZ3XzZzbl9tcmk2cG03SmxvbHIyTnZaY0ZXandmd0NKREc5d25VRnU3SXZ4dnEzNzRSVGhnelNrZlNQLXdmYnIzVVB3SDFpekp6UVpqLXdtN1A4TXRxTVdwQWR6QTJfUndqTUgtOS1fVDUzRjlNam82VjgyYVB3?oc=5",
    "source": "Rabobank",
    "ts": 1797431096000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Voordracht van kandidaten voor de ledenraad Rabobank Drachten Noordoost Friesland",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3BKWWtFUkFHMFY0Mkc0Ni11dWZyUUJDMXk0VTFGWmN1T2lzU3lWNEp0LVlnT2MtVndWMEFnRUZLbW04NXRXVVRfcU8waFd0OU5uZzM1WmdTTHR0bkkyTFRJOFprMXRHY19oNEFKcUxySGhtUEV4Q0hNcWsxM3BRWURnNVJfM2trUlB2bENzVnhWS1FwX3ZFS1JaRGQ0VE0wSVlEMjE1U0FPYWZsRXA5ejZaaUF2QQ?oc=5",
-   "source": "Rabobank",
-   "ts": 1797421580000,
    "banks": [
     "Rabobank"
    ],
@@ -664,21 +644,14 @@
    ]
   },
   {
-   "title": "ASN Bank: Onderhandelingsresultaat nieuwe cao en Sociaal Plan",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUJhWnhPaU1yVWF3X0MyY2stTEhaaTNNVHllcU5paHdlSGdGTTNUNE1DM1NpM0dteDRSN0VBN0VNdE85N3hIYjBYZjE0dklJVlM3SVlDUmVROGdmTElGWkZXX0FLc3dESUd4NWhHNm5fTGJmdjEwb0pFMzRORWhERHprZkdwQ3R2X3RqSXpocUxtVDZMQUFyZW5Xd185UmdydnNwRWJqNXJzckRCNUxwcExtdWctM1pxZE9Bdm1taDhIb3V2OFR1LVQtaEd6WTA?oc=5",
-   "source": "CNV Vakmensen",
+   "title": "Voordracht van kandidaten voor de ledenraad Rabobank Drachten Noordoost Friesland",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3BKWWtFUkFHMFY0Mkc0Ni11dWZyUUJDMXk0VTFGWmN1T2lzU3lWNEp0LVlnT2MtVndWMEFnRUZLbW04NXRXVVRfcU8waFd0OU5uZzM1WmdTTHR0bkkyTFRJOFprMXRHY19oNEFKcUxySGhtUEV4Q0hNcWsxM3BRWURnNVJfM2trUlB2bENzVnhWS1FwX3ZFS1JaRGQ0VE0wSVlEMjE1U0FPYWZsRXA5ejZaaUF2QQ?oc=5",
+   "source": "Rabobank",
    "ts": 1797321600000,
    "banks": [
-    "de Volksbank"
+    "Rabobank"
    ],
-   "themes": [
-    "Resultaten",
-    "Strategie & product"
-   ],
-   "more": 1,
-   "also": [
-    "ASN Bank"
-   ]
+   "themes": []
   },
   {
    "title": "Rabobank ondersteunt fieldlabonderzoek naar waterstof op agrarische bedrijven",
@@ -728,6 +701,20 @@
    ]
   },
   {
+   "title": "ING vs. Rabobank vs. ABN AMRO: wie biedt de beste spaarrente in december 2026?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbFdvM25vaV9EX0p4MlNHUlNHblpoWjF3X1hqYXJUNEFSc1ptNEtkeXJhZGw1NVE5QjNTSHYyeC14TzAxbWFsSTNCdTIwS29lSkQ5YjZ0TlRGdEZ2Zk1xRS1rc3Z6d2duLWk0NWpVMFhMRTl2YmJ2YU1qaS1hN0FDdTlET0t3bnpwaHhBa3VVN0FQZw?oc=5",
+   "source": "SpaarrentesVergelijken.net",
+   "ts": 1797235200000,
+   "banks": [
+    "ABN AMRO",
+    "ING",
+    "Rabobank"
+   ],
+   "themes": [
+    "Tarieven"
+   ]
+  },
+  {
    "title": "ASN Bank opent derde flagshipstore in Rotterdam",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTHMzdWc2T3pTOGNWRXR5b3pGNFc0bjdkUnRQRnJtaFF2a2twQUNLbUtjbjRYX0plUVdycHJMb21jLWVCWFBGVjhobEZwdGF1d1dFWlktS2lma1B0OUIzb2doZlB0Sk42eG1keWUzZThCQi1feUxXc25rX1pyNXFxdVJqOXRTRW9CcXhEb2dSbS1rMmQwM3Zv?oc=5",
    "source": "Duurzaam Financieel",
@@ -750,8 +737,9 @@
     "Van Lanschot Kempen"
    ],
    "themes": [],
-   "more": 1,
+   "more": 2,
    "also": [
+    "Beurs.nl",
     "Banken.nl"
    ]
   },
@@ -798,16 +786,6 @@
    "ts": 1796977299000,
    "banks": [
     "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ING verkoopt resterend belang in Thaise bank TTB",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUpRSmF0Vmh1MzNGQUlyVE9FeFlkT1M5Mk5GRTBKdDI0MjJ3YzdfR0o4Wjd6aDc4bEN1OVdXN1Y0VVJLZFFRNHBaTFlXWkpIMU5WdU9UaXFKaHBpdnFSdzI3U2lsMm9mSXQyLURKa1Btb0hzcGh0andaMnpLMjZ4U2hLdFhuWkJXakhZ0gGQAUFVX3lxTFAxb2dmcWFQcl83ZDZZWnJrTFZIbE9Vcm5KS3VwSXlRRkJaMjhrOGxrWm44QXRBMTVYNG5rMWVrdEF0UVVpTzl6cHJRNnVFeVc0MEFpeGRHQ0lENjliQ0h3QmZ4Q05tQjhLVmRocEpuWDEtVmhoODlHWXZHdDA2bVJoY1p3bzlGOVRiUDRxU0NkWA?oc=5",
-   "source": "Banken.nl",
-   "ts": 1796976000000,
-   "banks": [
-    "ING"
    ],
    "themes": []
   },
@@ -940,6 +918,32 @@
    ],
    "themes": [
     "Strategie & product"
+   ]
+  },
+  {
+   "title": "ABN AMRO brengt Antwerpse teams samen in nieuw kantoor",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0RUZFdJWDR2V3ZUbkhxWFpTalBqdlNNVU9LdXhiWUxLeXFzYUpuRGxOVjBkU0RVUDJIbU1vMHJYR2RfU3FieHVDdElSUC1GeV80M1FUbFVCSjVJSVJCVS12MnRmeC1BaWxJZGU2Sk5KMHJhWWlzb2RXTVRDcXFXWGh6NXhqOVNPVU9idUhmNmlEV3I1U1cxMQ?oc=5",
+   "source": "pzc.nl",
+   "ts": 1796804700000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
+  {
+   "title": "ABN AMRO verwacht ook in 2027 geen groei voor de flexbranche",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONS13Wi1WQzFvcWliMkVLVE5qcHZRWHhLTk5mcU95bVhRLXNiUTBVYThoQUt5cndLLUp2TzZDdnhWMWpaXzIwODUwbEVxd2R3UnVLTzM5eUo2UndnUWhNTGV5aFUta3o4SVAtczhZUDFsMl9UdG5wRFE3VjhIQ2tzUUN1YWJsSHNhT0VLcUtYZTNYUVRCMzl0UW1XcklWWVJx?oc=5",
+   "source": "Flexmarkt",
+   "ts": 1796803200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "Service Management"
    ]
   }
  ]
