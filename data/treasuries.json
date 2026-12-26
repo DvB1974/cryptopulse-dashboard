@@ -1,9 +1,9 @@
 {
   "source": "CoinGecko public treasury (beursgenoteerde bedrijven; excl. ETF's en overheden)",
-  "updated": "2026-12-25T10:58:49Z",
+  "updated": "2026-12-26T03:12:42Z",
   "btc": {
     "holdings": 1283316.6702070658,
-    "value_usd": 64841542973.16107,
+    "value_usd": 63339835307.41388,
     "companies": 181,
     "top": [
       {
@@ -22,7 +22,7 @@
   },
   "eth": {
     "holdings": 8163703.229976,
-    "value_usd": 13200432491.310537,
+    "value_usd": 12814008591.846174,
     "companies": 35,
     "top": [
       {
