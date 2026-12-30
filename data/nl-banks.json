@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-30T11:55:29Z",
+ "updated": "2026-12-30T19:36:40Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -16,6 +16,26 @@
  ],
  "items": [
   {
+   "title": "Spaarders lang in onzekerheid door gebrekkige communicatie bij Ayvens en NIBC: ’Hebben ze het wel onder controle?’",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZERQeEVVcnZZdm9QbWF5NGg1NlBuRUhUQ0NqaFMxTGpIcUZDYzVWcWE0cWZvdmdsZXA1N05QeEJfdHYzUnFMeTFlU0hzWGxXd1hWZTBoeklHVW5EY1dGQXQ4amhjNXRyYktBRHkyMU1lRHBUdGZEWGlrQzk4Y3dqY3RQd3hVXzBNZjB3bkpsSkJZVVp0VzlxU3Vxc3FvREJtUUxXY2FVdHJsMEtFbVFUdVJUOHF2Mll0WGh4S3dfMzJaUGgtZlBKMm5TVU5wT1RFZFA4cUtiRVp5V3duQlhqNlVHYmxCcWM4c25VdW10VUp1bEU?oc=5",
+   "source": "De Telegraaf",
+   "ts": 1798655400000,
+   "banks": [
+    "NIBC"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Update - Storing bij KNAB bank en mogelijk andere banken maakt einde van het jaar spannend",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDBFUkNXbWlQQkJDSEljbE5YMG1nM1RDNkQ0OWdMT2YzM0NQTEswMmEtLWtHZmFMM1N2OVNSM2JXX2hDVXBtNGk2ay1GSGVyMTc4SmdZNjFnaGZza09EOWNrZWRoMldZT1dmUEUwUTc3ZjVBekotOTB4ZF9Dbkt0eFE4bDNuQUJEd2tQUUJXczJXeWEzaVpSMUJtUWlsaVJVNWFlT0g5empfOUk?oc=5",
+   "source": "XGN.nl",
+   "ts": 1798641780000,
+   "banks": [
+    "Knab"
+   ],
+   "themes": []
+  },
+  {
    "title": "Cao's ABN Amro, ASN Bank en Rabobank: bij wie ga je er het meest op vooruit?",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSnUtaDdCbkRTdVlDd2JTaEJrajNVYUw1N2NuYjMyTmJNUFA4dHp0YzByVnQ3TVdRRzY4QUxpOWpaM3RfaDZzd29oaWFqS3BZWklrVTYyLXVqVWsxSjVWTlZhcVd0b2RYQ2lLZUpwbkNPbzBKdUV5UXJrTjQ1Sml3Vk5pWGdUVkVkR1h5WDVrTlQ4eUhyZ1NaS0twLWJMZWpjRnc?oc=5",
    "source": "AMweb",
@@ -24,16 +44,6 @@
     "ABN AMRO",
     "Rabobank",
     "de Volksbank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Spaarders lang in onzekerheid door gebrekkige communicatie bij Ayvens en NIBC: ’Hebben ze het wel onder controle?’",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZERQeEVVcnZZdm9QbWF5NGg1NlBuRUhUQ0NqaFMxTGpIcUZDYzVWcWE0cWZvdmdsZXA1N05QeEJfdHYzUnFMeTFlU0hzWGxXd1hWZTBoeklHVW5EY1dGQXQ4amhjNXRyYktBRHkyMU1lRHBUdGZEWGlrQzk4Y3dqY3RQd3hVXzBNZjB3bkpsSkJZVVp0VzlxU3Vxc3FvREJtUUxXY2FVdHJsMEtFbVFUdVJUOHF2Mll0WGh4S3dfMzJaUGgtZlBKMm5TVU5wT1RFZFA4cUtiRVp5V3duQlhqNlVHYmxCcWM4c25VdW10VUp1bEU?oc=5",
-   "source": "De Telegraaf",
-   "ts": 1798626600000,
-   "banks": [
-    "NIBC"
    ],
    "themes": []
   },
@@ -73,7 +83,7 @@
    "title": "Luxemburgse bank brak al eerder met Internationaal Strafhof, ABN Amro kind van de rekening",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYUlaYlRhNEliWFlWSXM3Q2JKMi1hN3lXRUdSYXlnMk5zZDZJTC1CNDhCdEJkQkNtcWRrQ1R5SFVxQjVQUXhxakR4NjRJWGF0UnZsMVlGbzJldjNxbklrTnluMm9fTXg4STBqa3BPQ3paR0FYVW9SN1djZW50UnlZQXYzNE1ZRVJqMUN6bFdVYWtYR0hJemlCeEdieG9LeWJmOUU0dHE3SUhpenJ1cVZKYmgtYzRFLTdMTXJ2YV9VdkUyZ1FYbTVETXc2WnN2Q2pxZFJHLXBYY0ZVUDhpZDNLbDFhM2pSX09paHhEWFNJR255THhsVVV4OWtGd2xyWFVhOHJOZHZ3ZjN2NzVkV0Z1X003a3EzSG8?oc=5",
    "source": "De Telegraaf",
-   "ts": 1798590060000,
+   "ts": 1798570366000,
    "banks": [
     "ABN AMRO"
    ],
@@ -113,17 +123,17 @@
    "themes": []
   },
   {
-   "title": "Oproep: ben jij gedupeerd door de storingen bij Ayvens, NIBC of BNG Bank?",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUVvQzd0ZWxVWEpBZVJ0UWhXVEU5d0J4NUJqWVBBdU5fRVNiNUk3U0d0ZTJVcndVNGg0Vm1VcDV1aHduOVRsdUt1VkExLVZqZ0kyeXBlQWZFWmFpWEtKVjhEYzdZSmFIbVJCRTFoV3M3VGlOazBReU1oVUZIYzRMeWtSTlhzeTBXVHNzZDM4Q2xhUzc2aTVBMlhjWTg2M3BxN3Joa1ZJaWYtbmliOWFlcTltYWhyU1dXQnZkemQ0MXZJaVRwcmpF?oc=5",
-   "source": "De Telegraaf",
-   "ts": 1798537916000,
+   "title": "Wat de storingen bij BNG, Ayvens en NIBC betekenen voor je geld",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHFTbkh5S2pSUmZEU3lKb3ZuWjRQTmpNZE5IRktzY25pVEhoZjdPd19YUndfQWNKMVEtYkN4T3AwczZlQjg1TU54cHBXb2RtWjQyaFVLU1U0UlJnSGw3TDJSV2M2SlQ5UmotblpoS0E5a2Vzb3BfY1FSd1JINWVHYkJB?oc=5",
+   "source": "www.debelegger.nl",
+   "ts": 1798538701000,
    "banks": [
     "NIBC"
    ],
    "themes": [],
    "more": 1,
    "also": [
-    "www.debelegger.nl"
+    "De Telegraaf"
    ]
   },
   {
@@ -157,6 +167,18 @@
    "themes": []
   },
   {
+   "title": "NIBC sluit spaarplatform opnieuw en BNG test herstel",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONFlsdmI0NWttdlAyMG1KOTF5b1FLb3dNWlVZTmZEYm8tUV94Z1k2a0xjRDFYNl84dkhOcm9LdHlzNzAzV3JVakZ4VElGV0tLNGFXenhiamEyQ0lBSG8yUmJzY3o1ZEotRGpkSXl4cE9oVjdRVDhXUkhHOGpMaWFtTUxZVWhKWmZYME8zeHo5aE12VWxCLXdYb0hncFh2dw?oc=5",
+   "source": "Telecompaper",
+   "ts": 1798531200000,
+   "banks": [
+    "NIBC"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
+  {
    "title": "Grote ontslagrondes vallen buiten compensatie-akkoord ASN Bank — artikel bevat een betaalmuur",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXpPbWtKSnVWQjJLUkdwUjU1YkVlZW9aMUtJM2ZXWWhOYWswR0Y1SVBWZnpyMkp6YWktUVVDMDRaQnlaMzg0cFlaa2tnbVJQV2w4bF90SndYdENjcmlGOG43NXlha1VkVU0yU0tuRmlKaDRLNjJYT1NESlJ3WHpybktoTXRtQ0Iycmdib0QxUQ?oc=5",
    "source": "Pensioen Pro",
@@ -185,7 +207,7 @@
     "NIBC"
    ],
    "themes": [],
-   "more": 13,
+   "more": 12,
    "also": [
     "Financieel Management",
     "Het Parool",
@@ -203,13 +225,13 @@
     "NIBC"
    ],
    "themes": [],
-   "more": 15,
+   "more": 21,
    "also": [
     "Nieuws.nl",
     "upday News",
     "Head Topics",
     "gHacks",
-    "De Telegraaf"
+    "AMweb"
    ]
   },
   {
@@ -395,18 +417,6 @@
    "themes": []
   },
   {
-   "title": "ING verwacht volgend jaar nieuwe krimp voor Nederlandse horeca",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNjhONTlreUM4YWFyX2J5ZkhOT3dYTFRja19KR1ZxdVhZcnpoTXRHR1BDeWd3VUNvV3ZmaHFXUGJJbURWRXZ6RkMzZHp0T1hXN2tKaEotLUx6NmoyU2JQd25Wak9WOEhBRGdCLXRvQUh1TkJna0JPcU1hcWNVLVJoZE9vSV96elRWZzc4ckVwRlJlT3V0VmstNlRFYlJQLTFTblV6eTh3SlBjUQ?oc=5",
-   "source": "bnr.nl",
-   "ts": 1798013220000,
-   "banks": [
-    "ING"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
    "title": "Kinderportretten van Marilyn van Lanschot in Vughts Museum",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTZaOFZiU1NJdFNvS3l0WGFPd0NXczNqejZvdFZ3Q3FBc3ZzRTd0MGRnSG92dWxyOFZOd0xEYVZBVFdFWXBmSEdmbVlFaW9KcHNCZUVpUmJvMVlKNlZleTFzVHEzTkxXQ2lHSndFVS1GbURULXE3X1pSblFLU3NBd2VUaFM5OUZ0Nk92aGVlbndmdUZhUWVZc0FzbjhZLUhqbmNGcQ?oc=5",
    "source": "Omroep Brabant",
@@ -429,6 +439,18 @@
    ]
   },
   {
+   "title": "ING voorspelt nieuw krimpjaar voor Nederlandse horeca",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR1hTeGJEVkhSWTJrTUQ5YWM1c015RTJqWXFrNEd4MUJEME9VUTgtbG5RNkF4LWJQZ3FEQ3NrelRGNlRfcEZ6WlFQZ1hXazVKSk1JY202Qlk4UTNld08zQ2laS0V2RXlrUXNYcGZMUEtzWldiVVR4TVBleGdrdGNhNkpwRVJ0UQ?oc=5",
+   "source": "Omroep WNL",
+   "ts": 1798007100000,
+   "banks": [
+    "ING"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
+  {
    "title": "Bunq verhoogt rente op termijndeposito’s naar maximaal 3,16%",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjJHRjltdDRJYXgtRXRpUlh2WFZxcmw2WlFDU0o1bVVSQVNuSVV6MjhSTWFXQnJNYS1VMlBYajFWa0gyemNUdHJ0bW9WQmYtZ2xUc0ZMQ3llenYxRGg5d2U5dlc4RDB6RkNLVnctWW9QU0dySEZmbXFuelR6SHRudy0ycGR0QXFKY2V6S2c1TFphZjIyeWtR0gGcAUFVX3lxTE5PelloWUYtVWxrT1lDcXFLR2J3YUU1aFVCMi1VZXFjY3dNZkF4RjBwV3BBMzJUdFdoaDJDcWZfZUg2Z2hQRFZnaGF0bklmeWhKb0tQMXRjbzB1XzNqTEFJMFVkUzE0YThmVENhUE55dnZVNW1FNk92dkJaVl9LTGYzYng0TU9NTnFwZmRfaVhBeDVkMHBNRzh4VUZXQw?oc=5",
    "source": "Banken.nl",
@@ -441,37 +463,6 @@
    ]
   },
   {
-   "title": "Spaargeld bij ING, Rabo of ABN AMRO? Hier krijg je tot 900 euro meer",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPenRqVWdFNmowdE43V2t2dEhTVDQwSDdkU25wSTJSbncyZ28yWlg2dWZwT1YyTGN5cEJvbmV6OEM4dGRmR3drN2ptcWhaMnF0dlplR2hITEdMNExuVU9mUDlKNXhrM2x3azc4Z3NRZUlJckhLRkpKLU1kUE1NeDZyUXlB?oc=5",
-   "source": "Newsbit",
-   "ts": 1797969300000,
-   "banks": [
-    "ABN AMRO",
-    "ING"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Reuters: ABN Amro gaat bankdiensten aan Internationaal Strafhof afbouwen vanwege Amerikaanse sancties",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1VNUDJydm5KNl90RUNPRTJ1d2NLZEZTc1QzaDJmUml1MHpSU2ZHU21aSkdERHk3VDRKSzl4di1tNFpRMUxwcWhhb29OMEtwT1ZsZUd1THU1aTU4cmhpbkpaMDdwaUs2T093S3ktY3NzcWVKQTBGcWJoSmJfTUpCV2JHME5PVkU0RHd6ZGhCek1EeFdMVVRwVHJIVGNQTldhelhwRnRUcHg2V0pHNTZ2SEFCTW03MTJkUHpMWHE5d1lzTC1kYWtkb3A4M0xiRW5weHJn?oc=5",
-   "source": "AD.nl",
-   "ts": 1797956220000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": [
-    "Toezicht"
-   ],
-   "more": 10,
-   "also": [
-    "Nieuws.nl",
-    "NU",
-    "De Telegraaf",
-    "NOS",
-    "de Volkskrant"
-   ]
-  },
-  {
    "title": "Nieuws: Triodos Bank: Ouders willen meer beleggen voor hun kinderen, maar missen kennis",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVXV0QmNwWGJ0RFpiU2VqblJ1a0Z4RldXRFVuMjNrOXNwT2lkaG43OGFpaVRyZXRjRURLdXFYQ3pVVWRqQVVjN2JmY1REMzhqUkN6dUoxYmQ4Qm5fZ0lNSlZPUmZqa1ZVdkRKNm9UUWYweTlOeWhxenQxLUdqN2JGa1RZamluRVhNcWY0ZHZReFBUTmZfN1A1Ql9nWnNscXRyVTc5aklCLWtaUllnSVpjZWxWOHNuM19NTVBwM1VLYkE?oc=5",
    "source": "Risk & Business",
@@ -481,6 +472,26 @@
    ],
    "themes": [
     "Private banking"
+   ]
+  },
+  {
+   "title": "Amerikaanse sancties dreunen na voor ICC: ABN AMRO wil diensten afbouwen",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzZLV29hZHJKd05WUEdrYzZyeUFkQXVMSUxOZ1BtVldFOEIyaDdfLVFhN04xa1lhYUkyY1h4VW45TEgxZDZ6dzA0M1BhWUpWQm42Wkh2WE81TF9ydW9LM0JjejRtcFA5QnNCYTVrUmFHMXBUMVhTenlfRmFBdGVoTjM2NEYxanB5aFhOR3ZxRl9fM2dwOGdZdzF1WWtOOTVFQVBZbGQyQlBwU0I2eGxRSA?oc=5",
+   "source": "NU",
+   "ts": 1797926400000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [
+    "Toezicht"
+   ],
+   "more": 11,
+   "also": [
+    "AD.nl",
+    "Nieuws.nl",
+    "Headliner.nl",
+    "De Telegraaf",
+    "NOS"
    ]
   },
   {
@@ -530,16 +541,6 @@
    "ts": 1797854518000,
    "banks": [
     "de Volksbank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "NIBC verdubbelt statiegeld",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMaThGM1NUbXpNN3ViLWtuRVM0NWUtd2t4Y1k3OHV5aEF5UFRBVktTTV9lcXRDaGk3Zi1PSXZSVjFtbWxCVTVsRkpaeTlNQ09yVlNERnlNNi1QRVVMX3paaHZiZHA2dw?oc=5",
-   "source": "VVP online -",
-   "ts": 1797854518000,
-   "banks": [
-    "NIBC"
    ],
    "themes": []
   },
@@ -594,6 +595,16 @@
    "themes": [
     "Strategie & product"
    ]
+  },
+  {
+   "title": "NIBC verdubbelt statiegeld",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMaThGM1NUbXpNN3ViLWtuRVM0NWUtd2t4Y1k3OHV5aEF5UFRBVktTTV9lcXRDaGk3Zi1PSXZSVjFtbWxCVTVsRkpaeTlNQ09yVlNERnlNNi1QRVVMX3paaHZiZHA2dw?oc=5",
+   "source": "VVP online -",
+   "ts": 1797840000000,
+   "banks": [
+    "NIBC"
+   ],
+   "themes": []
   },
   {
    "title": "Bunq-topman waarschuwt na 'AI-hacks': spreid je spaargeld over verschillende banken",
@@ -655,8 +666,8 @@
   },
   {
    "title": "Bunq slaat vleugels uit naar Canada, het geboorteland van topman Ali Niknam",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzNDX09VejVCM3BoUndESDUzdHdxNXZqMEN1bXN3RlR1aENGM2R1YjItOE14RGlTM0haTEo4YUs2LXg0TmVwSEk0amVxN2xyYVJlOFo4SW5Zd01fbzRJWEpyZm5SLUE5OG02al9zX2E5OUV2UGxWd3QybWZTQV91TXJ5bVZkbVotYnJRV21rUE9ndnNzLWVwVkluMXA4emJmXzZUM3JQekV6d1dfYldieQ?oc=5",
-   "source": "ed.nl",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSk8yNU1MdU9temw0VXRUTXZHTklYRDhHbzNFMjh4dmZEQ0pPTnJzcldraU45OHNQekFaaENQVEM2RGt3RlR1SDNjSUozQksxdU9MQ0VhS3cydWpXWXc0SGgxODRHczFVZTZ3cXRERlNLWHdFNHItRlVsNm44MTk2QlNMdUFGcF84eGNDdHZWUFdmLXN0OWNaYXg2aDlFdDZDdWlSM0JkVlFwMFVUMS1rbw?oc=5",
+   "source": "AD.nl",
    "ts": 1797580800000,
    "banks": [
     "bunq"
@@ -722,16 +733,6 @@
    "themes": []
   },
   {
-   "title": "De Rabobank wil woningnood bestrijden. Maar wat kan (en wil) een bank doen?",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekNET1RjeWpib1Y2UXUtdHdpMm9hR0QxdG5IZmtXY0xudE9acC05WXJaUlBfeVMtcWx0NDlzai1rNzZTR0RKTlZHMTg4Z19MV0JRa3ctWXhkbXllUDJrX0Jrb09sZnVkcHJ3Qk9Mb010dE9MOVpGS1BSTUtmekYyZWw0Vk0xNE1aUUJRRjk5RUZpZ25iLTgxU0hkT3B5VzVYQWI5Y2pmZXFLX0c5anZFdG83NVdCQjky?oc=5",
-   "source": "nrc.nl",
-   "ts": 1797494400000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
    "title": "ABN Amro is dit jaar de klos met zijn door AI gemaakte kerstpuzzel: ‘3 miljard euro winst, maar te gierig om een tekenaar in te huren?’",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcjZ5Vlp0azRTWUdJYmVKQ29xanZ0RV9aWV9zck90U3M3X2tPQjhRckJKOVZxUWhjbV9VeUVpUXNyTm01ZGNuLXVsRzYxRjhwSnltSW05eDBWdXdoRVY2azFoTC1Id1FQcjgySWNHZTc2dl9Ha0VraWdtbEw3d0lOMmdJQWZiSGk3VFpoZy1XZDEtcDVsdG1jS21wNWxMNDcwNGZlbzBNYzNkOW1UUDRhVXE0NmJpbkVpMlpSdnE4UW1rX2hhSy1CT0t1d0psWE51UDFFNXB5WFlKd3R2b1E4ZWhmdVF4dWstUVhURVpUMXJpdlVIUHdmS0t4SkZ2QThEN1EyTw?oc=5",
    "source": "Het Parool",
@@ -774,6 +775,16 @@
    "themes": [
     "Tarieven"
    ]
+  },
+  {
+   "title": "ABN AMRO start AI-pilot met Wonderful",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXk3eEthLVlfNlg2d003cTVqSWxPMTlJTjZjamljaVVuSW54WXd2MFlueW5qMlBqX2V0RVp1X3J1ZXJ6Z25ZTXRscVlpSG50VWI4OGhCbUFhMVQ2ZnU2b0REbVBlX0QwTjRHSmRWZWJzMWRUamtPQVV2U1RXaDZOWGpoMzlrQQ?oc=5",
+   "source": "Dutch IT Channel",
+   "ts": 1797321600000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
   },
   {
    "title": "Emerce Talks: ABN AMRO decentraliseert digitale innovatie",
@@ -859,16 +870,6 @@
    ]
   },
   {
-   "title": "ABN AMRO start AI-pilot met Wonderful",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXk3eEthLVlfNlg2d003cTVqSWxPMTlJTjZjamljaVVuSW54WXd2MFlueW5qMlBqX2V0RVp1X3J1ZXJ6Z25ZTXRscVlpSG50VWI4OGhCbUFhMVQ2ZnU2b0REbVBlX0QwTjRHSmRWZWJzMWRUamtPQVV2U1RXaDZOWGpoMzlrQQ?oc=5",
-   "source": "Dutch IT Channel",
-   "ts": 1797318872000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
    "title": "ING voorspelt flinke stijging zilverprijs in 2027, maar waarschuwt ook",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUkg2YU1lRlY1bDZvc1I1WjkzN1l2ZmtQWjZ5enNEcU1wYzgyM0hwWVJBdGJhNDRmUExvUEhNTlZCNTJlci1pN1FuYU5MWXdpNUxZMDZ3TzVaYWtubUJtdzhhRW8zS3NVWVRRRTFRczdEbHhFeGc0NXhheWE0Y1FpQkVGV2VlUktWRE4zMkRnWjJZUmM?oc=5",
    "source": "Newsbit",
@@ -903,31 +904,24 @@
    "themes": []
   },
   {
-   "title": "Toezichthouders van Rabobank en ING voeren Top-100 Commissarissen aan",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlduRzJMZTJ5UWpIWWNYTVRGaG13VktLdnBYM25FcWtmRUoxMWlacUpCaEExd0x2SGVHUVZ5R181SmktTE9zeUlVUkxQNGRmcktYTTFJUi1XMnM1aFJuTVowQmEwdUVDYlJpOGlSQ05FYUMtRkxkWk9RNmROUXpEdkJlaGw2WmNvTFNtUWhFdDN3UUFScnRrYnNBaFlhcFVDVGMzelEyUdIBrAFBVV95cUxOUGZTOWV6ZXZ4bUZBTXFENVBLMVF3c2xlU2FZeVNjY0lETUkxUkZGV3pSSUhmM0FoYUd3SlB6RG5USk81ZzN1Tkphd3psdkN5NmRlY0JDRnRHVW0xVlc1ci1ZckdXd1AyeW5iMUNLX3hQVXJ6NTlqZVEwLVdDSElVYUFBbFVhTjd6eDFxVVRTNWNtQlRSUXRVRWlWMTh0VEtLTko4ZmgtcmoxekV6?oc=5",
-   "source": "Banken.nl",
+   "title": "Henk Hofstede (ABN AMRO): ‘Wie relevant wil blijven, moet blijven bewegen’",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbU9oY0kwNjJQYk5CV2RpQmJoTUdlWHN1MWVwUXhtZmRWU0hpNU91clpwMjVuUVpqTUQwSGFGRFZSWXUxTkdQYTUxNkdyY3V0Nlp6YTdVZnZjMHMzT21yZ1JmSmpPYk5VMl82S09PbmJWd0ZYU0pGQWlVbTZjSUZjX0VfSmNTd2lTdk1URTJsOVVuWTJ4cU9lZWRfWHlQeWJWY1k2bHRLXzBBVTJublZ1NFF0aHJydw?oc=5",
+   "source": "Aftersales Magazine",
    "ts": 1797235200000,
    "banks": [
-    "ING",
-    "Rabobank"
+    "ABN AMRO"
    ],
-   "themes": [
-    "Toezicht"
-   ]
+   "themes": []
   },
   {
-   "title": "ING vs. Rabobank vs. ABN AMRO: wie biedt de beste spaarrente in december 2026?",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbFdvM25vaV9EX0p4MlNHUlNHblpoWjF3X1hqYXJUNEFSc1ptNEtkeXJhZGw1NVE5QjNTSHYyeC14TzAxbWFsSTNCdTIwS29lSkQ5YjZ0TlRGdEZ2Zk1xRS1rc3Z6d2duLWk0NWpVMFhMRTl2YmJ2YU1qaS1hN0FDdTlET0t3bnpwaHhBa3VVN0FQZw?oc=5",
-   "source": "SpaarrentesVergelijken.net",
+   "title": "ING Bank: cao loopt af op 31 december. Wat nu?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWVERmxOeE14cEV4cjU2eENmV01WSkFVV0FYaHpoOGlZSGtpbWVTRm9ZcGI4TXM0WVRZWFZpN1Q2V0tzVTdBUERPbURrUjh4U1F4XzZQb2hnSjZEQXRUTmFuTWxVYkcxTHc3RHZoMmtDNjVNRWU0Y1A3YUFfYXZJWmRzWXM0anFvSWxn?oc=5",
+   "source": "De Unie",
    "ts": 1797235200000,
    "banks": [
-    "ABN AMRO",
-    "ING",
-    "Rabobank"
+    "ING"
    ],
-   "themes": [
-    "Tarieven"
-   ]
+   "themes": []
   }
  ]
 }
