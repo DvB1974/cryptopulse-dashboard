@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-30T19:36:40Z",
+ "updated": "2026-12-31T01:04:31Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -256,11 +256,7 @@
    "banks": [
     "Triodos"
    ],
-   "themes": [],
-   "more": 1,
-   "also": [
-    "Financieel Management"
-   ]
+   "themes": []
   },
   {
    "title": "Kwartaalkast Q1 2027: Marilyn van Lanschot – Flint",
@@ -377,16 +373,6 @@
    "themes": []
   },
   {
-   "title": "ABN Amro en andere ratten verlaten nu al het schip van het Strafhof",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFVnNHJHQW5jeTFuSkpJajVUandfSWQxNUJqYnpERGJiYVNMTVlKUV9UdEx3NGtkam1SVWxyNDFOZ0NsazVBSEVKWk1pQXdrRldHVFNXblhEZ2hiLUw3UTZUOHNsdVFQcE1tcmgxZHgyT3MxQjJTeF9XTzh4WV9RbURoOGV5LWRHbGJsMGJUSENPOVNkQ2J1RFFzNVo1RlFYNW5TTzUwcTQ?oc=5",
-   "source": "bnnvara",
-   "ts": 1798027632000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
    "title": "Bunq-oprichter Ali Niknam vreest cyberaanvallen en pleit voor spreiding: slechts één bank hebben is achterhaald",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR1p1MGQwR2syX3I3LWdqUkRMUUJWWmFyN1ZUS010bV80R1ZuQWpubDVzNGlsX2oyNGphSk5TQUV3ellRUUxlX0hwV1BxYVF4Xzh4UldSSXI0a3d6akl4MjNaclViSWVYMW45REQxMGhIUzJrQXRJUlE1NWE2SmMtRTdIMFFOREFNU1hBRDZSQVB3bVFmUjFsZWprQkZuaFdRdHgwR3V3MWtzY1V3d0U2aUw0OTlLTWVwYmI2dENlM3pSclVZSnB6QktKZW1iMk5YUXpwbHBzTHVEcHdTZUo3U0tJcHU3STVEVVQ2cVJjZzlkMFNTQjdCbTlnYlE?oc=5",
    "source": "De Telegraaf",
@@ -485,13 +471,27 @@
    "themes": [
     "Toezicht"
    ],
-   "more": 11,
+   "more": 8,
    "also": [
     "AD.nl",
     "Nieuws.nl",
-    "Headliner.nl",
-    "De Telegraaf",
-    "NOS"
+    "NOS",
+    "de Volkskrant",
+    "bnr.nl"
+   ]
+  },
+  {
+   "title": "’ABN Amro bouwt hulp aan het Internationaal Strafhof af’",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3huTEV3S2h3Z3NXVGQ1RDBObzFpXzh4NVNGQkdDUVlMTzRnX2x4S3JsNjl2T1pKQWZJZ3pYN1RrWEpoejZTUU9yLUstQkk0Wmtka2hmNWR6QVdwOGl6NkVYNzhNOWVndTMxdGcwMHZFZHo5VWUtX2hFeHFVWkZVcnNCWUxabGlSeWNyd0w2V1BUb2daVElCN0xQUXlIYlFEVUpQQ0dNUVRydnV2bGFqcVVB?oc=5",
+   "source": "De Telegraaf",
+   "ts": 1797926400000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "bnnvara"
    ]
   },
   {
@@ -548,7 +548,7 @@
    "title": "ASN Bank: Stem over de nieuwe cao en het sociaal plan",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2xIVHVjQXlwaFZ1QXhMal9PMXJoQmJZa3AxdC0tNVFsWHhtMkdnNHJaQjlSVWpoQ3ZPbk9PN2RzSkZmdkNZRGZYVGs3cUhtWGljOW1VVUt2bHg5WldPZVk5Y0dmNWozQ0Q1OVNyN0l1c1ZmbkN5UFhZcE1WeTFsazlGcEZjVC1VQVV6UUhQOHhTQnFoV2xPSW53VWcyS2xfTkx0eS1EcWZYWUNXTlNhZ1RzOTRPRlV6d2VzRTFCT1IzNmRP?oc=5",
    "source": "CNV Vakmensen",
-   "ts": 1797854487000,
+   "ts": 1797840000000,
    "banks": [
     "de Volksbank"
    ],
