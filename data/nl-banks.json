@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2026-12-31T12:23:11Z",
+ "updated": "2026-12-31T20:56:17Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -16,22 +16,77 @@
  ],
  "items": [
   {
-   "title": "Klanten melden storing bij Knab, mogelijk gevolg van onderhoud",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWFIaDRqNFZWY0UxUmx4QnJaZ1RwWkVOYk1ZVVZlQ1Z0TlVxbWpONm5GSTZ1MFdSdXc3blZuc2lGYjJUbEVxSTNRZWgya25tSmxMMEw5eW93ZmpoVDdFWXlsTEU2UU1xYnVuWXFsdDBMcHh5c0kwVWlOeFgydHpKTGxiMi1zenN6YXFnbXdzb2JjU09yVnhWWk03b3hfcVVXUkxJ?oc=5",
-   "source": "Tweakers",
-   "ts": 1798718392000,
+   "title": "Dienstverlening BNG Bank niet voor maandag hersteld, ING schiet te hulp",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUlpCRGtsUzVwVmJXS0ZHZTdjajIwLWM4a3F2M2JYSEluYy1EQXR0OHRTSnQxZHNNd2I0bzlXa1dWTUFkcVNzLWtGZzllT0I4YXRsVEJta0c1UHpRUWtWbDBZYjJKaVlrTGFpa0lFNDlPdTRvUENud1Z6bEVTR1I3YUJWUGVzZWdyYkM2ekNwNHd5NjhYNDFIVXRLTkdhMkJieVpDQV9Yd0NVdXJybVlwUXZjSmc?oc=5",
+   "source": "Omroep Brabant",
+   "ts": 1798729440000,
    "banks": [
-    "Knab"
+    "ING"
    ],
    "themes": []
   },
   {
-   "title": "Klanten BNG Bank kunnen tijdelijk rekening bij ING openen",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNekFVNjRwNGUycnFLdS1rVDJVU2w0X0x6X0ZLMjlFUzdkRUFTdlJrRzlyVkNMR3UxN19QVmZaU1BOU3pXQjA2N2RxSlBkdEhCdmN2TkYtRkFjME5ja2NsejY0SDhxcl8zTlZrMU1felh1Rmo1Q3RwN0d1bTUtTUNWYmprM3lqM2VtREh4aDFYSkQ2UFZnd1ZxUW9MUTY1R3BGSHllMkFVVmRWbG01cklB?oc=5",
+   "title": "Triodos ziet meer cyberdreigingen, diensten blijven beschikbaar",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlEtLV9qalBITVJ4VmYwWmxqRlBmYkFIN21jZ1pTVnp6Rnc1RlpTWDFaS09lSTZmdlRvTHFtbktrMW5lUnNDZndIaW9BaktxUFY0aUpqY2lzYVQ0bE5tbE1yMlluR2RzcWVRYTY0b3lhaGRMS204c0tLbFFvcW02MlpaMzFaYzZYdW1fU0E4bWZqS2dObHV5YlR6VVBsZkthUmZXeF9ZN2g?oc=5",
    "source": "Drimble",
-   "ts": 1798718174000,
+   "ts": 1798726741000,
+   "banks": [
+    "Triodos"
+   ],
+   "themes": []
+  },
+  {
+   "title": "BNG Bank vindt noodoplossing met ING, onzekerheid in Helmond blijft",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSFRydXpyZXlkM1BZQWtmMERqeWlIRE96a2tVMmNfaXNzZXpoc0k5cGZsYjJzWTRhZFdIYkU5SFd2LWRnclJ2U0REdmFhWlJjWWlQbUtZcUt6LUwtOWhSSXdrNXRnRlBJenFzZlpDU2llM29UYlg2azM5amFBVnFtTHFrc1g1N3dLRE4wbTVYeGxTSUxRek90N09UTjlLVncwbi1GaGlDdTlaZ3NJeGJPR3FYTW1EZjQ?oc=5",
+   "source": "Nieuws.nl",
+   "ts": 1798724431000,
    "banks": [
     "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "VNG adviseert gemeenten spoedrekening bij ING na storing",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYW90QzFhTVhTZmV3R3NqR2pIZGtJaGRlRVVpNmQzU1RSUGpuX05fMGZ0R0ZzcDBaaFJiQnZ5Z3M0MWE1TjFGelllSjNSaUs0NlhsV3c1cjk5OV9TdlhLWS1oRExOcEZMaEU1TUFUdE05WDZWb1FzSlN5YzZOLTQ2UHFJQThBZ1JqSm10aUhfenlsYmpXOWFvS2ZoRE9KSW8?oc=5",
+   "source": "Dutch IT Leaders",
+   "ts": 1798723887000,
+   "banks": [
+    "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Gemeenten kunnen versneld tijdelijke rekening openen bij ING",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNczJhR0Zid3RrN18yaml1V1Y5UzhmRmIyWnZFSDgyUENRNU5vOEF5NWRyTWZvUzltd3VNRmdmMzJ2VFN1ajZCSDQ5M2o0UXlTZElESDRFT2Z2V0Q0b1pkaTFROEhka3JmOUhEREZIRGVOdEU2RUdaczlVZHFuZDRjMmRiakN4ZFpfM1lGLWtNekhhdkFqaEE?oc=5",
+   "source": "NOS",
+   "ts": 1798721510000,
+   "banks": [
+    "ING"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ING springt bij nu gemeenten uitkeringen en leefgeld niet kunnen betalen",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGZxRmhkRXlfTG5Eb0twaE9FNm9BRWRMQXlqM3JybEdKS1JsOEgxbFZUM0pEZ29ZdHRmMXdaNFF0UDBJRlJvMTZuT3BQd2c4Y2R4Ty1qU3h3cVRmOGpDUXowZFF1ZTFGV3FBc3pJLUJEM2E1dDU3c183ZTg1Q1FaMUtfSGlwU0xFcHRaSldTTWtNQ09udmxucXkwSko?oc=5",
+   "source": "https://nl24.nu/",
+   "ts": 1798721450000,
+   "banks": [
+    "ING"
+   ],
+   "themes": [],
+   "more": 2,
+   "also": [
+    "RTL.nl",
+    "RTV Utrecht"
+   ]
+  },
+  {
+   "title": "Knab heeft last van storing, bank wijst op gepland onderhoud",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVGVKdHpGeWV6QS1JMm96UzJOQnBkY0taQnFBREo2VWxmMm50Tk1TVUp0ZlF0MmF0UjRub096ZlljQ1JDX2J3aGd5bFJHcjRMbk9BODZvOFVnOFE0THJkRWF2SFJCQWNzLWQ0dktscUpfalQ3MURrZi1zLWtYWkVoRFdlLVotTDF3enpvbklRbTZHR09ibTV2SUM4ZFZyOENo?oc=5",
+   "source": "Tweakers",
+   "ts": 1798718392000,
+   "banks": [
+    "Knab"
    ],
    "themes": []
   },
@@ -46,6 +101,22 @@
    "themes": []
   },
   {
+   "title": "Onlinebank Knab kampt met storing, probleem met app en overboeken",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2szRzUzcmdPeTZXNHVJamNrT3NMSjZpWEh0bDdqRGJSRVNGZkhCUzh2amc0X0RlbTNaZHNSMV9wdU4tTjZsampvSEpKLS1Nb25nT28zb1dabU5nYU5ZcDI0NXo5aHJ6N2NuNHJFRmNHTkZ5NEcyeHhuWUhpdFFOUXY4VExmc0cyXzA0WlhkRnFpRVNUQS16QTdpWGh4dw?oc=5",
+   "source": "ZeelandNet",
+   "ts": 1798716995000,
+   "banks": [
+    "Knab"
+   ],
+   "themes": [
+    "Strategie & product"
+   ],
+   "more": 1,
+   "also": [
+    "Dutch IT Channel"
+   ]
+  },
+  {
    "title": "Cybercriminelen proberen in te breken bij Rabobank, ABN Amro en ING stellen klanten gerust",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2NsQUwwZ0pQSVAzQ2VDbF80clc0d3Vid3otOWEzdWFSangwYjV4MjVHNnNyYm5Ia1Z6SG9oYktNWDZVMjBCeFQ3a0hhOG5rdnIyNDlEU25QZmU2Wk93WGNEaVpBbE9SRDRsQ1Bjbm5wazdrUWV6VGZTNVd1UFNJR3RBU1kxZDg2WTlSR2VrUHNCc01ZelRWX001ZDUzeG9sVHAyYzhkOHpmQWJseEl5SkhWYVZQd1FXRFN0SzdCZzNlVWJV?oc=5",
    "source": "AD.nl",
@@ -58,64 +129,27 @@
    "themes": [],
    "more": 1,
    "also": [
-    "AD.nl"
+    "De Gelderlander"
    ]
   },
   {
-   "title": "Storing bij Knab bank, klanten kunnen slecht in de app",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2E0RUUzU3p5cVdfSEstNUg2N040dlo2Q0NpR0Naczg3T3JkQjh5NGJScU1EN0RxSE53SXZDOUd6d0xSX3VaWFc2SXFvY3ZlYmtqYkV5S3ZMN3pQX0VRYXFVN1RIbFdsUGtxSVl2OWJ0Mm1rdTlQcE1jdE9IVnlFWTktV0R1U3RhN3Q1a2ZpdWVTbkFwQlNvTmZZSnd4VkcwY0w5QlBHVWY?oc=5",
-   "source": "Hart van Nederland",
-   "ts": 1798712680000,
+   "title": "Waarom we juist ING aanklagen: de uitstoot",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHZQTnJQRjhrZTdGd1BRV0h5VnZWVG5SaV94ZE9ZbC1keHh0Y0k1cndxeTdfQ0pLd1FPZ3dobk9xMHh4dXpLejVzM1dqYWszaUZFVi1hMkQ5QURlcTczZkRTRUpZYmd2ckxwSXFxOUlrbFJEUkJ3VV94RTljam1lNA?oc=5",
+   "source": "Milieudefensie",
+   "ts": 1798715303000,
    "banks": [
-    "Knab"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
-   "title": "Onlinebank Knab kampt met storing, probleem met app en overboeken",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0lEOVNBeHFMSGFXUXFQeWZjaWhPWWM2MHhBS3hYWTl4UnRRdTlKSklFWE8yRnQ1WWcwR1RURkFqVDZsSE50V3BHOHNzMGxadHdKOE9xdGJRVDJoZkN4d0RBbWwyeExCc0Zkc3RJQWZ5UXRsLVM2bVE1R3RkMFRDQ3NLR3ZoeGZpLWlNdGptMHMyUHFSWXZsZG9CY0hrM0FOb0ZuYmctcEEtN2Fyb0k1aWFjcVNyZw?oc=5",
-   "source": "Nieuwskoerier.nl",
-   "ts": 1798710533000,
-   "banks": [
-    "Knab"
-   ],
-   "themes": [
-    "Strategie & product"
-   ],
-   "more": 1,
-   "also": [
-    "Dutch IT Leaders"
-   ]
-  },
-  {
-   "title": "Nederlandse kredietverstrekker ASN Bank beperkt dienstverlening na waarschuwing voor cyberdreiging",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU1NEcEdwMWk4bkZ0UDV6QXBvYlJRQ3dXQVBaZ25IdDdwd2ZmRU0yTFVGNUE0bFpQUkVvNTZ3bm9UVGFvY3dVWVdBaE9wd1pPcnlGejNVdm5RamxiY2YxZm9UclkxRHJZRU9MUlRwU29UQzRyWjdNMG1nRDVmM2FydWhDSzJpaFNYbm5VNVNWVGtmSjZHYXgyUDRZbkY1dEw5SW5HNFhuRDFuQTN5OEFZUUx2S2h3dGFvMkJka0xoN1ptM09qNm5HU1J5bEZVamg5RGV6RzFGeWd1Vmd2WHNoaEVNc1lud0ZQZ3hhMk1R?oc=5",
-   "source": "MarketScreener Nederland",
-   "ts": 1798705046000,
-   "banks": [
-    "de Volksbank"
+    "ING"
    ],
    "themes": []
   },
   {
-   "title": "Cyberdreiging breidt zich uit; ASN Bank neemt ook maatregelen",
+   "title": "Cyberdreiging escaleert: ASN Bank neemt maatregelen, NIBC uit de lucht",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2p6MVUtSmpMR1FmQkdueDBxQmx6UmVtNzRDaWN0dzZLZGlsT3ZEeUVUZ2pkZEVjLWpYM2J1akJKcDZGVHN2NjlTeHpocmtJdDZmbjRfVjRUaFZKcnFjd0s3ZjVkYkFnVmhHcVlkc3R4dUNVTjU2MVU2Sm9Zc2JxLW1UNlRFdUtzNlpWODR3Q0VYQjhUOG8yaEpBY1Z2dmZhVGY1aDdaZDd0SU4wZFdEajhiNmxYOV8xZkEyLUhfbFM?oc=5",
    "source": "Het Financieele Dagblad",
    "ts": 1798700629000,
    "banks": [
-    "de Volksbank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Gooise Meren betaalt uitkeringen via ING Bank",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWTlyakZNNEhlQ3A1WHRGd2dGX1U2cF9IRnlibS03SFdVSHZOR2tqRU1fbUFDMXBMYXREQ2l0M2FqVzMwN25HZk1rMEw1d21uRUt6Z01LamtWeU1pejhXcHEtSy1QdnRsWENTNUZZRERGYlotQ1Q0a0JoUGotbUM5aWVVTmxqZzdIeG1YeWU4TVZJS1BjQWFkN05NUUJDLUd0ejh5RmFmb1hFNnJ4?oc=5",
-   "source": "Drimble",
-   "ts": 1798670580000,
-   "banks": [
-    "ING"
+    "de Volksbank",
+    "NIBC"
    ],
    "themes": []
   },
@@ -184,26 +218,6 @@
    "themes": []
   },
   {
-   "title": "ASN Bank: nieuwe klanten kunnen door cyberdreiging geen rekening openen",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlVKQ1ZVQU5seC1VTDNQSDJsSnREc1AzSjZvSmZCS0pqM0pPeTVWU2lZUnA4M3BsWHFzazVJRWR4SGxhelFTeDZTM1VJeUNSUGVCU1NqWVdSNVk2RTlnNjBtWWdNQ0sxcVZBdF9BbEpidVhkbnRNcnpheTNncHJqWVN1UjZqZVZtdlFGamJ5cUcySzhNNnVFN2xlNmllV2FMbVMyclJYajJqZVU?oc=5",
-   "source": "Hart van Nederland",
-   "ts": 1798564046000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": [
-    "Strategie & product"
-   ],
-   "more": 21,
-   "also": [
-    "ASN Bank",
-    "Nieuwskoerier.nl",
-    "upday News",
-    "NOS",
-    "NOS"
-   ]
-  },
-  {
    "title": "InsingerGilissen schort onlinebetalingsverkeer op uit voorzorg",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNV9ncVJTZkZSMmtIdjhuVTNERWNBeUowQlk0YWdsY0dneG9KeFVNOHRsSTYtVUdnQVU5Q0ZHaGlIZ1NsOVdfZlhvbDhFdDJMQjFKVHZ5azdudUZ2WFpPQjBGVkk1Si1QVW02dmVremRHNk5ia1JzMTBzQlNlYzJjemFoZ3ZndlQ0MFJnWWM3R0gwZk0?oc=5",
    "source": "Nieuws.nl",
@@ -247,17 +261,17 @@
    "themes": []
   },
   {
-   "title": "Wat de storingen bij BNG, Ayvens en NIBC betekenen voor je geld",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHFTbkh5S2pSUmZEU3lKb3ZuWjRQTmpNZE5IRktzY25pVEhoZjdPd19YUndfQWNKMVEtYkN4T3AwczZlQjg1TU54cHBXb2RtWjQyaFVLU1U0UlJnSGw3TDJSV2M2SlQ5UmotblpoS0E5a2Vzb3BfY1FSd1JINWVHYkJB?oc=5",
-   "source": "www.debelegger.nl",
-   "ts": 1798538701000,
+   "title": "Oproep: ben jij gedupeerd door de storingen bij Ayvens, NIBC of BNG Bank?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUVvQzd0ZWxVWEpBZVJ0UWhXVEU5d0J4NUJqWVBBdU5fRVNiNUk3U0d0ZTJVcndVNGg0Vm1VcDV1aHduOVRsdUt1VkExLVZqZ0kyeXBlQWZFWmFpWEtKVjhEYzdZSmFIbVJCRTFoV3M3VGlOazBReU1oVUZIYzRMeWtSTlhzeTBXVHNzZDM4Q2xhUzc2aTVBMlhjWTg2M3BxN3Joa1ZJaWYtbmliOWFlcTltYWhyU1dXQnZkemQ0MXZJaVRwcmpF?oc=5",
+   "source": "De Telegraaf",
+   "ts": 1798537916000,
    "banks": [
     "NIBC"
    ],
    "themes": [],
    "more": 1,
    "also": [
-    "De Telegraaf"
+    "www.debelegger.nl"
    ]
   },
   {
@@ -301,16 +315,6 @@
    "themes": [
     "Strategie & product"
    ]
-  },
-  {
-   "title": "Grote ontslagrondes vallen buiten compensatie-akkoord ASN Bank — artikel bevat een betaalmuur",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXpPbWtKSnVWQjJLUkdwUjU1YkVlZW9aMUtJM2ZXWWhOYWswR0Y1SVBWZnpyMkp6YWktUVVDMDRaQnlaMzg0cFlaa2tnbVJQV2w4bF90SndYdENjcmlGOG43NXlha1VkVU0yU0tuRmlKaDRLNjJYT1NESlJ3WHpybktoTXRtQ0Iycmdib0QxUQ?oc=5",
-   "source": "Pensioen Pro",
-   "ts": 1798529167000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": []
   },
   {
    "title": "NIBC deelt meer dan 2.000 winterjassen uit in Den Haag",
@@ -395,16 +399,6 @@
    ]
   },
   {
-   "title": "ING schrapt handige functie: zo kun je straks geen geld meer opnemen",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUw0SW1XWXFiM3JpVHIza2w5SmdIU2l1ZU01QnBaQW9qaHppUU16TVhqX00xUHhqbDhOZ25EXzRiR3FUZXFLTkNpd05LR2xlS2JTOWxqUmFDY3lzOWI1cm9tenlwTkpsejJGYXI0bFVhVWNkTmhpaktxdm5md3ZoS3BFZ2ZYRmZSSmZWTkthclRlWGNUSTl3?oc=5",
-   "source": "Loesoe.nl",
-   "ts": 1798319775000,
-   "banks": [
-    "ING"
-   ],
-   "themes": []
-  },
-  {
    "title": "Bunq-topman: 'Bijna alle bedrijven maken plannen om Nederland te verlaten'",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmQ4cGg5NXpmUm1hWk9JLXpQLTA1dWlHQk9QbkN0SUdzY3EzZFE5b0hRR3J6bmVneVg4SmJqSVowSEFKR0dMa0t5LWFhWXpaNFZaOW5oeWlaOUN1eVFxeTdOU3J6YzRoTGhQZFQ3Y3REbWp5VWVOYWJmYkVrZUhzLWtrSkVDWXo1U0J3NUN5QkxvNldhWk5McHQza3RVLXJ2TWZBN1R4VndJUGI4RGVXc0VOWWtUZC1HdF9R?oc=5",
    "source": "Headliner.nl",
@@ -420,7 +414,7 @@
    "title": "Vrolijk kerstfeest voor slachtoffers helpdeskfraude: ABN Amro moet gehele schade van ruim ton terugbetalen",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQXVGeU1pSGR6cWtSVW8yUWNQNUVXZlU0VUNLYXA3eG1DVnpLRnJMczEtaVhITF9iemh0OWx3dGdhMTYzOHVMZWk0dWZaSllUbmd1cFYzQTcwSTFyS19rVGMyeTFZQmpjeFJmVWFESHRRNWllRUpqSnVVN1BfYzB5b21rci11QW9ualZnN0Y0TUVvcUhyMVBNQVh2WXEtWGw1U1ZieUs0V3NXTnRfM042Y1dkT2ltSERIUEFfU2k5M2lfaS1mVFpSQkdWZDFUOElTR250WTBNYm5ONW9VOWpDNENYQjF6REcwWVdreHpjczhlODA?oc=5",
    "source": "De Telegraaf",
-   "ts": 1798221663000,
+   "ts": 1798225200000,
    "banks": [
     "ABN AMRO"
    ],
@@ -447,50 +441,10 @@
    "themes": []
   },
   {
-   "title": "Waarom we juist ING aanklagen: de uitstoot",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHZQTnJQRjhrZTdGd1BRV0h5VnZWVG5SaV94ZE9ZbC1keHh0Y0k1cndxeTdfQ0pLd1FPZ3dobk9xMHh4dXpLejVzM1dqYWszaUZFVi1hMkQ5QURlcTczZkRTRUpZYmd2ckxwSXFxOUlrbFJEUkJ3VV94RTljam1lNA?oc=5",
-   "source": "Milieudefensie",
-   "ts": 1798099200000,
-   "banks": [
-    "ING"
-   ],
-   "themes": []
-  },
-  {
    "title": "ABN AMRO autonomie AI-agents: ‘Klant blijft aan de knoppen’",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOODhKUTFOdGtQMW5McXVDUGhLckVzaFVMdTJFbXhrZ1BOWk9taGVaX2ZiTWtTVHNLemRLbnJWbFJKWHlkeENNel9iNEd1X0hScUVVLXZIa0pZczViMENBYU1XdVAxY3BaSDhKVGMzUDZsbVZxdGFKTXR2Nm85S2FJRmVnWQ?oc=5",
    "source": "Emerce",
    "ts": 1798090680000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ABN Amro is gezwicht voor Amerikaanse druk, maar dat zou elke bank doen",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZF8zYXowRUNpYjNVaHB1TDdlQ1hVeDNVS0hRUU5iWWtWMzlWMWlUQmlRQ0ZtLUVlMlFvRFJ1MGU2UzcxRVJZbG91TU1NSDFZb3lRZUhJYS1CdkZkc1Z1MHR5MHRQaGowY0toMkhGWUFwTzRLRXJDTTZLeVhtNkxkOVM3RkhvamFHNDlNTlJXb0kxb1lVRWRUdDdMV0RDNXBtQzVCMWVxUjNka0ZfY1Nn?oc=5",
-   "source": "AD.nl",
-   "ts": 1798054235000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Bunq-oprichter Ali Niknam vreest cyberaanvallen en pleit voor spreiding: slechts één bank hebben is achterhaald",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR1p1MGQwR2syX3I3LWdqUkRMUUJWWmFyN1ZUS010bV80R1ZuQWpubDVzNGlsX2oyNGphSk5TQUV3ellRUUxlX0hwV1BxYVF4Xzh4UldSSXI0a3d6akl4MjNaclViSWVYMW45REQxMGhIUzJrQXRJUlE1NWE2SmMtRTdIMFFOREFNU1hBRDZSQVB3bVFmUjFsZWprQkZuaFdRdHgwR3V3MWtzY1V3d0U2aUw0OTlLTWVwYmI2dENlM3pSclVZSnB6QktKZW1iMk5YUXpwbHBzTHVEcHdTZUo3U0tJcHU3STVEVVQ2cVJjZzlkMFNTQjdCbTlnYlE?oc=5",
-   "source": "De Telegraaf",
-   "ts": 1798052520000,
-   "banks": [
-    "bunq"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ABN Amro en andere ratten verlaten nu al het schip van het Strafhof",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFVnNHJHQW5jeTFuSkpJajVUandfSWQxNUJqYnpERGJiYVNMTVlKUV9UdEx3NGtkam1SVWxyNDFOZ0NsazVBSEVKWk1pQXdrRldHVFNXblhEZ2hiLUw3UTZUOHNsdVFQcE1tcmgxZHgyT3MxQjJTeF9XTzh4WV9RbURoOGV5LWRHbGJsMGJUSENPOVNkQ2J1RFFzNVo1RlFYNW5TTzUwcTQ?oc=5",
-   "source": "bnnvara",
-   "ts": 1798027632000,
    "banks": [
     "ABN AMRO"
    ],
@@ -517,9 +471,29 @@
    "themes": []
   },
   {
+   "title": "ABN Amro en andere ratten verlaten nu al het schip van het Strafhof",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFVnNHJHQW5jeTFuSkpJajVUandfSWQxNUJqYnpERGJiYVNMTVlKUV9UdEx3NGtkam1SVWxyNDFOZ0NsazVBSEVKWk1pQXdrRldHVFNXblhEZ2hiLUw3UTZUOHNsdVFQcE1tcmgxZHgyT3MxQjJTeF9XTzh4WV9RbURoOGV5LWRHbGJsMGJUSENPOVNkQ2J1RFFzNVo1RlFYNW5TTzUwcTQ?oc=5",
+   "source": "bnnvara",
+   "ts": 1798012800000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
    "title": "ABN AMRO opvolgen als huisbank Strafhof? Een vrijwel onmogelijke Catch-22",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0Q3b2E5TDA5c0JKR2ttazNWUVVWdmVuT1VpMFVkcU9iRDF1dVlDb1VhaWJMXzg3TzRjMzg3Q3EwUUZ0aDAwRVBDQkE5YkNERHduZi1XLUY1MHhsOUNsNzhzSVFVTzZtM2tCQUxxQjJuaXpGM2hYRk5lcFFtbWVWTU5OMVFiZDNXVUtFOFUwNG1qUQ?oc=5",
    "source": "RTL.nl",
+   "ts": 1798012800000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ABN Amro is gezwicht voor Amerikaanse druk, maar dat zou elke bank doen",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZF8zYXowRUNpYjNVaHB1TDdlQ1hVeDNVS0hRUU5iWWtWMzlWMWlUQmlRQ0ZtLUVlMlFvRFJ1MGU2UzcxRVJZbG91TU1NSDFZb3lRZUhJYS1CdkZkc1Z1MHR5MHRQaGowY0toMkhGWUFwTzRLRXJDTTZLeVhtNkxkOVM3RkhvamFHNDlNTlJXb0kxb1lVRWRUdDdMV0RDNXBtQzVCMWVxUjNka0ZfY1Nn?oc=5",
+   "source": "AD.nl",
    "ts": 1798012800000,
    "banks": [
     "ABN AMRO"
@@ -543,6 +517,16 @@
    "ts": 1798012800000,
    "banks": [
     "Van Lanschot Kempen"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Bunq-oprichter Ali Niknam vreest cyberaanvallen en pleit voor spreiding: slechts één bank hebben is achterhaald",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR1p1MGQwR2syX3I3LWdqUkRMUUJWWmFyN1ZUS010bV80R1ZuQWpubDVzNGlsX2oyNGphSk5TQUV3ellRUUxlX0hwV1BxYVF4Xzh4UldSSXI0a3d6akl4MjNaclViSWVYMW45REQxMGhIUzJrQXRJUlE1NWE2SmMtRTdIMFFOREFNU1hBRDZSQVB3bVFmUjFsZWprQkZuaFdRdHgwR3V3MWtzY1V3d0U2aUw0OTlLTWVwYmI2dENlM3pSclVZSnB6QktKZW1iMk5YUXpwbHBzTHVEcHdTZUo3U0tJcHU3STVEVVQ2cVJjZzlkMFNTQjdCbTlnYlE?oc=5",
+   "source": "De Telegraaf",
+   "ts": 1798012800000,
+   "banks": [
+    "bunq"
    ],
    "themes": []
   },
@@ -608,8 +592,8 @@
    "more": 8,
    "also": [
     "AD.nl",
-    "Nieuws.nl",
     "De Telegraaf",
+    "Nieuws.nl",
     "de Volkskrant",
     "bnr.nl"
    ]
@@ -633,90 +617,6 @@
     "ING"
    ],
    "themes": []
-  },
-  {
-   "title": "1.150 Rabobank-medewerkers eisen herstel van vertrouwen en gesprek over cao",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlo5cWxrQkZxZ25SODcwdERVWDRFVmdZbVNlWHBkNGxhTnlzTVg2TVF0Q3JUZi1kOVhRa2FVTEtieGFlQTlzNHY3dlVoLVJXd3JIM3BOLWdPLW5DZzVqSnplZXFrMXJsbjJ1dTFtLXVjUXhuRmR5dDdQQ1VIdWdIUTdKRldCU056SHQ5YkZQdXctSkpTRldBTEx1SDBXVTcxZEdfdU1BNA?oc=5",
-   "source": "VVP online -",
-   "ts": 1797854518000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Franchiseformule SNS bank wekt irritatie bij vezis leden",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUlnNTBUOTEyOGtaN2tvX2lUZXFkOXloTVRsVVBEZjRUSUE0Rm5aNVFaWG1ZV21YZ0JhdmxBOG4tOUJSbEN4Qlp4R1dXTllLejBObnQtX3QybjhrZ0dRaFR2dWdtRzF5dFJoNUhHT085VHlSVjRsTVpGX194UFBnMk1tdGVXeDJGdjNKcjB3?oc=5",
-   "source": "VVP online -",
-   "ts": 1797854518000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": []
-  },
-  {
-   "title": "ASN Bank: Stem over de nieuwe cao en het sociaal plan",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2xIVHVjQXlwaFZ1QXhMal9PMXJoQmJZa3AxdC0tNVFsWHhtMkdnNHJaQjlSVWpoQ3ZPbk9PN2RzSkZmdkNZRGZYVGs3cUhtWGljOW1VVUt2bHg5WldPZVk5Y0dmNWozQ0Q1OVNyN0l1c1ZmbkN5UFhZcE1WeTFsazlGcEZjVC1VQVV6UUhQOHhTQnFoV2xPSW53VWcyS2xfTkx0eS1EcWZYWUNXTlNhZ1RzOTRPRlV6d2VzRTFCT1IzNmRP?oc=5",
-   "source": "CNV Vakmensen",
-   "ts": 1797840000000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": [
-    "Strategie & product"
-   ],
-   "more": 1,
-   "also": [
-    "VVP online -"
-   ]
-  },
-  {
-   "title": "ASN Bank: door reorganisaties op weg naar een sterke bank",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0ZVVnJpTGc2bnBieWJTSk1vbE11WjFxdXBja0JaY05YbjZGV2NQaDZsMkxLS2ZGM3N4WW5oX211Q0V5Wk1JOUFubk1HSVI1TFpQR1hPdUU3LTFYUjlqb3p3TE10aUsyc0dud1FCS290UkZfdnBlM2VXOHVEeU13OFJkc3J0ZWRGX2xmZDRn?oc=5",
-   "source": "VVP online -",
-   "ts": 1797840000000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
-   "title": "Roland Boekhout nieuwe CEO de Volksbank",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQmpNUjZXc1F4ZkNuVjBOX3lnT3dQNWFrUUo1WEFiRTRQand1QWtxUDMyM1Y3bjlXMFNZTE5laGZPR0JwaGpsYVF0VlN5S2ZxSjFfeTZVRGZTaXVMMVVwUHM1cGs5ZWZER1EyUl80SW9tLVVDVk53?oc=5",
-   "source": "VVP online -",
-   "ts": 1797840000000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
-   "title": "SNS Bank verwerft opnieuw ‘drempelvrij’ Waarmerk",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1dnaVB6RFVzdDNKRmlkRjFHV3FZbE9RY2JmX1JjVmotcWdkNTlGRm93MmswUTZsUFY2N3NacG9EM21EMHlycWJyRnRiLThUOGVsekNSbENkMkt4UkRKUm5oelJGbDJlNEpCTE5OYWRDUE9HV0V6bm15NXdQXzVybw?oc=5",
-   "source": "VVP online -",
-   "ts": 1797840000000,
-   "banks": [
-    "de Volksbank"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
-   "title": "Triodos Bank introduceert speciale broodfondsrekening",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbHNnNnBMeW50RHE3bTlrUS0yNXRHVzBYUVJZN29ZWFZSQ25TaUVSQ1BXTEsxa3U4dzR3aDI0ejN1SHl6R3lDU2VlZDJaMFczd1UzTTlwa0hCV3dJNEYzLTBYdEJKanYwUlFnbmdjNV9hcWFIbTVMN2YwNGtiMlprQXh5TlJQZnNYNFE?oc=5",
-   "source": "VVP online -",
-   "ts": 1797840000000,
-   "banks": [
-    "Triodos"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
   },
   {
    "title": "NIBC verdubbelt statiegeld",
@@ -753,14 +653,16 @@
    ]
   },
   {
-   "title": "Met de Franse slag werkt bij ABN Amro wél!",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YOG1FN0ZUS3hkdnVRNU1xU2pBa3htaXJ3d25nY1pxTEJ5RDZOQnJhbmZKZDFscHh5NFZxaGZxLU1hc0NNdTlFakw4NEJwUQ?oc=5",
-   "source": "bnr.nl",
-   "ts": 1797693560000,
+   "title": "Storing bij Knab bank, klanten kunnen slecht in de app",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2E0RUUzU3p5cVdfSEstNUg2N040dlo2Q0NpR0Naczg3T3JkQjh5NGJScU1EN0RxSE53SXZDOUd6d0xSX3VaWFc2SXFvY3ZlYmtqYkV5S3ZMN3pQX0VRYXFVN1RIbFdsUGtxSVl2OWJ0Mm1rdTlQcE1jdE9IVnlFWTktV0R1U3RhN3Q1a2ZpdWVTbkFwQlNvTmZZSnd4VkcwY0w5QlBHVWY?oc=5",
+   "source": "Hart van Nederland",
+   "ts": 1797667200000,
    "banks": [
-    "ABN AMRO"
+    "Knab"
    ],
-   "themes": []
+   "themes": [
+    "Strategie & product"
+   ]
   },
   {
    "title": "Uit The Dealing Room: Drie hedges verzilverd: winst op ABN AMRO, Chevron en Apple",
@@ -841,14 +743,16 @@
    "themes": []
   },
   {
-   "title": "De Rabobank wil woningnood bestrijden. Maar wat kan (en wil) een bank doen?",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekNET1RjeWpib1Y2UXUtdHdpMm9hR0QxdG5IZmtXY0xudE9acC05WXJaUlBfeVMtcWx0NDlzai1rNzZTR0RKTlZHMTg4Z19MV0JRa3ctWXhkbXllUDJrX0Jrb09sZnVkcHJ3Qk9Mb010dE9MOVpGS1BSTUtmekYyZWw0Vk0xNE1aUUJRRjk5RUZpZ25iLTgxU0hkT3B5VzVYQWI5Y2pmZXFLX0c5anZFdG83NVdCQjky?oc=5",
-   "source": "nrc.nl",
-   "ts": 1797494400000,
+   "title": "bunq verhoogt rente termijndeposito’s, spaarrekeningen en zakelijke spaarrekeningen",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN3hXaWZCV3lZTkFDSm5WeS1iT1FFdmM4Z1F4V2FRMlB2N04wYVBORzNEcGZsQ1l0UWVESjZWbHZMNDZOZkFVa0V6Q0VQVE9uREVqZmE5dVhuWGRmZnQ0MXRjOFROWUlVTWh5MGdWeFJaM3BSb0RFNDRWVUphVzMwQ2hTZTNfRDUwbHFiZ19GRFZraXRueEZiRllhc2JtZWdNbkxRbGxaTk4?oc=5",
+   "source": "Emerce",
+   "ts": 1797428040000,
    "banks": [
-    "Rabobank"
+    "bunq"
    ],
-   "themes": []
+   "themes": [
+    "Tarieven"
+   ]
   },
   {
    "title": "ABN Amro is dit jaar de klos met zijn door AI gemaakte kerstpuzzel: ‘3 miljard euro winst, maar te gierig om een tekenaar in te huren?’",
@@ -923,6 +827,104 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUF1TVYyaXNjS2NURDdsWW1pQWJFMGQxMV9VU3JyU01rQXRwSUE1a1ZsWWZOekk4SExWVUV0aHF1bWJCRDNydUw1dHFVNUVVakJ0OUdOYW5xSWVFazl3YWlOcm9XY3RnSjhCcklHRW5kWW5tUEd3Rk9sa0FYYkhoQUk0cVhOQ0pXUXRjSEdB?oc=5",
    "source": "Emerce",
    "ts": 1797321600000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Rabobank Meppel-Staphorst-Steenwijkerland verhuist 21 december naar nieuw kantoor",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMlhhbEVZOEZMTEV5VHBjeXN0dW5wWHRMLUpGbWZVSFBnWDYyTnlRRkYyYngxblpEY3dXQzA5R0kzbDNhSzBQSUNTbjBCUlF1NmpRb2dOOTh5WjRrcDJESk0yVXYtQ2NXODBwVzRNX3JBZXhEdi1nTG9Gc1pyMnRxMGpMT0UteEQxS2QtRVV6bDhFcWVKQ0dnTGQ1WnA0VE9IWGdGWHE3a3FwaWdOczN3QU9MNTl6Mll3M0o5LXRBUnZyLWRuVHVzYWRmNDUzWm8?oc=5",
+   "source": "Rabobank",
+   "ts": 1797321600000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
+  {
+   "title": "Rabobank en FEM-START helpen vrouwelijke ondernemers groeien",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHA4YnF0Z2lsRmdDa0RPSTVrRlNMZlRkUHdlVUJtNEdsaWJwUmIzYm4zZk9LeW11YmwyNGlvLTFDaDQ3QURVM1c0LVpnbG5hMkJ0Y0JxNk9UcVNLNmhETE5LNTJsZDl2N2p5dXpyTTN0amtTMW9pZTBWbV9vMXVOYktERzdwMFBGVmIzZWtFeEFQTmZCeUtZZk8xWGd2TjczQnJxZHZwVERKS2hTYlFCQg?oc=5",
+   "source": "Rabobank",
+   "ts": 1797321600000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Samen van kind tot kampioen: Rabobank en HHC Hardenberg verlengen partnership",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXNrZl9WcFpqWC1KTXFDZFloMEh5b3RsWmt5M1ZfQlE4bWlfN2lYNDhnYUVneWJVUHFIaUpWWkd5TWNIdXJqLWM3eHVaTmNYeWhiejVJZ1hlSmNkQ1JPbDRaSUNjNmE2aE9idGlLLUhqa2NOeFFvQmlVRy05X3h3ZnJid0E5YW5ia0x1azFCbjNwUVluMHg4aWtQT1daZHVKdGd3Tk03YTE3WS1CbTlfVXR0YXFrNXVvSHdpU3ZYOWxkRE5YeXAwbA?oc=5",
+   "source": "Rabobank",
+   "ts": 1797321600000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
+  {
+   "title": "Rabobank vernieuwt hypotheekverwerking met Cognizant",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXBobGNJU2VOZ0lJWG9pRjZ4VEZjS3MyQzMtYjhWZ3M5bGExYVpLeU5jV1hKRGNrTmVpbFdFWk1xdmlyYlVzc2xnOXB1azg2dXQ5SFhNNXptR1JWMWFxRkc4UmhfeW1zYlFxQnhvMFdsZktodzZRd2UxNUxQQmFjcUFMdjRoVmQ5LVE?oc=5",
+   "source": "InFinance",
+   "ts": 1797321600000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Voordracht van kandidaten voor de ledenraad Rabobank Drachten Noordoost Friesland",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3BKWWtFUkFHMFY0Mkc0Ni11dWZyUUJDMXk0VTFGWmN1T2lzU3lWNEp0LVlnT2MtVndWMEFnRUZLbW04NXRXVVRfcU8waFd0OU5uZzM1WmdTTHR0bkkyTFRJOFprMXRHY19oNEFKcUxySGhtUEV4Q0hNcWsxM3BRWURnNVJfM2trUlB2bENzVnhWS1FwX3ZFS1JaRGQ0VE0wSVlEMjE1U0FPYWZsRXA5ejZaaUF2QQ?oc=5",
+   "source": "Rabobank",
+   "ts": 1797321600000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": []
+  },
+  {
+   "title": "ECB verhoogt waarschijnlijk opnieuw de rente: dit merken spaarders bij ING, Rabobank en ABN AMRO",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX0kzUE5aZTZELUNZbnVlRGRvRVdCQjVpQ2JQQmNodWFFSVpjQ1JNUm51QXB1cDNnT1dsdXgtRHlNOUNQOHpmVFh2SmpEOHZOV3hsTHBhVlFWY2wxQXgxbDExdjR0MmI5dmpYdlNkbHlDREUwR3A1U01MNGtjOGRjb1ZTTFd1Z0h4X05CRVhKMA?oc=5",
+   "source": "Newsbit",
+   "ts": 1797261240000,
+   "banks": [
+    "ABN AMRO",
+    "ING",
+    "Rabobank"
+   ],
+   "themes": [
+    "Toezicht",
+    "Tarieven",
+    "Strategie & product"
+   ],
+   "more": 1,
+   "also": [
+    "Newsbit"
+   ]
+  },
+  {
+   "title": "ABN AMRO geeft personeel AI-puzzel cadeau vol bizarre fouten: 'Beschamend'",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnVzczd5Z2M3WHlLSmZ2UmdfeGhNTjdRQnh5YmExdGVSWnlTZ0tRaWlvOElhTkdWLTBzenlWQzFGeVktSTEtZ0ZQZE00NDFXMF9tMER1b0Z0V3hDSnF2SzZjdEMxbmJsTVFoaDc1S05lZ1VrOGVVX18zMFdwMVBLTGlvSnl3MDVDcW11dEVzMkpXd1BIdS1ic0tiYXlIaEFzekdrUWtjcnpqc0g2UjdkakRR?oc=5",
+   "source": "RTL.nl",
+   "ts": 1797235200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": [],
+   "more": 1,
+   "also": [
+    "AD.nl"
+   ]
+  },
+  {
+   "title": "ABN Amro geeft medewerkers kerstpuzzel met AI-slop. ‘Hoe durf je dit naar al het personeel te sturen?’",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUI0ZFgtMWhzZzZ1eTAtekxudHY0MVBnOWdHblg5ZzZNMWNjbTd4bkgycmVxNzVRT1NSd2FocVQ3YTBJQmhEelVpZU5mVTVXRGpvOG1CM3FwdndvX1RyVTc0akY5N0Z6eDJmQ3VvLV9ORlZXUndYTkF6ZHhxRDFWV1I2WXRYNmJhazRrYUJXNnJVdnY1S0FTTDVodUdRZGdXTVNhdWptUEFnZU5obVNaY3E2QlFROFNUZ0k2aXNuTnczZ2tTV3Z1ZnRXR2dKM25ITG1MbWV3?oc=5",
+   "source": "de Volkskrant",
+   "ts": 1797235200000,
    "banks": [
     "ABN AMRO"
    ],
