@@ -1,6 +1,6 @@
 {
  "source": "Google Nieuws NL, per bank gezocht; alleen berichten met de bank in de kop",
- "updated": "2027-01-01T12:52:13Z",
+ "updated": "2027-01-01T21:21:34Z",
  "days": 30,
  "banks": [
   "ABN AMRO",
@@ -15,6 +15,26 @@
   "InsingerGilissen"
  ],
  "items": [
+  {
+   "title": "Luxemburgse bank brak al eerder met Internationaal Strafhof, ABN Amro kind van de rekening",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYUlaYlRhNEliWFlWSXM3Q2JKMi1hN3lXRUdSYXlnMk5zZDZJTC1CNDhCdEJkQkNtcWRrQ1R5SFVxQjVQUXhxakR4NjRJWGF0UnZsMVlGbzJldjNxbklrTnluMm9fTXg4STBqa3BPQ3paR0FYVW9SN1djZW50UnlZQXYzNE1ZRVJqMUN6bFdVYWtYR0hJemlCeEdieG9LeWJmOUU0dHE3SUhpenJ1cVZKYmgtYzRFLTdMTXJ2YV9VdkUyZ1FYbTVETXc2WnN2Q2pxZFJHLXBYY0ZVUDhpZDNLbDFhM2pSX09paHhEWFNJR255THhsVVV4OWtGd2xyWFVhOHJOZHZ3ZjN2NzVkV0Z1X003a3EzSG8?oc=5",
+   "source": "De Telegraaf",
+   "ts": 1798816200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
+   "title": "Ook klanten Rabobank hebben last van cyberaanvallen: wat is er aan de hand?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDl6NUg0dHdIRF9RSXpiREgxTHlSeEFmbnNlSWRTU0JMUU1LVGtPZGhQRGNreGx6eTdrRkpzRU9mcTN2a2FDNGx3WnVWVTNWMEM0LTMxeEZ0c2xISHZCM1RGV2dXdzdtSzlhNVpLX0FSVFo1YndEOTFwV0hYUE5iMHh5M1FHQ0V3WkVzNUVCbjZnZnlOaHN6dFlMOThUVTI3Y2ZWeEViOU5JZl9KTFNSVU9QWjNaRl9nNGVn?oc=5",
+   "source": "nrc.nl",
+   "ts": 1798814696000,
+   "banks": [
+    "Rabobank"
+   ],
+   "themes": []
+  },
   {
    "title": "Spaarplatform en website NIBC Bank blijven uit de lucht",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObEZNN0w5VTh2bTZuUlVOWmhlNG1pNllJS1cybVlmR00yeDVxc21pMDlOaktUdjFrU2k5YUM2d0EyWm8tbGJDcnQxLVY1SkN3NC1TaTYwNkJ5QXRSYkxNeU9rSnZtZDFVc01GVnN4Y3RmQ3JTYXJDU210ZTlzVDcyclduTWxXYUxnTGJRdk1GZ1l4Zw?oc=5",
@@ -36,20 +56,10 @@
    "themes": []
   },
   {
-   "title": "Nu ook Rabobank getroffen door cyberincident",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU09weVNmWEpuZWJkZGhsU2tvWEtnangycndkM0M4em1YUWJNZXBKOVJVdmprRVhwUmVnVEVsUlY3Tm10UWRXM1lDaXBBY25LeUhzd2Y0U2tEdTY1Qld1dnhFRzlpYjM2MDNDSEdEeGJTczRBLXl5eDFxR1NNRVhVeWFsLWpwNkRmZUJLYllydWpVR2xS?oc=5",
-   "source": "nrc.nl",
-   "ts": 1798799125000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
-  },
-  {
    "title": "Ook Rabobank trekt aan noodrem: door cyberdreiging geen nieuwe spaarders",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWJXS2d0cjBsWVE3cDhtSDRSdXB4NGdNUWZpa2FFbWZOdGtIVmdWR1hQRjNkZ3huUEhiUllXS1QzY2VkWmRvWEpvOXFSVjIzWEhtcDFJSlhkS21yZlhUeVJuRWx3SmRMQW9JVnJXT0JndDRHN05RdlhGeDhQYUtxMW9qZmZ5QUdwWkxpVDBaZEJTREFUVDg3R2UyalJwZGNxcjVXYkVzNVVKRmlteF8xQndzbkR4Zw?oc=5",
    "source": "bnr.nl",
-   "ts": 1798795260000,
+   "ts": 1798801042000,
    "banks": [
     "Rabobank"
    ],
@@ -159,7 +169,7 @@
    "title": "ING helpt BNG uit de brand, andere banken ook last van aanvallen",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFM2UnFuOTVsc01hUlZzMF9HREV4RE9ZS29NaFdJd2UxWEtOSW9Gci1nUHJwZkFtYi1iX1dSS2dWZnhEQ3dPejNOQUYwVHRhUDFUNVFHMXdxNmJZbENIMmRaSzI5b0JnOHZlbzhJaHFvazR0V29wM01rWVYwSXlOS2ZUcGludGRXRFBfdkh0VG5Uc1RZNEM2MkN3Q0lfczhhdk9wTmI2dnNXelQwNWQzX1duVDc?oc=5",
    "source": "bnr.nl",
-   "ts": 1798717242000,
+   "ts": 1798717140000,
    "banks": [
     "ING"
    ],
@@ -182,8 +192,8 @@
    ]
   },
   {
-   "title": "Cybercriminelen proberen in te breken bij Rabobank maar zonder succes, ook ABN Amro en ING stellen klanten gerust",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbkRYU3pXVHRHQndGLVhtQkp6alhfUUlUaVlKMmw5dU9ic0k1dUhKb1oyY3JsQ1NhLTdSWFF6WmpLRXYxal9QV19BTEMzeTZ6MU9jZlk3dGt3Mk1ybVo2V1psWDNPR3JIV09Wa2MzQjRsd3RzRnBFMXdJemVsU3hfTnNUR1dDZUpFeTFHTk1jODVaaUY3SUp1by1ZMFRfYmIyM2tBbnRkVFd6NTVVUEE3Z0ZRU3VVYjlYVm5RcU13UF9kemh1cTZqajNMNWlXaFlsdG1pTVRza3d0ZXczR216dDdwcw?oc=5",
+   "title": "Cybercriminelen proberen in te breken bij Rabobank, ABN Amro en ING stellen klanten gerust",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2NsQUwwZ0pQSVAzQ2VDbF80clc0d3Vid3otOWEzdWFSangwYjV4MjVHNnNyYm5Ia1Z6SG9oYktNWDZVMjBCeFQ3a0hhOG5rdnIyNDlEU25QZmU2Wk93WGNEaVpBbE9SRDRsQ1Bjbm5wazdrUWV6VGZTNVd1UFNJR3RBU1kxZDg2WTlSR2VrUHNCc01ZelRWX001ZDUzeG9sVHAyYzhkOHpmQWJseEl5SkhWYVZQd1FXRFN0SzdCZzNlVWJV?oc=5",
    "source": "AD.nl",
    "ts": 1798715700000,
    "banks": [
@@ -194,7 +204,7 @@
    "themes": [],
    "more": 1,
    "also": [
-    "AD.nl"
+    "De Gelderlander"
    ]
   },
   {
@@ -270,16 +280,6 @@
    "themes": [
     "Tarieven"
    ]
-  },
-  {
-   "title": "Luxemburgse bank brak al eerder met Internationaal Strafhof, ABN Amro kind van de rekening",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYUlaYlRhNEliWFlWSXM3Q2JKMi1hN3lXRUdSYXlnMk5zZDZJTC1CNDhCdEJkQkNtcWRrQ1R5SFVxQjVQUXhxakR4NjRJWGF0UnZsMVlGbzJldjNxbklrTnluMm9fTXg4STBqa3BPQ3paR0FYVW9SN1djZW50UnlZQXYzNE1ZRVJqMUN6bFdVYWtYR0hJemlCeEdieG9LeWJmOUU0dHE3SUhpenJ1cVZKYmgtYzRFLTdMTXJ2YV9VdkUyZ1FYbTVETXc2WnN2Q2pxZFJHLXBYY0ZVUDhpZDNLbDFhM2pSX09paHhEWFNJR255THhsVVV4OWtGd2xyWFVhOHJOZHZ3ZjN2NzVkV0Z1X003a3EzSG8?oc=5",
-   "source": "De Telegraaf",
-   "ts": 1798570366000,
-   "banks": [
-    "ABN AMRO"
-   ],
-   "themes": []
   },
   {
    "title": "ASN Bank: nieuwe klanten kunnen door cyberdreiging geen rekening openen",
@@ -447,7 +447,7 @@
     "NIBC"
    ],
    "themes": [],
-   "more": 12,
+   "more": 11,
    "also": [
     "Financieel Management",
     "Het Parool",
@@ -511,10 +511,10 @@
    ]
   },
   {
-   "title": "Bunq-topman: 'Bijna alle bedrijven maken plannen om Nederland te verlaten'",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmQ4cGg5NXpmUm1hWk9JLXpQLTA1dWlHQk9QbkN0SUdzY3EzZFE5b0hRR3J6bmVneVg4SmJqSVowSEFKR0dMa0t5LWFhWXpaNFZaOW5oeWlaOUN1eVFxeTdOU3J6YzRoTGhQZFQ3Y3REbWp5VWVOYWJmYkVrZUhzLWtrSkVDWXo1U0J3NUN5QkxvNldhWk5McHQza3RVLXJ2TWZBN1R4VndJUGI4RGVXc0VOWWtUZC1HdF9R?oc=5",
-   "source": "Headliner.nl",
-   "ts": 1798265520000,
+   "title": "Bunq-topman: ‘Bijna alle bedrijven maken plannen om Nederland te verlaten’",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1NyYkZRblRPWmhxSXdPb29MY3pobVF6SXY3ZFZHelNFcnVXTVpvMmRvZFNjUWJCazNzVjc2MUJJOEI4QlhxeWdBbXNFX2VQbjZ1cWV4LTdHS1FoQVljTjJkMElkc3J2cEdrX1hzXzg5MlNVOFhlYkNtQWdYQjc0SW5oUTJwbDV1MjBZTWpZeU1qX200MHBqeHNST29nX0Nkd202STgyTjRxaEdm?oc=5",
+   "source": "NieuwRechts",
+   "ts": 1798285423000,
    "banks": [
     "bunq"
    ],
@@ -564,6 +564,16 @@
    "themes": []
   },
   {
+   "title": "ABN AMRO autonomie AI-agents: ‘Klant blijft aan de knoppen’",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOODhKUTFOdGtQMW5McXVDUGhLckVzaFVMdTJFbXhrZ1BOWk9taGVaX2ZiTWtTVHNLemRLbnJWbFJKWHlkeENNel9iNEd1X0hScUVVLXZIa0pZczViMENBYU1XdVAxY3BaSDhKVGMzUDZsbVZxdGFKTXR2Nm85S2FJRmVnWQ?oc=5",
+   "source": "Emerce",
+   "ts": 1798099200000,
+   "banks": [
+    "ABN AMRO"
+   ],
+   "themes": []
+  },
+  {
    "title": "Reuters: ‘ABN Amro to phase out banking services for International Criminal Court from February over US sanctions’",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVlXZkFPUV8tQmdWZVcta1YwTjlzU2I3UHdLTmhYMnlWNjBUcUUwdUZNekJCVFdNVmpSX2NveFd5dXlrQ0V2Q0R2XzFBLVYyaVhQUnpha2lHVmowdTVISUVpNnhiNHN2M0JYRldYMnlRSEowZVBIeG1FZWExM3pCczJzNFQ2R3QwVW5Ka3Q5WU9pcXFuN1l1T1lsS0xkYldWSWgyc1FZRk12Vzd2Sl95NHFRZmNZQS1EaDcyY2lEV19yMUl2b21wZkkwdXVoRWlPMkxhdlI5OEV0V0F1dkx0VkIwQWMySGZaS2gxUlZLVQ?oc=5",
    "source": "Het Parool",
@@ -586,7 +596,7 @@
   {
    "title": "ABN Amro en andere ratten verlaten nu al het schip van het Strafhof",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFVnNHJHQW5jeTFuSkpJajVUandfSWQxNUJqYnpERGJiYVNMTVlKUV9UdEx3NGtkam1SVWxyNDFOZ0NsazVBSEVKWk1pQXdrRldHVFNXblhEZ2hiLUw3UTZUOHNsdVFQcE1tcmgxZHgyT3MxQjJTeF9XTzh4WV9RbURoOGV5LWRHbGJsMGJUSENPOVNkQ2J1RFFzNVo1RlFYNW5TTzUwcTQ?oc=5",
-   "source": "bnnvara",
+   "source": "Bnnvara",
    "ts": 1798012800000,
    "banks": [
     "ABN AMRO"
@@ -697,8 +707,8 @@
     "NU",
     "de Volkskrant",
     "De Telegraaf",
-    "Nieuws.nl",
-    "Headliner.nl"
+    "Headliner.nl",
+    "Nieuws.nl"
    ]
   },
   {
@@ -782,6 +792,28 @@
   {
    "title": "ASN Bank: door reorganisaties op weg naar een sterke bank",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0ZVVnJpTGc2bnBieWJTSk1vbE11WjFxdXBja0JaY05YbjZGV2NQaDZsMkxLS2ZGM3N4WW5oX211Q0V5Wk1JOUFubk1HSVI1TFpQR1hPdUU3LTFYUjlqb3p3TE10aUsyc0dud1FCS290UkZfdnBlM2VXOHVEeU13OFJkc3J0ZWRGX2xmZDRn?oc=5",
+   "source": "VVP online -",
+   "ts": 1797840000000,
+   "banks": [
+    "de Volksbank"
+   ],
+   "themes": [
+    "Strategie & product"
+   ]
+  },
+  {
+   "title": "ASN Bank gaat duurzame schadeverzekeringen a.s.r. aanbieden",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjhObVVSQ3VVT0xzTzB0UHdMQXJTOWowYmVuY2NHNnBqR29jdlZmV1pmSnNuMGJkQ2lCZWFURDVHR2pJZmhfeC1lbEdBNEE5cGhDWXFibklvb1JQcGIyMlJtMXlDSE5heEtPOHBwdmxRUmVuZVNjc1B2Y1hBOE9JQ2piMjRGOURuQklVRVl2Q08?oc=5",
+   "source": "VVP online -",
+   "ts": 1797840000000,
+   "banks": [
+    "de Volksbank"
+   ],
+   "themes": []
+  },
+  {
+   "title": "SNS Bank werft nieuwe franchisenemers",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00anFMS1N2WnpUaFd1enptRl82djVELTlPMzYwajd6WTRocFlCelhncm41ZEtrVlU4YXFYU2ZXSHlZcThSdUxqbmVJOVBTMzNSdlVWbDU3REVMRzhjZFptZVctTkNqeVJXRHF1LWhOQUVJV3ZS?oc=5",
    "source": "VVP online -",
    "ts": 1797840000000,
    "banks": [
@@ -908,38 +940,6 @@
    "themes": [
     "Strategie & product"
    ]
-  },
-  {
-   "title": "Bunq slaat vleugels uit naar Canada, het geboorteland van topman Ali Niknam",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSk8yNU1MdU9temw0VXRUTXZHTklYRDhHbzNFMjh4dmZEQ0pPTnJzcldraU45OHNQekFaaENQVEM2RGt3RlR1SDNjSUozQksxdU9MQ0VhS3cydWpXWXc0SGgxODRHczFVZTZ3cXRERlNLWHdFNHItRlVsNm44MTk2QlNMdUFGcF84eGNDdHZWUFdmLXN0OWNaYXg2aDlFdDZDdWlSM0JkVlFwMFVUMS1rbw?oc=5",
-   "source": "AD.nl",
-   "ts": 1797580800000,
-   "banks": [
-    "bunq"
-   ],
-   "themes": [
-    "Strategie & product"
-   ]
-  },
-  {
-   "title": "Bunq krijgt registraties in Canada: belangrijke stap in buitenlandse expansie neobank",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd3AwMklGaDZMUzl0UDZUVXJRQ2pnU2g0bEtlSUdiVDQwX3FsMG5heXBmLUhMUTJOX0gzMGVEZmI1Mzl6UDRrM3RXV3hCaFkya3NKaWtsbzNjY1U2dUZhTU9vZnhmYUZJU0FYcUcweDlJSGppYTh2Z2dxdzY1cFZfalY1MG4zbDVGUzBYU3NYVkhKU0Y0VDRkOXlNZjJONjdHblp0Z1BuVG9PQmM1VGlYcmI0R0txV3B2dDQyaVoyOTZLVGp4NUxhQ293dXJ2ZklnLUZwVFRsdVdKUQ?oc=5",
-   "source": "De Telegraaf",
-   "ts": 1797580800000,
-   "banks": [
-    "bunq"
-   ],
-   "themes": []
-  },
-  {
-   "title": "Steun deze actie! Rabobank FEC Onboarding in Actie voor 3FM Serious Request 2026",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0dmYUItaE9KdkY5X2Nmd0p4cVZmM3RXUFU4aDJBZlZMc2hlTjFXZ3VwN3luYmg3U05odjJ5ZkdyU29iNUVvUnl0VjNfcnNFZGE0VGJJMl9oMlh2TjViMUpnbE5ZdHBFMTc4NnZQdXQ4SEprUHBDOWdSUGs4OHRLS1hWNW9kYW1IY2txLXdPRDVOTGtDbzVTV2M0ckhjQVVnQ2lhNGgwLU5oSDB0VXpwbGFpcHE?oc=5",
-   "source": "NPO 3FM",
-   "ts": 1797509272000,
-   "banks": [
-    "Rabobank"
-   ],
-   "themes": []
   }
  ]
 }
